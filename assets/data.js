@@ -1,8 +1,8 @@
 /* SkillHub — 数据层
  * 本文件由 collector/ 采集服务生成，请勿手工编辑。
- * 生成时间：2026-12-06T11:49:24.393003+00:00
- * 数据来源：GitHub 公开仓库 | 收录 347 个 | 安全拦截 25 个
- * 内容指纹：79de9fa7f7b4
+ * 生成时间：2026-12-07T13:11:28.364544+00:00
+ * 数据来源：GitHub 公开仓库 | 收录 348 个 | 安全拦截 24 个
+ * 内容指纹：73817b51e0ee
  */
 
 window.SKILLHUB_DATA = {
@@ -11,14 +11,14 @@ window.SKILLHUB_DATA = {
       "id": "code",
       "name": "代码开发",
       "desc": "代码审查、重构、依赖分析与提交规范检查",
-      "count": 147,
+      "count": 149,
       "icon": "⌘"
     },
     {
       "id": "doc",
       "name": "文档与内容",
       "desc": "写作、改写、翻译与技术文档排版",
-      "count": 74,
+      "count": 75,
       "icon": "▤"
     },
     {
@@ -32,7 +32,7 @@ window.SKILLHUB_DATA = {
       "id": "ops",
       "name": "运维与部署",
       "desc": "CI 流水线、容器编排与故障排查",
-      "count": 31,
+      "count": 30,
       "icon": "◉"
     },
     {
@@ -46,14 +46,14 @@ window.SKILLHUB_DATA = {
       "id": "design",
       "name": "设计与多媒体",
       "desc": "界面走查、素材生成与无障碍检查",
-      "count": 32,
+      "count": 31,
       "icon": "◇"
     }
   ],
   "LICENSES": [
     {
       "id": "MIT",
-      "count": 220
+      "count": 221
     },
     {
       "id": "UNKNOWN",
@@ -99,11 +99,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "See a feature you like. Understand how it works, down to the binary level.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "morluto",
       "repo": "morluto/rea",
       "repoUrl": "https://github.com/morluto/rea",
-      "stars": 490900,
+      "stars": 492059,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -121,7 +121,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -132,7 +132,7 @@ window.SKILLHUB_DATA = {
         "superpowers",
         "andrej-karpathy"
       ],
-      "installs": 294540,
+      "installs": 295235,
       "rank": 1
     },
     {
@@ -141,11 +141,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "My agent skills that I use every day to do real engineering - not vibe coding.",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "mattpocock",
       "repo": "mattpocock/skills",
       "repoUrl": "https://github.com/mattpocock/skills",
-      "stars": 340878,
+      "stars": 341697,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -165,7 +165,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -176,7 +176,7 @@ window.SKILLHUB_DATA = {
         "superpowers",
         "andrej-karpathy"
       ],
-      "installs": 204526,
+      "installs": 205018,
       "rank": 2
     },
     {
@@ -189,9 +189,9 @@ window.SKILLHUB_DATA = {
       "author": "obra",
       "repo": "obra/superpowers",
       "repoUrl": "https://github.com/obra/superpowers",
-      "stars": 333574,
-      "updatedDays": 8,
-      "updated": "8 天前",
+      "stars": 334226,
+      "updatedDays": 9,
+      "updated": "9 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -211,7 +211,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-28",
           "d": "索引自最近一次提交",
-          "t": "8 天前",
+          "t": "9 天前",
           "cur": true
         }
       ],
@@ -220,7 +220,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "andrej-karpathy"
       ],
-      "installs": 200144,
+      "installs": 200535,
       "rank": 3
     },
     {
@@ -229,13 +229,13 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "Reviews code for quality, security, and maintainability",
       "license": "MIT",
-      "version": "2026-12-01",
+      "version": "2026-12-07",
       "author": "affaan-m",
       "repo": "affaan-m/ECC",
       "repoUrl": "https://github.com/affaan-m/ECC",
-      "stars": 317356,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 317977,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -253,9 +253,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-01",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -264,7 +264,7 @@ window.SKILLHUB_DATA = {
         "security-audit",
         "cowagent"
       ],
-      "installs": 190413,
+      "installs": 190786,
       "rank": 4
     },
     {
@@ -277,8 +277,8 @@ window.SKILLHUB_DATA = {
       "author": "multica-ai",
       "repo": "multica-ai/andrej-karpathy-skills",
       "repoUrl": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "stars": 238872,
-      "updatedDays": 230,
+      "stars": 239117,
+      "updatedDays": 231,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -308,7 +308,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 143323,
+      "installs": 143470,
       "rank": 5
     },
     {
@@ -321,9 +321,9 @@ window.SKILLHUB_DATA = {
       "author": "DietrichGebert",
       "repo": "DietrichGebert/ponytail",
       "repoUrl": "https://github.com/DietrichGebert/ponytail",
-      "stars": 205659,
-      "updatedDays": 14,
-      "updated": "14 天前",
+      "stars": 206326,
+      "updatedDays": 15,
+      "updated": "15 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -343,7 +343,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-22",
           "d": "索引自最近一次提交",
-          "t": "14 天前",
+          "t": "15 天前",
           "cur": true
         }
       ],
@@ -352,7 +352,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 123395,
+      "installs": 123795,
       "rank": 6
     },
     {
@@ -365,9 +365,9 @@ window.SKILLHUB_DATA = {
       "author": "anthropics",
       "repo": "anthropics/skills",
       "repoUrl": "https://github.com/anthropics/skills",
-      "stars": 204938,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 205361,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -387,7 +387,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -396,7 +396,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 122962,
+      "installs": 123216,
       "rank": 7
     },
     {
@@ -405,11 +405,11 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "nextlevelbuilder",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "repoUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 159676,
+      "stars": 160212,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -429,7 +429,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -440,7 +440,7 @@ window.SKILLHUB_DATA = {
         "career-ops",
         "cherry-studio"
       ],
-      "installs": 95805,
+      "installs": 96127,
       "rank": 8
     },
     {
@@ -453,9 +453,9 @@ window.SKILLHUB_DATA = {
       "author": "Shubhamsaboo",
       "repo": "Shubhamsaboo/awesome-llm-apps",
       "repoUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "stars": 147043,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 147127,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -475,7 +475,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -484,7 +484,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 88225,
+      "installs": 88276,
       "rank": 9
     },
     {
@@ -493,11 +493,11 @@ window.SKILLHUB_DATA = {
       "domain": "test",
       "desc": "gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands, and a PR that c",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "garrytan",
       "repo": "garrytan/gstack",
       "repoUrl": "https://github.com/garrytan/gstack",
-      "stars": 142654,
+      "stars": 142784,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -517,7 +517,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -528,7 +528,7 @@ window.SKILLHUB_DATA = {
         "agents",
         "performing-memory-forensics-with-volatility3"
       ],
-      "installs": 85592,
+      "installs": 85670,
       "rank": 10
     },
     {
@@ -541,9 +541,9 @@ window.SKILLHUB_DATA = {
       "author": "Leonxlnx",
       "repo": "Leonxlnx/taste-skill",
       "repoUrl": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 126203,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 126624,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -563,7 +563,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -572,7 +572,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 75721,
+      "installs": 75974,
       "rank": 11
     },
     {
@@ -581,13 +581,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "21% less than Codex per solved task on Terminal-Bench 4. Same model on both sides.",
       "license": "Apache-2.0",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "JuliusBrussee",
       "repo": "JuliusBrussee/caveman",
       "repoUrl": "https://github.com/JuliusBrussee/caveman",
-      "stars": 125161,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 125362,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -605,9 +605,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -616,52 +616,8 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 75096,
+      "installs": 75217,
       "rank": 12
-    },
-    {
-      "id": "agent-skills",
-      "name": "agent-skills",
-      "domain": "design",
-      "desc": "Production-grade engineering skills for AI coding agents.",
-      "license": "MIT",
-      "version": "2026-12-03",
-      "author": "addyosmani",
-      "repo": "addyosmani/agent-skills",
-      "repoUrl": "https://github.com/addyosmani/agent-skills",
-      "stars": 122961,
-      "updatedDays": 3,
-      "updated": "3 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 1
-      },
-      "skillmd": "## Commands\n\n10 slash commands that map to the development lifecycle. Each one activates the right skills automatically.\n\n| What you're doing | Command | Key principle |\n|-------------------|---------|---------------|\n| Define what to build | `/spec` | Spec before code |\n| Plan how to build it | `/plan` | Small, atomic tasks |\n| Build incrementally | `/build` | One slice at a time |\n| Prove it works | `/test` | Tests are proof |\n| Set the quality bar | `/constraints` | Decide it once, enforce it everywhere |\n| Review before merge | `/review` | Improve code health |\n| Audit web performance | `/webperf` | Measure before you optimize |\n| Audit accessibility | `/a11y` | Automation is a smoke test; manual verification completes the audit |\n| Simplify the code | `/code-simplify` | Clarity over cleverness |\n| Ship to production | `/ship` | Faster is safer |\n\nIn Claude Code these install as plugin commands. Where a built-in command has the same name, as `/review` does, use the namespaced form: `/agent-skills:review`.\n\nWant fewer manual steps once the spec exists? **`/build auto`** generates the plan and implements every task in a single approved pass — you approve the plan once, then it ru",
-      "readme": [
-        "10 slash commands that map to the development lifecycle. Each one activates the right skills automatically.",
-        "In Claude Code these install as plugin commands. Where a built-in command has the same name, as /review does, use the namespaced form: /agent-skills:review.",
-        "Want fewer manual steps once the spec exists? /build auto generates the plan and implements every task in a single approved pass — you approve the plan once, then it runs autonomously. It removes the "
-      ],
-      "versions": [
-        {
-          "v": "2026-12-03",
-          "d": "索引自最近一次提交",
-          "t": "3 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "ui-ux-pro-max",
-        "career-ops",
-        "cherry-studio"
-      ],
-      "installs": 73776,
-      "rank": 13
     },
     {
       "id": "impeccable",
@@ -669,11 +625,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's n",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "pbakaus",
       "repo": "pbakaus/impeccable",
       "repoUrl": "https://github.com/pbakaus/impeccable",
-      "stars": 122747,
+      "stars": 123300,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -693,7 +649,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -704,7 +660,51 @@ window.SKILLHUB_DATA = {
         "security-audit",
         "cowagent"
       ],
-      "installs": 73648,
+      "installs": 73980,
+      "rank": 13
+    },
+    {
+      "id": "agent-skills",
+      "name": "agent-skills",
+      "domain": "design",
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "license": "MIT",
+      "version": "2026-12-03",
+      "author": "addyosmani",
+      "repo": "addyosmani/agent-skills",
+      "repoUrl": "https://github.com/addyosmani/agent-skills",
+      "stars": 123199,
+      "updatedDays": 4,
+      "updated": "4 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 1
+      },
+      "skillmd": "## Commands\n\n10 slash commands that map to the development lifecycle. Each one activates the right skills automatically.\n\n| What you're doing | Command | Key principle |\n|-------------------|---------|---------------|\n| Define what to build | `/spec` | Spec before code |\n| Plan how to build it | `/plan` | Small, atomic tasks |\n| Build incrementally | `/build` | One slice at a time |\n| Prove it works | `/test` | Tests are proof |\n| Set the quality bar | `/constraints` | Decide it once, enforce it everywhere |\n| Review before merge | `/review` | Improve code health |\n| Audit web performance | `/webperf` | Measure before you optimize |\n| Audit accessibility | `/a11y` | Automation is a smoke test; manual verification completes the audit |\n| Simplify the code | `/code-simplify` | Clarity over cleverness |\n| Ship to production | `/ship` | Faster is safer |\n\nIn Claude Code these install as plugin commands. Where a built-in command has the same name, as `/review` does, use the namespaced form: `/agent-skills:review`.\n\nWant fewer manual steps once the spec exists? **`/build auto`** generates the plan and implements every task in a single approved pass — you approve the plan once, then it ru",
+      "readme": [
+        "10 slash commands that map to the development lifecycle. Each one activates the right skills automatically.",
+        "In Claude Code these install as plugin commands. Where a built-in command has the same name, as /review does, use the namespaced form: /agent-skills:review.",
+        "Want fewer manual steps once the spec exists? /build auto generates the plan and implements every task in a single approved pass — you approve the plan once, then it runs autonomously. It removes the "
+      ],
+      "versions": [
+        {
+          "v": "2026-12-03",
+          "d": "索引自最近一次提交",
+          "t": "4 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "ui-ux-pro-max",
+        "career-ops",
+        "cherry-studio"
+      ],
+      "installs": 73919,
       "rank": 14
     },
     {
@@ -713,11 +713,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Sign up for the Paperclip Cloud waitlist →",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "paperclipai",
       "repo": "paperclipai/paperclip",
       "repoUrl": "https://github.com/paperclipai/paperclip",
-      "stars": 119850,
+      "stars": 120132,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -737,7 +737,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -748,7 +748,7 @@ window.SKILLHUB_DATA = {
         "hyperframes",
         "understand-anything"
       ],
-      "installs": 71910,
+      "installs": 72079,
       "rank": 15
     },
     {
@@ -757,11 +757,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Turn anything you want to understand, plan, or share into an interactive visual.",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "tt-a1i",
       "repo": "tt-a1i/archify",
       "repoUrl": "https://github.com/tt-a1i/archify",
-      "stars": 104167,
+      "stars": 104905,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -773,7 +773,7 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "\nInstall Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt\n\nUse Archify to diagram a web request: Browser calls the API,\nthe API checks Redis, and a cache miss queries PostgreSQL and fills the cache.\n\nUse Archify to answer as one page: our API's P99 went from 80 ms to 600 ms\nwhile the mean barely moved. What is the likely cause, and how should we investigate?\n\nUse archify Code Analysis on this repository: show module coupling, dependency cycles and hotspots.\n\nUse archify to add a guided story to this diagram and export it as a video.\n\nInstall Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt\n\nnpx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes\n\nnpx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --agent codex --agent claude-code --agent opencode --agent github-copilot --global --copy --yes\n",
+      "skillmd": "\nInstall Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt\n\nUse Archify to diagram a web request: Browser calls the API,\nthe API checks Redis, and a cache miss queries PostgreSQL and fills the cache.\n\nUse Archify to answer as one page: our API's P99 went from 80 ms to 600 ms\nwhile the mean barely moved. What is the likely cause, and how should we investigate?\n\nUse archify Code Analysis on this repository: show module coupling, dependency cycles and hotspots.\n\nUse archify to add a guided story to this diagram and export it as a video.\n\nInstall Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt\n\nnpx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes\n\nnpx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --agent codex --agent claude-code --agent opencode --agent github-copilot --agent devin --global --copy --yes\n",
       "readme": [
         "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt",
         "Use Archify to diagram a web request: Browser calls the API,",
@@ -781,7 +781,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -792,7 +792,7 @@ window.SKILLHUB_DATA = {
         "hyperframes",
         "understand-anything"
       ],
-      "installs": 62500,
+      "installs": 62943,
       "rank": 16
     },
     {
@@ -801,11 +801,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "The open-source AI video editor: create, edit, remake.",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "heygen-com",
       "repo": "heygen-com/hyperframes",
       "repoUrl": "https://github.com/heygen-com/hyperframes",
-      "stars": 96453,
+      "stars": 96923,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -825,7 +825,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -836,7 +836,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "understand-anything"
       ],
-      "installs": 57871,
+      "installs": 58153,
       "rank": 17
     },
     {
@@ -849,9 +849,9 @@ window.SKILLHUB_DATA = {
       "author": "Egonex-AI",
       "repo": "Egonex-AI/Understand-Anything",
       "repoUrl": "https://github.com/Egonex-AI/Understand-Anything",
-      "stars": 95595,
-      "updatedDays": 11,
-      "updated": "11 天前",
+      "stars": 95738,
+      "updatedDays": 12,
+      "updated": "12 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -871,7 +871,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-25",
           "d": "索引自最近一次提交",
-          "t": "11 天前",
+          "t": "12 天前",
           "cur": true
         }
       ],
@@ -880,7 +880,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 57357,
+      "installs": 57442,
       "rank": 18
     },
     {
@@ -889,11 +889,11 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "The open-source AI job search agent.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "career-ops-hq",
       "repo": "career-ops-hq/career-ops",
       "repoUrl": "https://github.com/career-ops-hq/career-ops",
-      "stars": 86678,
+      "stars": 87065,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -913,7 +913,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -924,7 +924,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "cherry-studio"
       ],
-      "installs": 52006,
+      "installs": 52239,
       "rank": 19
     },
     {
@@ -937,9 +937,9 @@ window.SKILLHUB_DATA = {
       "author": "OpenMontageInc",
       "repo": "OpenMontageInc/OpenMontage",
       "repoUrl": "https://github.com/OpenMontageInc/OpenMontage",
-      "stars": 85818,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 86062,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -959,7 +959,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -968,7 +968,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 51490,
+      "installs": 51637,
       "rank": 20
     },
     {
@@ -981,8 +981,8 @@ window.SKILLHUB_DATA = {
       "author": "cloudflare",
       "repo": "cloudflare/security-audit-skill",
       "repoUrl": "https://github.com/cloudflare/security-audit-skill",
-      "stars": 82640,
-      "updatedDays": 82,
+      "stars": 82951,
+      "updatedDays": 83,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -1012,7 +1012,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "cowagent"
       ],
-      "installs": 49584,
+      "installs": 49770,
       "rank": 21
     },
     {
@@ -1021,11 +1021,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "The 1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "mvanhorn",
       "repo": "mvanhorn/last30days-skill",
       "repoUrl": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 81235,
+      "stars": 81717,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1045,7 +1045,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1056,7 +1056,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 48741,
+      "installs": 49030,
       "rank": 22
     },
     {
@@ -1065,11 +1065,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.54 diagram types. No shadows. No Mermaid slop.",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-06",
       "author": "cathrynlavery",
       "repo": "cathrynlavery/diagram-design",
       "repoUrl": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 79732,
+      "stars": 80170,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1089,7 +1089,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1100,7 +1100,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 47839,
+      "installs": 48102,
       "rank": 23
     },
     {
@@ -1113,9 +1113,9 @@ window.SKILLHUB_DATA = {
       "author": "blader",
       "repo": "blader/humanizer",
       "repoUrl": "https://github.com/blader/humanizer",
-      "stars": 77533,
-      "updatedDays": 16,
-      "updated": "16 天前",
+      "stars": 77898,
+      "updatedDays": 17,
+      "updated": "17 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1135,7 +1135,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-19",
           "d": "索引自最近一次提交",
-          "t": "16 天前",
+          "t": "17 天前",
           "cur": true
         }
       ],
@@ -1144,7 +1144,7 @@ window.SKILLHUB_DATA = {
         "librechat",
         "reactive-resume"
       ],
-      "installs": 46519,
+      "installs": 46738,
       "rank": 24
     },
     {
@@ -1153,11 +1153,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "shanraisshan",
       "repo": "shanraisshan/claude-code-best-practice",
       "repoUrl": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 69691,
+      "stars": 69720,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1175,7 +1175,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1186,7 +1186,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 41814,
+      "installs": 41832,
       "rank": 25
     },
     {
@@ -1199,9 +1199,9 @@ window.SKILLHUB_DATA = {
       "author": "Nutlope",
       "repo": "Nutlope/hallmark",
       "repoUrl": "https://github.com/Nutlope/hallmark",
-      "stars": 67547,
-      "updatedDays": 24,
-      "updated": "24 天前",
+      "stars": 68083,
+      "updatedDays": 26,
+      "updated": "26 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1220,7 +1220,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-11",
           "d": "索引自最近一次提交",
-          "t": "24 天前",
+          "t": "26 天前",
           "cur": true
         }
       ],
@@ -1229,7 +1229,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 40528,
+      "installs": 40849,
       "rank": 26
     },
     {
@@ -1242,9 +1242,9 @@ window.SKILLHUB_DATA = {
       "author": "ayghri",
       "repo": "ayghri/i-have-adhd",
       "repoUrl": "https://github.com/ayghri/i-have-adhd",
-      "stars": 64791,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 65128,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1264,7 +1264,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -1273,7 +1273,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 38874,
+      "installs": 39076,
       "rank": 27
     },
     {
@@ -1286,7 +1286,7 @@ window.SKILLHUB_DATA = {
       "author": "coreyhaines31",
       "repo": "coreyhaines31/marketingskills",
       "repoUrl": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 64659,
+      "stars": 64907,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1317,7 +1317,7 @@ window.SKILLHUB_DATA = {
         "agents",
         "performing-memory-forensics-with-volatility3"
       ],
-      "installs": 38795,
+      "installs": 38944,
       "rank": 28
     },
     {
@@ -1326,13 +1326,13 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "A comprehensive suite of Claude Code skills for academic research, covering the full pipeline from research to publication.",
       "license": "UNKNOWN",
-      "version": "2026-12-02",
+      "version": "2026-12-06",
       "author": "Imbad0202",
       "repo": "Imbad0202/academic-research-skills",
       "repoUrl": "https://github.com/Imbad0202/academic-research-skills",
-      "stars": 59784,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 59931,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1350,9 +1350,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-02",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -1361,7 +1361,7 @@ window.SKILLHUB_DATA = {
         "librechat",
         "reactive-resume"
       ],
-      "installs": 35870,
+      "installs": 35958,
       "rank": 29
     },
     {
@@ -1370,13 +1370,13 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "A collection of 177 scientific and research skills for AI agents, created by . The skills cover biology, chemistry, medicine, physics, engin",
       "license": "MIT",
-      "version": "2026-11-30",
+      "version": "2026-12-07",
       "author": "K-Dense-AI",
       "repo": "K-Dense-AI/scientific-agent-skills",
       "repoUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 59715,
-      "updatedDays": 6,
-      "updated": "6 天前",
+      "stars": 59829,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1394,9 +1394,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-11-30",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "6 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -1405,7 +1405,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 35829,
+      "installs": 35897,
       "rank": 30
     },
     {
@@ -1414,11 +1414,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "_A hand-picked collection of the finest of resources for the most awesome of agents, , the undisputed champion of coding companions, from th",
       "license": "UNKNOWN",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "hesreallyhim",
       "repo": "hesreallyhim/awesome-claude-code",
       "repoUrl": "https://github.com/hesreallyhim/awesome-claude-code",
-      "stars": 59480,
+      "stars": 59550,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1436,7 +1436,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1447,7 +1447,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 35688,
+      "installs": 35730,
       "rank": 31
     },
     {
@@ -1460,9 +1460,9 @@ window.SKILLHUB_DATA = {
       "author": "alibaba",
       "repo": "alibaba/open-code-review",
       "repoUrl": "https://github.com/alibaba/open-code-review",
-      "stars": 58416,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 58575,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1482,7 +1482,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -1491,7 +1491,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 35049,
+      "installs": 35145,
       "rank": 32
     },
     {
@@ -1504,9 +1504,9 @@ window.SKILLHUB_DATA = {
       "author": "obsidianmd",
       "repo": "obsidianmd/obsidian-skills",
       "repoUrl": "https://github.com/obsidianmd/obsidian-skills",
-      "stars": 56588,
-      "updatedDays": 9,
-      "updated": "9 天前",
+      "stars": 56984,
+      "updatedDays": 10,
+      "updated": "10 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1526,7 +1526,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-26",
           "d": "索引自最近一次提交",
-          "t": "9 天前",
+          "t": "10 天前",
           "cur": true
         }
       ],
@@ -1535,7 +1535,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 33952,
+      "installs": 34190,
       "rank": 33
     },
     {
@@ -1544,11 +1544,11 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "Cherry Studio is an AI workstation for Windows, macOS, and Linux. Chat with multiple models, work with agents, build knowledge bases, create",
       "license": "AGPL-3.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "CherryHQ",
       "repo": "CherryHQ/cherry-studio",
       "repoUrl": "https://github.com/CherryHQ/cherry-studio",
-      "stars": 54174,
+      "stars": 54203,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1566,7 +1566,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1577,7 +1577,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 32504,
+      "installs": 32521,
       "rank": 34
     },
     {
@@ -1590,9 +1590,9 @@ window.SKILLHUB_DATA = {
       "author": "VoltAgent",
       "repo": "VoltAgent/awesome-openclaw-skills",
       "repoUrl": "https://github.com/VoltAgent/awesome-openclaw-skills",
-      "stars": 54130,
-      "updatedDays": 7,
-      "updated": "7 天前",
+      "stars": 54147,
+      "updatedDays": 8,
+      "updated": "8 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1610,7 +1610,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-29",
           "d": "索引自最近一次提交",
-          "t": "7 天前",
+          "t": "8 天前",
           "cur": true
         }
       ],
@@ -1619,20 +1619,20 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 32478,
+      "installs": 32488,
       "rank": 35
     },
     {
       "id": "agentic-awesome",
       "name": "agentic-awesome",
       "domain": "code",
-      "desc": "Agentic Awesome Skills is a library of 3,346+ installable SKILL.md playbooks for Claude Code, Codex, Cursor, Gemini CLI and other AI coding",
+      "desc": "Agentic Awesome Skills is a library of 3,355+ installable SKILL.md playbooks for Claude Code, Codex, Cursor, Gemini CLI and other AI coding",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "sickn33",
       "repo": "sickn33/agentic-awesome-skills",
       "repoUrl": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 50917,
+      "stars": 50979,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1644,14 +1644,14 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "\ngh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v21.11.0\ngh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v21.11.0\n",
+      "skillmd": "\ngh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v21.12.0\ngh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v21.12.0\n",
       "readme": [
-        "gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v21.11.0",
-        "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v21.11.0"
+        "gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v21.12.0",
+        "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v21.12.0"
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1662,7 +1662,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 30550,
+      "installs": 30587,
       "rank": 36
     },
     {
@@ -1671,11 +1671,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "CowAgent is your own open-source personal AI agent. It plans tasks proactively, uses tools, skills and MCP, and gets to know you over time t",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "zhayujie",
       "repo": "zhayujie/CowAgent",
       "repoUrl": "https://github.com/zhayujie/CowAgent",
-      "stars": 48249,
+      "stars": 48274,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1695,7 +1695,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1706,7 +1706,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 28949,
+      "installs": 28964,
       "rank": 37
     },
     {
@@ -1715,11 +1715,11 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "src=\"https://img.shields.io/discord/1086345563026489514?label=&logo=discord&style=for-the-badge&logoWidth=20&logoColor=white&labelColor=0000",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "LibreChat-AI",
       "repo": "LibreChat-AI/LibreChat",
       "repoUrl": "https://github.com/LibreChat-AI/LibreChat",
-      "stars": 47876,
+      "stars": 47917,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1737,7 +1737,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1748,7 +1748,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "reactive-resume"
       ],
-      "installs": 28725,
+      "installs": 28750,
       "rank": 38
     },
     {
@@ -1761,9 +1761,9 @@ window.SKILLHUB_DATA = {
       "author": "reactive-resume",
       "repo": "reactive-resume/reactive-resume",
       "repoUrl": "https://github.com/reactive-resume/reactive-resume",
-      "stars": 46401,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 46431,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1783,7 +1783,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-03",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -1792,7 +1792,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 27840,
+      "installs": 27858,
       "rank": 39
     },
     {
@@ -1805,9 +1805,9 @@ window.SKILLHUB_DATA = {
       "author": "zhaoxuya520",
       "repo": "zhaoxuya520/reverse-skill",
       "repoUrl": "https://github.com/zhaoxuya520/reverse-skill",
-      "stars": 45830,
-      "updatedDays": 21,
-      "updated": "21 天前",
+      "stars": 45880,
+      "updatedDays": 22,
+      "updated": "22 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1827,7 +1827,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-14",
           "d": "索引自最近一次提交",
-          "t": "21 天前",
+          "t": "22 天前",
           "cur": true
         }
       ],
@@ -1836,7 +1836,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 27498,
+      "installs": 27528,
       "rank": 40
     },
     {
@@ -1845,13 +1845,13 @@ window.SKILLHUB_DATA = {
       "domain": "test",
       "desc": "New: A deterministic judge scored the Verified versions of two workflows. or join the . Verified is a paid product from Major7 Apps, founded",
       "license": "MIT",
-      "version": "2026-12-02",
+      "version": "2026-12-07",
       "author": "wshobson",
       "repo": "wshobson/agents",
       "repoUrl": "https://github.com/wshobson/agents",
-      "stars": 43261,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 43313,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1869,9 +1869,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-02",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -1880,7 +1880,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "performing-memory-forensics-with-volatility3"
       ],
-      "installs": 25956,
+      "installs": 25987,
       "rank": 41
     },
     {
@@ -1893,9 +1893,9 @@ window.SKILLHUB_DATA = {
       "author": "Donchitos",
       "repo": "Donchitos/Claude-Code-Game-Studios",
       "repoUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios",
-      "stars": 42259,
-      "updatedDays": 26,
-      "updated": "26 天前",
+      "stars": 42433,
+      "updatedDays": 27,
+      "updated": "27 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -1915,7 +1915,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-09",
           "d": "索引自最近一次提交",
-          "t": "26 天前",
+          "t": "27 天前",
           "cur": true
         }
       ],
@@ -1924,7 +1924,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 25355,
+      "installs": 25459,
       "rank": 42
     },
     {
@@ -1933,11 +1933,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "A community-created collection of custom agents, instructions, skills, hooks, workflows, and plugins to supercharge your GitHub Copilot expe",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "github",
       "repo": "github/awesome-copilot",
       "repoUrl": "https://github.com/github/awesome-copilot",
-      "stars": 41873,
+      "stars": 41905,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -1956,7 +1956,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -1967,7 +1967,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 25123,
+      "installs": 25143,
       "rank": 43
     },
     {
@@ -1980,9 +1980,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/nuwa-skill",
       "repoUrl": "https://github.com/alchaincyf/nuwa-skill",
-      "stars": 39852,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 39932,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2002,7 +2002,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -2011,7 +2011,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 23911,
+      "installs": 23959,
       "rank": 44
     },
     {
@@ -2020,13 +2020,13 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "Turn any technical book, document folder, or collection of sources into a unified agent skill — ready to study, reference, and use while you",
       "license": "MIT",
-      "version": "2026-12-03",
+      "version": "2026-12-06",
       "author": "virgiliojr94",
       "repo": "virgiliojr94/book-to-skill",
       "repoUrl": "https://github.com/virgiliojr94/book-to-skill",
-      "stars": 39797,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 39883,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2044,9 +2044,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-03",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -2055,7 +2055,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 23878,
+      "installs": 23929,
       "rank": 45
     },
     {
@@ -2064,11 +2064,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "Feature Request",
       "license": "UNKNOWN",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "langfuse",
       "repo": "langfuse/langfuse",
       "repoUrl": "https://github.com/langfuse/langfuse",
-      "stars": 38269,
+      "stars": 38312,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -2088,7 +2088,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -2099,7 +2099,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 22961,
+      "installs": 22987,
       "rank": 46
     },
     {
@@ -2112,9 +2112,9 @@ window.SKILLHUB_DATA = {
       "author": "VoltAgent",
       "repo": "VoltAgent/awesome-agent-skills",
       "repoUrl": "https://github.com/VoltAgent/awesome-agent-skills",
-      "stars": 37853,
-      "updatedDays": 6,
-      "updated": "6 天前",
+      "stars": 37879,
+      "updatedDays": 8,
+      "updated": "8 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2132,7 +2132,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-29",
           "d": "索引自最近一次提交",
-          "t": "6 天前",
+          "t": "8 天前",
           "cur": true
         }
       ],
@@ -2141,7 +2141,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 22711,
+      "installs": 22727,
       "rank": 47
     },
     {
@@ -2154,8 +2154,8 @@ window.SKILLHUB_DATA = {
       "author": "mukul975",
       "repo": "mukul975/Anthropic-Cybersecurity-Skills",
       "repoUrl": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-      "stars": 37211,
-      "updatedDays": 97,
+      "stars": 37253,
+      "updatedDays": 98,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -2185,7 +2185,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 22326,
+      "installs": 22351,
       "rank": 48
     },
     {
@@ -2194,11 +2194,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "Built by — Bug Hunting & GenAI Security Research.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "elementalsouls",
       "repo": "elementalsouls/Claude-BugHunter",
       "repoUrl": "https://github.com/elementalsouls/Claude-BugHunter",
-      "stars": 35691,
+      "stars": 36143,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -2218,7 +2218,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -2229,7 +2229,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 21414,
+      "installs": 21685,
       "rank": 49
     },
     {
@@ -2242,9 +2242,9 @@ window.SKILLHUB_DATA = {
       "author": "AgriciDaniel",
       "repo": "AgriciDaniel/claude-seo",
       "repoUrl": "https://github.com/AgriciDaniel/claude-seo",
-      "stars": 34866,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "stars": 35013,
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2264,7 +2264,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -2273,7 +2273,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 20919,
+      "installs": 21007,
       "rank": 50
     },
     {
@@ -2282,11 +2282,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "An open catalog of components for Claude Code, installable with one command.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "davila7",
       "repo": "davila7/claude-code-templates",
       "repoUrl": "https://github.com/davila7/claude-code-templates",
-      "stars": 34838,
+      "stars": 34876,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -2306,7 +2306,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -2317,7 +2317,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 20902,
+      "installs": 20925,
       "rank": 51
     },
     {
@@ -2330,8 +2330,8 @@ window.SKILLHUB_DATA = {
       "author": "zarazhangrui",
       "repo": "zarazhangrui/frontend-slides",
       "repoUrl": "https://github.com/zarazhangrui/frontend-slides",
-      "stars": 33883,
-      "updatedDays": 165,
+      "stars": 33989,
+      "updatedDays": 166,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -2361,7 +2361,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 20329,
+      "installs": 20393,
       "rank": 52
     },
     {
@@ -2370,13 +2370,13 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Cognee - The Free Open-Source AI Memory Platform for Agents",
       "license": "Apache-2.0",
-      "version": "2026-12-04",
+      "version": "2026-12-07",
       "author": "topoteretes",
       "repo": "topoteretes/cognee",
       "repoUrl": "https://github.com/topoteretes/cognee",
-      "stars": 33863,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 33879,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2394,9 +2394,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -2405,7 +2405,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 20317,
+      "installs": 20327,
       "rank": 53
     },
     {
@@ -2418,9 +2418,9 @@ window.SKILLHUB_DATA = {
       "author": "googleworkspace",
       "repo": "googleworkspace/cli",
       "repoUrl": "https://github.com/googleworkspace/cli",
-      "stars": 32646,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 32653,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2440,7 +2440,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -2449,7 +2449,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 19587,
+      "installs": 19591,
       "rank": 54
     },
     {
@@ -2462,9 +2462,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/huashu-design",
       "repoUrl": "https://github.com/alchaincyf/huashu-design",
-      "stars": 31725,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 31827,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2484,7 +2484,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -2493,7 +2493,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 19035,
+      "installs": 19096,
       "rank": 55
     },
     {
@@ -2502,11 +2502,11 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "Start all three services in one go (memory-core + memory-hub + proxy):",
       "license": "UNKNOWN",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "TencentCloud",
       "repo": "TencentCloud/TencentDB-Agent-Memory",
       "repoUrl": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
-      "stars": 31366,
+      "stars": 31385,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -2526,7 +2526,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -2537,7 +2537,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 18819,
+      "installs": 18831,
       "rank": 56
     },
     {
@@ -2546,11 +2546,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "An AI assistant that runs agents securely in their own containers. Lightweight, built to be easily understood and completely customized for",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "nanocoai",
       "repo": "nanocoai/nanoclaw",
       "repoUrl": "https://github.com/nanocoai/nanoclaw",
-      "stars": 31217,
+      "stars": 31224,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -2570,7 +2570,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -2581,7 +2581,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 18730,
+      "installs": 18734,
       "rank": 57
     },
     {
@@ -2594,9 +2594,9 @@ window.SKILLHUB_DATA = {
       "author": "alirezarezvani",
       "repo": "alirezarezvani/claude-skills",
       "repoUrl": "https://github.com/alirezarezvani/claude-skills",
-      "stars": 30962,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 31012,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2616,7 +2616,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -2625,7 +2625,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 18577,
+      "installs": 18607,
       "rank": 58
     },
     {
@@ -2638,8 +2638,8 @@ window.SKILLHUB_DATA = {
       "author": "op7418",
       "repo": "op7418/guizang-ppt-skill",
       "repoUrl": "https://github.com/op7418/guizang-ppt-skill",
-      "stars": 30940,
-      "updatedDays": 36,
+      "stars": 31002,
+      "updatedDays": 38,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -2669,7 +2669,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 18564,
+      "installs": 18601,
       "rank": 59
     },
     {
@@ -2682,8 +2682,8 @@ window.SKILLHUB_DATA = {
       "author": "wheresryan22",
       "repo": "wheresryan22/anatomy",
       "repoUrl": "https://github.com/wheresryan22/anatomy",
-      "stars": 30575,
-      "updatedDays": 48,
+      "stars": 30710,
+      "updatedDays": 49,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -2713,7 +2713,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 18345,
+      "installs": 18426,
       "rank": 60
     },
     {
@@ -2726,9 +2726,9 @@ window.SKILLHUB_DATA = {
       "author": "yikart",
       "repo": "yikart/AiToEarn",
       "repoUrl": "https://github.com/yikart/AiToEarn",
-      "stars": 29080,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 29123,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2746,7 +2746,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -2755,7 +2755,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 17448,
+      "installs": 17473,
       "rank": 61
     },
     {
@@ -2768,9 +2768,9 @@ window.SKILLHUB_DATA = {
       "author": "phuryn",
       "repo": "phuryn/pm-skills",
       "repoUrl": "https://github.com/phuryn/pm-skills",
-      "stars": 28559,
-      "updatedDays": 27,
-      "updated": "27 天前",
+      "stars": 28588,
+      "updatedDays": 28,
+      "updated": "28 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2790,7 +2790,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-08",
           "d": "索引自最近一次提交",
-          "t": "27 天前",
+          "t": "28 天前",
           "cur": true
         }
       ],
@@ -2799,7 +2799,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 17135,
+      "installs": 17152,
       "rank": 62
     },
     {
@@ -2808,11 +2808,11 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "The planning skill your agent cannot ignore.",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-06",
       "author": "OthmanAdi",
       "repo": "OthmanAdi/planning-with-files",
       "repoUrl": "https://github.com/OthmanAdi/planning-with-files",
-      "stars": 28383,
+      "stars": 28414,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -2832,7 +2832,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -2843,7 +2843,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 17029,
+      "installs": 17048,
       "rank": 63
     },
     {
@@ -2856,9 +2856,9 @@ window.SKILLHUB_DATA = {
       "author": "JimLiu",
       "repo": "JimLiu/baoyu-skills",
       "repoUrl": "https://github.com/JimLiu/baoyu-skills",
-      "stars": 28246,
-      "updatedDays": 16,
-      "updated": "16 天前",
+      "stars": 28272,
+      "updatedDays": 17,
+      "updated": "17 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -2876,7 +2876,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-20",
           "d": "索引自最近一次提交",
-          "t": "16 天前",
+          "t": "17 天前",
           "cur": true
         }
       ],
@@ -2885,7 +2885,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 16947,
+      "installs": 16963,
       "rank": 64
     },
     {
@@ -2898,8 +2898,8 @@ window.SKILLHUB_DATA = {
       "author": "agentskills",
       "repo": "agentskills/agentskills",
       "repoUrl": "https://github.com/agentskills/agentskills",
-      "stars": 27911,
-      "updatedDays": 31,
+      "stars": 27956,
+      "updatedDays": 32,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -2929,7 +2929,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 16746,
+      "installs": 16773,
       "rank": 65
     },
     {
@@ -2942,8 +2942,8 @@ window.SKILLHUB_DATA = {
       "author": "titanwings",
       "repo": "titanwings/distilly",
       "repoUrl": "https://github.com/titanwings/distilly",
-      "stars": 27031,
-      "updatedDays": 54,
+      "stars": 27057,
+      "updatedDays": 55,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -2973,7 +2973,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 16218,
+      "installs": 16234,
       "rank": 66
     },
     {
@@ -2982,11 +2982,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "The fastest browser for AI agents to run web automation",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "citrolabs",
       "repo": "citrolabs/ego-lite",
       "repoUrl": "https://github.com/citrolabs/ego-lite",
-      "stars": 26442,
+      "stars": 26637,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -3006,7 +3006,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -3017,7 +3017,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 15865,
+      "installs": 15982,
       "rank": 67
     },
     {
@@ -3030,9 +3030,9 @@ window.SKILLHUB_DATA = {
       "author": "lemomo-ai",
       "repo": "lemomo-ai/lemo-opuscar",
       "repoUrl": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 26121,
-      "updatedDays": 10,
-      "updated": "10 天前",
+      "stars": 26591,
+      "updatedDays": 11,
+      "updated": "11 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3052,7 +3052,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-26",
           "d": "索引自最近一次提交",
-          "t": "10 天前",
+          "t": "11 天前",
           "cur": true
         }
       ],
@@ -3061,7 +3061,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 15672,
+      "installs": 15954,
       "rank": 68
     },
     {
@@ -3070,11 +3070,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "Create and edit 3D building models in your browser, run Pascal locally with its CLI, or connect",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "pascalorg",
       "repo": "pascalorg/editor",
       "repoUrl": "https://github.com/pascalorg/editor",
-      "stars": 26023,
+      "stars": 26050,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -3094,7 +3094,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -3105,7 +3105,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 15613,
+      "installs": 15630,
       "rank": 69
     },
     {
@@ -3114,11 +3114,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Design with an elephant. Review with a goldfish.",
       "license": "Apache-2.0",
-      "version": "2026-12-05",
+      "version": "2026-12-06",
       "author": "google",
       "repo": "google/elephant-goldfish-model",
       "repoUrl": "https://github.com/google/elephant-goldfish-model",
-      "stars": 25398,
+      "stars": 25698,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -3138,7 +3138,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -3149,7 +3149,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 15238,
+      "installs": 15418,
       "rank": 70
     },
     {
@@ -3162,9 +3162,9 @@ window.SKILLHUB_DATA = {
       "author": "Vincentwei1021",
       "repo": "Vincentwei1021/video-shotcraft",
       "repoUrl": "https://github.com/Vincentwei1021/video-shotcraft",
-      "stars": 25250,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 25533,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3184,7 +3184,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -3193,7 +3193,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 15150,
+      "installs": 15319,
       "rank": 71
     },
     {
@@ -3206,8 +3206,8 @@ window.SKILLHUB_DATA = {
       "author": "op7418",
       "repo": "op7418/Humanizer-zh",
       "repoUrl": "https://github.com/op7418/Humanizer-zh",
-      "stars": 24440,
-      "updatedDays": 74,
+      "stars": 24520,
+      "updatedDays": 75,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -3237,7 +3237,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 14664,
+      "installs": 14712,
       "rank": 72
     },
     {
@@ -3250,9 +3250,9 @@ window.SKILLHUB_DATA = {
       "author": "latent-spaces",
       "repo": "latent-spaces/brag",
       "repoUrl": "https://github.com/latent-spaces/brag",
-      "stars": 23507,
-      "updatedDays": 20,
-      "updated": "20 天前",
+      "stars": 23638,
+      "updatedDays": 21,
+      "updated": "21 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3272,7 +3272,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-15",
           "d": "索引自最近一次提交",
-          "t": "20 天前",
+          "t": "21 天前",
           "cur": true
         }
       ],
@@ -3281,7 +3281,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 14104,
+      "installs": 14182,
       "rank": 73
     },
     {
@@ -3294,9 +3294,9 @@ window.SKILLHUB_DATA = {
       "author": "KKKKhazix",
       "repo": "KKKKhazix/khazix-skills",
       "repoUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "stars": 22822,
-      "updatedDays": 17,
-      "updated": "17 天前",
+      "stars": 22842,
+      "updatedDays": 19,
+      "updated": "19 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3316,7 +3316,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-18",
           "d": "索引自最近一次提交",
-          "t": "17 天前",
+          "t": "19 天前",
           "cur": true
         }
       ],
@@ -3325,7 +3325,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 13693,
+      "installs": 13705,
       "rank": 74
     },
     {
@@ -3338,9 +3338,9 @@ window.SKILLHUB_DATA = {
       "author": "liyupi",
       "repo": "liyupi/ai-guide",
       "repoUrl": "https://github.com/liyupi/ai-guide",
-      "stars": 22692,
-      "updatedDays": 11,
-      "updated": "11 天前",
+      "stars": 22712,
+      "updatedDays": 12,
+      "updated": "12 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3360,7 +3360,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-25",
           "d": "索引自最近一次提交",
-          "t": "11 天前",
+          "t": "12 天前",
           "cur": true
         }
       ],
@@ -3369,7 +3369,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 13615,
+      "installs": 13627,
       "rank": 75
     },
     {
@@ -3378,13 +3378,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Cloud & Desktop IDE Framework",
       "license": "EPL-2.0",
-      "version": "2026-12-04",
+      "version": "2026-12-07",
       "author": "eclipse-theia",
       "repo": "eclipse-theia/theia",
       "repoUrl": "https://github.com/eclipse-theia/theia",
-      "stars": 21806,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 21809,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3400,9 +3400,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -3411,52 +3411,8 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 13083,
+      "installs": 13085,
       "rank": 76
-    },
-    {
-      "id": "notebooklm-py",
-      "name": "notebooklm-py",
-      "domain": "code",
-      "desc": "A Comprehensive Google Gemini Notebook Skill & Unofficial Python API. Full programmatic access to NotebookLM's features—including capabiliti",
-      "license": "MIT",
-      "version": "2026-12-04",
-      "author": "teng-lin",
-      "repo": "teng-lin/notebooklm-py",
-      "repoUrl": "https://github.com/teng-lin/notebooklm-py",
-      "stars": 20502,
-      "updatedDays": 1,
-      "updated": "昨天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\npip install \"notebooklm-py[android,browser]\"\nnotebooklm login --master-token --account you@example.com\nnotebooklm --backend android list --json\n\nuv tool install \"notebooklm-py[browser]\"   # or: pipx install \"notebooklm-py[browser]\"\nnotebooklm login                           # first run auto-downloads Chromium (~170 MB), then Google sign-in\nnotebooklm auth check --test --json        # verify: expect \"status\": \"ok\"\n\npython3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\\Scripts\\activate\npip install \"notebooklm-py[browser]\"\n\nuv add notebooklm-py                    # or, inside a virtualenv: pip install notebooklm-py\n\n# 1. Authenticate (opens browser)\nnotebooklm login\n# Or use Microsoft Edge (for orgs that require Edge for SSO)\n# notebooklm login --browser msedge\n# Or reuse cookies from an already-logged-in browser session\n# notebooklm login --browser-cookies chrome\n# notebooklm login --browser-cookies 'chrome::Profile 1'  # one Chromium profile\n# (combine with --profile to populate a specific profile;\n#  use --account / --all-accounts after auth inspect when several\n#  Google accounts are signed in)\n\n# 2. Create a notebook and add sources\nnotebooklm create \"My Research",
-      "readme": [
-        "pip install \"notebooklm-py[android,browser]\"",
-        "notebooklm login --master-token --account you@example.com",
-        "notebooklm --backend android list --json"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-04",
-          "d": "索引自最近一次提交",
-          "t": "昨天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 12301,
-      "rank": 77
     },
     {
       "id": "auto-claude-code-research-in-sleep",
@@ -3468,9 +3424,9 @@ window.SKILLHUB_DATA = {
       "author": "wanshuiyin",
       "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "repoUrl": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "stars": 20485,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 20532,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3490,7 +3446,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -3499,7 +3455,51 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 12291,
+      "installs": 12319,
+      "rank": 77
+    },
+    {
+      "id": "notebooklm-py",
+      "name": "notebooklm-py",
+      "domain": "code",
+      "desc": "A Comprehensive Google Gemini Notebook Skill & Unofficial Python API. Full programmatic access to NotebookLM's features—including capabiliti",
+      "license": "MIT",
+      "version": "2026-12-07",
+      "author": "teng-lin",
+      "repo": "teng-lin/notebooklm-py",
+      "repoUrl": "https://github.com/teng-lin/notebooklm-py",
+      "stars": 20513,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\npip install \"notebooklm-py[android,browser]\"\nnotebooklm login --master-token --account you@example.com\nnotebooklm --backend android list --json\n\nuv tool install \"notebooklm-py[browser]\"   # or: pipx install \"notebooklm-py[browser]\"\nnotebooklm login                           # first run auto-downloads Chromium (~170 MB), then Google sign-in\nnotebooklm auth check --test --json        # verify: expect \"status\": \"ok\"\n\npython3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\\Scripts\\activate\npip install \"notebooklm-py[browser]\"\n\nuv add notebooklm-py                    # or, inside a virtualenv: pip install notebooklm-py\n\n# 1. Authenticate (opens browser)\nnotebooklm login\n# Or use Microsoft Edge (for orgs that require Edge for SSO)\n# notebooklm login --browser msedge\n# Or reuse cookies from an already-logged-in browser session\n# notebooklm login --browser-cookies chrome\n# notebooklm login --browser-cookies 'chrome::Profile 1'  # one Chromium profile\n# (combine with --profile to populate a specific profile;\n#  use --account / --all-accounts after auth inspect when several\n#  Google accounts are signed in)\n\n# 2. Create a notebook and add sources\nnotebooklm create \"My Research",
+      "readme": [
+        "pip install \"notebooklm-py[android,browser]\"",
+        "notebooklm login --master-token --account you@example.com",
+        "notebooklm --backend android list --json"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-07",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 12307,
       "rank": 78
     },
     {
@@ -3512,8 +3512,8 @@ window.SKILLHUB_DATA = {
       "author": "tanweai",
       "repo": "tanweai/pua",
       "repoUrl": "https://github.com/tanweai/pua",
-      "stars": 19938,
-      "updatedDays": 88,
+      "stars": 19954,
+      "updatedDays": 89,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -3543,7 +3543,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 11962,
+      "installs": 11972,
       "rank": 79
     },
     {
@@ -3556,9 +3556,9 @@ window.SKILLHUB_DATA = {
       "author": "microsoft",
       "repo": "microsoft/SkillOpt",
       "repoUrl": "https://github.com/microsoft/SkillOpt",
-      "stars": 19625,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 19708,
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3578,7 +3578,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -3587,7 +3587,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 11775,
+      "installs": 11824,
       "rank": 80
     },
     {
@@ -3600,8 +3600,8 @@ window.SKILLHUB_DATA = {
       "author": "greensock",
       "repo": "greensock/gsap-skills",
       "repoUrl": "https://github.com/greensock/gsap-skills",
-      "stars": 19595,
-      "updatedDays": 129,
+      "stars": 19637,
+      "updatedDays": 130,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -3631,7 +3631,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 11757,
+      "installs": 11782,
       "rank": 81
     },
     {
@@ -3640,11 +3640,11 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "The open-source Claude Motion CapCut alternative",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "nexu-io",
       "repo": "nexu-io/openmotion",
       "repoUrl": "https://github.com/nexu-io/openmotion",
-      "stars": 18925,
+      "stars": 19036,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -3664,7 +3664,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -3675,7 +3675,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 11355,
+      "installs": 11421,
       "rank": 82
     },
     {
@@ -3688,9 +3688,9 @@ window.SKILLHUB_DATA = {
       "author": "muratcankoylan",
       "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
       "repoUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
-      "stars": 18489,
-      "updatedDays": 9,
-      "updated": "9 天前",
+      "stars": 18497,
+      "updatedDays": 10,
+      "updated": "10 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3710,7 +3710,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-27",
           "d": "索引自最近一次提交",
-          "t": "9 天前",
+          "t": "10 天前",
           "cur": true
         }
       ],
@@ -3719,8 +3719,50 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 11093,
+      "installs": 11098,
       "rank": 83
+    },
+    {
+      "id": "agent_skills",
+      "name": "agent_skills",
+      "domain": "code",
+      "desc": "A collection of skills for AI agents and chatbots.",
+      "license": "MIT",
+      "version": "2026-11-30",
+      "author": "janestreet",
+      "repo": "janestreet/agent_skills",
+      "repoUrl": "https://github.com/janestreet/agent_skills",
+      "stars": 17464,
+      "updatedDays": 6,
+      "updated": "6 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\n",
+      "readme": [
+        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
+      ],
+      "versions": [
+        {
+          "v": "2026-11-30",
+          "d": "索引自最近一次提交",
+          "t": "6 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 10478,
+      "rank": 84
     },
     {
       "id": "social-auto-upload",
@@ -3732,9 +3774,9 @@ window.SKILLHUB_DATA = {
       "author": "dreammis",
       "repo": "dreammis/social-auto-upload",
       "repoUrl": "https://github.com/dreammis/social-auto-upload",
-      "stars": 17299,
-      "updatedDays": 9,
-      "updated": "9 天前",
+      "stars": 17332,
+      "updatedDays": 10,
+      "updated": "10 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3754,7 +3796,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-27",
           "d": "索引自最近一次提交",
-          "t": "9 天前",
+          "t": "10 天前",
           "cur": true
         }
       ],
@@ -3763,8 +3805,52 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 10379,
-      "rank": 84
+      "installs": 10399,
+      "rank": 85
+    },
+    {
+      "id": "stitch",
+      "name": "stitch",
+      "domain": "code",
+      "desc": "A collection of agent skills and plugins for , following the open standard. Compatible with coding agents including Antigravity, Claude Code",
+      "license": "Apache-2.0",
+      "version": "2026-12-05",
+      "author": "google-labs-code",
+      "repo": "google-labs-code/stitch-skills",
+      "repoUrl": "https://github.com/google-labs-code/stitch-skills",
+      "stars": 17116,
+      "updatedDays": 1,
+      "updated": "昨天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "### Build (`stitch-build`)\n\nCode generation, framework integration, and asset compilation from Stitch designs.\n\n| Skill | Description | Prompt Example |\n|---|---|---|\n| [stitch::react-components](plugins/stitch-build/skills/react-components/) | Convert Stitch screens to React component systems with automated validation and design token consistency | · *\"Convert all screens in Stitch project `projects/123` to React components.\"*<br>· *\"Sync the app to the last updates of the Stitch project `13039335308618232534`.\"* |\n| [stitch::react-native](plugins/stitch-build/skills/react-native/) | Convert Stitch HTML designs to production-ready React Native components with StyleSheet and platform-specific code | · *\"Convert the Stitch design to React Native components with proper theme and navigation.\"*<br>· *\"Sync the app to the last updates of the Stitch project `13039335308618232534`.\"* |\n| [remotion](plugins/stitch-build/skills/remotion/) | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions and zooming | *\"Generate a walkthrough video of the Stitch project `projects/456`.\"* |\n| [shadcn-ui](plugins/stitch-build/skills/shadcn-ui/) | Expert guidance for int",
+      "readme": [
+        "Code generation, framework integration, and asset compilation from Stitch designs.",
+        "\"serverUrl\": \"https://stitch.googleapis.com/mcp\",",
+        "\"X-Goog-Api-Key\": \"YOUR_STITCH_API_KEY\""
+      ],
+      "versions": [
+        {
+          "v": "2026-12-05",
+          "d": "索引自最近一次提交",
+          "t": "昨天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 10269,
+      "rank": 86
     },
     {
       "id": "kubesphere",
@@ -3776,8 +3862,8 @@ window.SKILLHUB_DATA = {
       "author": "kubesphere",
       "repo": "kubesphere/kubesphere",
       "repoUrl": "https://github.com/kubesphere/kubesphere",
-      "stars": 17090,
-      "updatedDays": 144,
+      "stars": 17089,
+      "updatedDays": 145,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -3805,8 +3891,8 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 10254,
-      "rank": 85
+      "installs": 10253,
+      "rank": 87
     },
     {
       "id": "claude-obsidian",
@@ -3814,13 +3900,13 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "claude-obsidian: a free, open-source AI second brain for Obsidian and Claude Code, by Agrici Daniel.",
       "license": "MIT",
-      "version": "2026-12-03",
+      "version": "2026-12-06",
       "author": "AgriciDaniel",
       "repo": "AgriciDaniel/claude-obsidian",
       "repoUrl": "https://github.com/AgriciDaniel/claude-obsidian",
-      "stars": 16991,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 17016,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -3838,9 +3924,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-03",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -3849,62 +3935,20 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 10194,
-      "rank": 86
+      "installs": 10209,
+      "rank": 88
     },
     {
-      "id": "agent_skills",
-      "name": "agent_skills",
+      "id": "rea-video",
+      "name": "rea-video",
       "domain": "code",
-      "desc": "A collection of skills for AI agents and chatbots.",
-      "license": "MIT",
-      "version": "2026-11-30",
-      "author": "janestreet",
-      "repo": "janestreet/agent_skills",
-      "repoUrl": "https://github.com/janestreet/agent_skills",
-      "stars": 16945,
-      "updatedDays": 5,
-      "updated": "5 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\n",
-      "readme": [
-        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
-      ],
-      "versions": [
-        {
-          "v": "2026-11-30",
-          "d": "索引自最近一次提交",
-          "t": "5 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 10167,
-      "rank": 87
-    },
-    {
-      "id": "stitch",
-      "name": "stitch",
-      "domain": "code",
-      "desc": "A collection of agent skills and plugins for , following the open standard. Compatible with coding agents including Antigravity, Claude Code",
+      "desc": "Reverse-engineer any video.",
       "license": "Apache-2.0",
-      "version": "2026-12-05",
-      "author": "google-labs-code",
-      "repo": "google-labs-code/stitch-skills",
-      "repoUrl": "https://github.com/google-labs-code/stitch-skills",
-      "stars": 16861,
+      "version": "2026-12-07",
+      "author": "JuneYaooo",
+      "repo": "JuneYaooo/rea-video",
+      "repoUrl": "https://github.com/JuneYaooo/rea-video",
+      "stars": 16914,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -3916,15 +3960,15 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "### Build (`stitch-build`)\n\nCode generation, framework integration, and asset compilation from Stitch designs.\n\n| Skill | Description | Prompt Example |\n|---|---|---|\n| [stitch::react-components](plugins/stitch-build/skills/react-components/) | Convert Stitch screens to React component systems with automated validation and design token consistency | · *\"Convert all screens in Stitch project `projects/123` to React components.\"*<br>· *\"Sync the app to the last updates of the Stitch project `13039335308618232534`.\"* |\n| [stitch::react-native](plugins/stitch-build/skills/react-native/) | Convert Stitch HTML designs to production-ready React Native components with StyleSheet and platform-specific code | · *\"Convert the Stitch design to React Native components with proper theme and navigation.\"*<br>· *\"Sync the app to the last updates of the Stitch project `13039335308618232534`.\"* |\n| [remotion](plugins/stitch-build/skills/remotion/) | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions and zooming | *\"Generate a walkthrough video of the Stitch project `projects/456`.\"* |\n| [shadcn-ui](plugins/stitch-build/skills/shadcn-ui/) | Expert guidance for int",
+      "skillmd": "\nInstall https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4\n\n# Codex\ncodex plugin marketplace add JuneYaooo/rea-video\ncodex plugin add rea-video@rea-video\n\n# Claude Code\nclaude plugin marketplace add JuneYaooo/rea-video\nclaude plugin install rea-video@rea-video\n\n# Antigravity\nnpx skills add JuneYaooo/rea-video -g -a antigravity -y\n",
       "readme": [
-        "Code generation, framework integration, and asset compilation from Stitch designs.",
-        "\"serverUrl\": \"https://stitch.googleapis.com/mcp\",",
-        "\"X-Goog-Api-Key\": \"YOUR_STITCH_API_KEY\""
+        "Install https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4",
+        "codex plugin marketplace add JuneYaooo/rea-video",
+        "codex plugin add rea-video@rea-video"
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -3935,8 +3979,8 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 10116,
-      "rank": 88
+      "installs": 10148,
+      "rank": 89
     },
     {
       "id": "prompt-master",
@@ -3948,8 +3992,8 @@ window.SKILLHUB_DATA = {
       "author": "nidhinjs",
       "repo": "nidhinjs/prompt-master",
       "repoUrl": "https://github.com/nidhinjs/prompt-master",
-      "stars": 16615,
-      "updatedDays": 44,
+      "stars": 16687,
+      "updatedDays": 45,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -3979,51 +4023,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 9969,
-      "rank": 89
-    },
-    {
-      "id": "rea-video",
-      "name": "rea-video",
-      "domain": "code",
-      "desc": "Reverse-engineer any video.",
-      "license": "Apache-2.0",
-      "version": "2026-12-05",
-      "author": "JuneYaooo",
-      "repo": "JuneYaooo/rea-video",
-      "repoUrl": "https://github.com/JuneYaooo/rea-video",
-      "stars": 16577,
-      "updatedDays": 1,
-      "updated": "昨天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\nInstall https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4\n\n# Codex\ncodex plugin marketplace add JuneYaooo/rea-video\ncodex plugin add rea-video@rea-video\n\n# Claude Code\nclaude plugin marketplace add JuneYaooo/rea-video\nclaude plugin install rea-video@rea-video\n",
-      "readme": [
-        "Install https://github.com/JuneYaooo/rea-video, then break down this video: /path/to/video.mp4",
-        "codex plugin marketplace add JuneYaooo/rea-video",
-        "codex plugin add rea-video@rea-video"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-05",
-          "d": "索引自最近一次提交",
-          "t": "昨天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 9946,
+      "installs": 10012,
       "rank": 90
     },
     {
@@ -4032,11 +4032,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "https://github.com/user-attachments/assets/3856276b-23e9-455e-a564-b5f26f4f0e98",
       "license": "MIT",
-      "version": "2026-12-04",
+      "version": "2026-12-06",
       "author": "wasp-lang",
       "repo": "wasp-lang/open-saas",
       "repoUrl": "https://github.com/wasp-lang/open-saas",
-      "stars": 16549,
+      "stars": 16551,
       "updatedDays": 1,
       "updated": "昨天",
       "scan": {
@@ -4056,7 +4056,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
           "t": "昨天",
           "cur": true
@@ -4067,7 +4067,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 9929,
+      "installs": 9930,
       "rank": 91
     },
     {
@@ -4076,13 +4076,13 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Zvec is an open-source, in-process vector database — lightweight, lightning-fast, and designed to embed directly into applications. Battle-t",
       "license": "Apache-2.0",
-      "version": "2026-12-04",
+      "version": "2026-12-07",
       "author": "alibaba",
       "repo": "alibaba/zvec",
       "repoUrl": "https://github.com/alibaba/zvec",
-      "stars": 16320,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 16322,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4100,9 +4100,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -4111,7 +4111,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 9792,
+      "installs": 9793,
       "rank": 92
     },
     {
@@ -4124,8 +4124,8 @@ window.SKILLHUB_DATA = {
       "author": "travisvn",
       "repo": "travisvn/awesome-claude-skills",
       "repoUrl": "https://github.com/travisvn/awesome-claude-skills",
-      "stars": 16021,
-      "updatedDays": 221,
+      "stars": 16028,
+      "updatedDays": 222,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -4155,7 +4155,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 9612,
+      "installs": 9616,
       "rank": 93
     },
     {
@@ -4164,11 +4164,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Eigent is the open source Cowork desktop application, empowering you to build, manage, and deploy a custom AI workforce that can turn your m",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "eigent-ai",
       "repo": "eigent-ai/eigent",
       "repoUrl": "https://github.com/eigent-ai/eigent",
-      "stars": 15970,
+      "stars": 15978,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -4186,7 +4186,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -4197,7 +4197,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 9582,
+      "installs": 9586,
       "rank": 94
     },
     {
@@ -4206,13 +4206,13 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "cc-haha 是一个桌面端 Claude Code 工作台：多会话与全局搜索、分支 / Worktree 启动、Diff 审阅、内置浏览器预览、图形化权限审批、模型自选（Claude / ChatGPT / Grok / 预设 / 本地端点）、图片生成、MCP 与 SubAge",
       "license": "UNKNOWN",
-      "version": "2026-12-04",
+      "version": "2026-12-06",
       "author": "NanmiCoder",
       "repo": "NanmiCoder/cc-haha",
       "repoUrl": "https://github.com/NanmiCoder/cc-haha",
-      "stars": 15742,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 15762,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4228,9 +4228,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -4239,7 +4239,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 9445,
+      "installs": 9457,
       "rank": 95
     },
     {
@@ -4252,9 +4252,9 @@ window.SKILLHUB_DATA = {
       "author": "yusufkaraaslan",
       "repo": "yusufkaraaslan/Skill_Seekers",
       "repoUrl": "https://github.com/yusufkaraaslan/Skill_Seekers",
-      "stars": 15415,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 15426,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4274,7 +4274,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -4283,7 +4283,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 9249,
+      "installs": 9255,
       "rank": 96
     },
     {
@@ -4296,8 +4296,8 @@ window.SKILLHUB_DATA = {
       "author": "Orchestra-Research",
       "repo": "Orchestra-Research/AI-Research-SKILLs",
       "repoUrl": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "stars": 15048,
-      "updatedDays": 56,
+      "stars": 15074,
+      "updatedDays": 57,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -4327,7 +4327,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 9028,
+      "installs": 9044,
       "rank": 97
     },
     {
@@ -4336,13 +4336,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "The open-source AI workspace & Skills for creators",
       "license": "Apache-2.0",
-      "version": "2026-12-02",
+      "version": "2026-12-07",
       "author": "krillinai",
       "repo": "krillinai/OpenCreator",
       "repoUrl": "https://github.com/krillinai/OpenCreator",
-      "stars": 14858,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 14941,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4360,9 +4360,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-02",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -4371,52 +4371,8 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 8914,
+      "installs": 8964,
       "rank": 98
-    },
-    {
-      "id": "memu",
-      "name": "memU",
-      "domain": "data",
-      "desc": "Across Sessions. Across Agents. Across Devices.",
-      "license": "UNKNOWN",
-      "version": "2026-12-01",
-      "author": "NevaMind-AI",
-      "repo": "NevaMind-AI/memU",
-      "repoUrl": "https://github.com/NevaMind-AI/memU",
-      "stars": 14664,
-      "updatedDays": 5,
-      "updated": "5 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\nmemu-cola docs uninstall\nmemu-agent docs uninstall\n\nmemu-codex retrieve \"What should I remember about this project?\"\n# or: memu-claude-code / memu-cursor / memu-openclaw / memu-hermes / memu-workbuddy / memu-pi\n\npip install memu-cli         # library + memu + memu-codex CLIs\nnpx memu-cli --help          # CLI via npm launcher (engine: PyPI package memu-cli)\nuvx --from memu-cli memu     # CLI via uv, no install\n\nservice = MemoryService(\n    database_config={\"metadata_store\": {\"provider\": \"postgres\", \"dsn\": \"postgresql://...\"}},\n    embedding_profiles={\"default\": {\"provider\": \"jina\"}},\n)\n",
-      "readme": [
-        "memu-cola docs uninstall",
-        "memu-agent docs uninstall",
-        "memu-codex retrieve \"What should I remember about this project?\""
-      ],
-      "versions": [
-        {
-          "v": "2026-12-01",
-          "d": "索引自最近一次提交",
-          "t": "5 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "paperclip",
-        "archify",
-        "hyperframes"
-      ],
-      "installs": 8798,
-      "rank": 99
     },
     {
       "id": "ffmpeg",
@@ -4424,11 +4380,11 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "Give your coding agent a video editor.",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "kajisho5",
       "repo": "kajisho5/ffmpeg-skill",
       "repoUrl": "https://github.com/kajisho5/ffmpeg-skill",
-      "stars": 14612,
+      "stars": 14903,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -4448,7 +4404,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -4459,7 +4415,51 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 8767,
+      "installs": 8941,
+      "rank": 99
+    },
+    {
+      "id": "memu",
+      "name": "memU",
+      "domain": "code",
+      "desc": "Across Sessions. Across Agents. Across Devices.",
+      "license": "UNKNOWN",
+      "version": "2026-12-07",
+      "author": "NevaMind-AI",
+      "repo": "NevaMind-AI/memU",
+      "repoUrl": "https://github.com/NevaMind-AI/memU",
+      "stars": 14666,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\npnpm --dir docs install --frozen-lockfile\npnpm --dir docs dev\n\nmemu-cola docs uninstall\nmemu-agent docs uninstall\n\nmemu-codex retrieve \"What should I remember about this project?\"\n# or: memu-claude-code / memu-cursor / memu-openclaw / memu-hermes / memu-workbuddy / memu-pi\n\nuv tool install memu-cli     # isolated CLI install; uv manages Python\nnpx memu-cli --help          # CLI via npm launcher (engine: PyPI package memu-cli)\nuvx --from memu-cli memu     # CLI via uv, no install\n",
+      "readme": [
+        "pnpm --dir docs install --frozen-lockfile",
+        "pnpm --dir docs dev",
+        "memu-cola docs uninstall"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-07",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 8799,
       "rank": 100
     },
     {
@@ -4472,8 +4472,8 @@ window.SKILLHUB_DATA = {
       "author": "kangarooking",
       "repo": "kangarooking/cangjie-skill",
       "repoUrl": "https://github.com/kangarooking/cangjie-skill",
-      "stars": 13586,
-      "updatedDays": 65,
+      "stars": 13609,
+      "updatedDays": 66,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -4503,7 +4503,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 8151,
+      "installs": 8165,
       "rank": 101
     },
     {
@@ -4512,11 +4512,11 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "The world's first full-featured open-source AI Office suite.",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "genspark-ai",
       "repo": "genspark-ai/genoffice",
       "repoUrl": "https://github.com/genspark-ai/genoffice",
-      "stars": 13397,
+      "stars": 13433,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -4536,7 +4536,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -4547,7 +4547,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 8038,
+      "installs": 8059,
       "rank": 102
     },
     {
@@ -4556,11 +4556,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "GEO-first, SEO-supported. Optimize websites for AI-powered search engines",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "zubair-trabzada",
       "repo": "zubair-trabzada/geo-seo-claude",
       "repoUrl": "https://github.com/zubair-trabzada/geo-seo-claude",
-      "stars": 12157,
+      "stars": 12179,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -4580,7 +4580,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -4591,7 +4591,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 7294,
+      "installs": 7307,
       "rank": 103
     },
     {
@@ -4604,9 +4604,9 @@ window.SKILLHUB_DATA = {
       "author": "SnailSploit",
       "repo": "SnailSploit/Claude-Red",
       "repoUrl": "https://github.com/SnailSploit/Claude-Red",
-      "stars": 11943,
-      "updatedDays": 18,
-      "updated": "18 天前",
+      "stars": 11967,
+      "updatedDays": 19,
+      "updated": "19 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4626,7 +4626,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-17",
           "d": "索引自最近一次提交",
-          "t": "18 天前",
+          "t": "19 天前",
           "cur": true
         }
       ],
@@ -4635,7 +4635,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 7165,
+      "installs": 7180,
       "rank": 104
     },
     {
@@ -4648,8 +4648,8 @@ window.SKILLHUB_DATA = {
       "author": "Jakeschincariol",
       "repo": "Jakeschincariol/replica-skill",
       "repoUrl": "https://github.com/Jakeschincariol/replica-skill",
-      "stars": 11653,
-      "updatedDays": 63,
+      "stars": 11746,
+      "updatedDays": 65,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -4679,7 +4679,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 6991,
+      "installs": 7047,
       "rank": 105
     },
     {
@@ -4692,9 +4692,9 @@ window.SKILLHUB_DATA = {
       "author": "Ryze-AI-Adgent",
       "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "repoUrl": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "stars": 11585,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 11743,
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4714,7 +4714,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-03",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -4723,7 +4723,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 6951,
+      "installs": 7045,
       "rank": 106
     },
     {
@@ -4736,9 +4736,9 @@ window.SKILLHUB_DATA = {
       "author": "AgriciDaniel",
       "repo": "AgriciDaniel/claude-ads",
       "repoUrl": "https://github.com/AgriciDaniel/claude-ads",
-      "stars": 11574,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 11602,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -4758,7 +4758,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -4767,7 +4767,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 6944,
+      "installs": 6961,
       "rank": 107
     },
     {
@@ -4780,8 +4780,8 @@ window.SKILLHUB_DATA = {
       "author": "Jakeschincariol",
       "repo": "Jakeschincariol/day-trader-skill",
       "repoUrl": "https://github.com/Jakeschincariol/day-trader-skill",
-      "stars": 11135,
-      "updatedDays": 46,
+      "stars": 11256,
+      "updatedDays": 47,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -4811,7 +4811,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 6681,
+      "installs": 6753,
       "rank": 108
     },
     {
@@ -4824,8 +4824,8 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/zhangxuefeng-skill",
       "repoUrl": "https://github.com/alchaincyf/zhangxuefeng-skill",
-      "stars": 10876,
-      "updatedDays": 54,
+      "stars": 10879,
+      "updatedDays": 55,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -4855,7 +4855,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 6525,
+      "installs": 6527,
       "rank": 109
     },
     {
@@ -4868,8 +4868,8 @@ window.SKILLHUB_DATA = {
       "author": "ykdojo",
       "repo": "ykdojo/claude-code-tips",
       "repoUrl": "https://github.com/ykdojo/claude-code-tips",
-      "stars": 10423,
-      "updatedDays": 72,
+      "stars": 10426,
+      "updatedDays": 73,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -4899,7 +4899,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 6253,
+      "installs": 6255,
       "rank": 110
     },
     {
@@ -4908,11 +4908,11 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "Scale your faceless channel with automated stickman animations.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "kaomei",
       "repo": "kaomei/stickman-video-director",
       "repoUrl": "https://github.com/kaomei/stickman-video-director",
-      "stars": 10128,
+      "stars": 10305,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -4932,7 +4932,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -4943,8 +4943,52 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 6076,
+      "installs": 6183,
       "rank": 111
+    },
+    {
+      "id": "claude-trading",
+      "name": "claude-trading",
+      "domain": "code",
+      "desc": "Data handling:",
+      "license": "MIT",
+      "version": "2026-12-07",
+      "author": "tradermonty",
+      "repo": "tradermonty/claude-trading-skills",
+      "repoUrl": "https://github.com/tradermonty/claude-trading-skills",
+      "stars": 10124,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\npython3 scripts/sync_plugin_skills.py\npython3 scripts/sync_plugin_skills.py --check\n\n# Any agent that reads .agents/plugins/marketplace.json:\n# add this repository as a marketplace, then install e.g.\n# trading-skills-analysis@claude-trading-skills\n\n# Codex\ncodex plugin marketplace add tradermonty/claude-trading-skills\ncodex plugin add trading-skills-analysis@claude-trading-skills\n\n# Claude Code\nclaude plugin marketplace add tradermonty/claude-trading-skills\nclaude plugin install trading-skills-analysis@claude-trading-skills\n\n  python3 scripts/package_skills.py --skill <skill-name>\n  \n  export ALPACA_API_KEY=\"your_api_key_id\"\n  export ALPACA_SECRET_KEY=\"your_secret_key\"\n  export ALPACA_PAPER=\"true\"  # or \"false\" for live trading\n  ",
+      "readme": [
+        "python3 scripts/sync_plugin_skills.py",
+        "python3 scripts/sync_plugin_skills.py --check",
+        "codex plugin marketplace add tradermonty/claude-trading-skills"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-07",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 6074,
+      "rank": 112
     },
     {
       "id": "universal-modder",
@@ -4952,11 +4996,11 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "Skills, tools and a shared knowledge base that let any AI coding agent mod almost any PC game you own.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "rehan-remade",
       "repo": "rehan-remade/universal-modder",
       "repoUrl": "https://github.com/rehan-remade/universal-modder",
-      "stars": 10072,
+      "stars": 10089,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -4976,7 +5020,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -4987,8 +5031,8 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 6043,
-      "rank": 112
+      "installs": 6053,
+      "rank": 113
     },
     {
       "id": "claude-code-infrastructure-showcase",
@@ -5000,8 +5044,8 @@ window.SKILLHUB_DATA = {
       "author": "diet103",
       "repo": "diet103/claude-code-infrastructure-showcase",
       "repoUrl": "https://github.com/diet103/claude-code-infrastructure-showcase",
-      "stars": 10060,
-      "updatedDays": 145,
+      "stars": 10059,
+      "updatedDays": 146,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -5031,51 +5075,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 6036,
-      "rank": 113
-    },
-    {
-      "id": "claude-trading",
-      "name": "claude-trading",
-      "domain": "code",
-      "desc": "Data handling:",
-      "license": "MIT",
-      "version": "2026-12-06",
-      "author": "tradermonty",
-      "repo": "tradermonty/claude-trading-skills",
-      "repoUrl": "https://github.com/tradermonty/claude-trading-skills",
-      "stars": 9977,
-      "updatedDays": 0,
-      "updated": "今天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\npython3 scripts/sync_plugin_skills.py\npython3 scripts/sync_plugin_skills.py --check\n\n# Any agent that reads .agents/plugins/marketplace.json:\n# add this repository as a marketplace, then install e.g.\n# trading-skills-analysis@claude-trading-skills\n\n# Codex\ncodex plugin marketplace add tradermonty/claude-trading-skills\ncodex plugin add trading-skills-analysis@claude-trading-skills\n\n# Claude Code\nclaude plugin marketplace add tradermonty/claude-trading-skills\nclaude plugin install trading-skills-analysis@claude-trading-skills\n\n  python3 scripts/package_skills.py --skill <skill-name>\n  \n  export ALPACA_API_KEY=\"your_api_key_id\"\n  export ALPACA_SECRET_KEY=\"your_secret_key\"\n  export ALPACA_PAPER=\"true\"  # or \"false\" for live trading\n  ",
-      "readme": [
-        "python3 scripts/sync_plugin_skills.py",
-        "python3 scripts/sync_plugin_skills.py --check",
-        "codex plugin marketplace add tradermonty/claude-trading-skills"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-06",
-          "d": "索引自最近一次提交",
-          "t": "今天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 5986,
+      "installs": 6035,
       "rank": 114
     },
     {
@@ -5084,13 +5084,13 @@ window.SKILLHUB_DATA = {
       "domain": "design",
       "desc": "The deterministic engineering environment for the AI agent you already use.",
       "license": "MIT",
-      "version": "2026-12-04",
+      "version": "2026-12-06",
       "author": "Gentleman-Programming",
       "repo": "Gentleman-Programming/gentle-ai",
       "repoUrl": "https://github.com/Gentleman-Programming/gentle-ai",
-      "stars": 9786,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 9811,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5108,9 +5108,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -5119,7 +5119,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 5871,
+      "installs": 5886,
       "rank": 115
     },
     {
@@ -5132,8 +5132,8 @@ window.SKILLHUB_DATA = {
       "author": "eze-is",
       "repo": "eze-is/web-access",
       "repoUrl": "https://github.com/eze-is/web-access",
-      "stars": 9527,
-      "updatedDays": 53,
+      "stars": 9528,
+      "updatedDays": 54,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -5167,94 +5167,6 @@ window.SKILLHUB_DATA = {
       "rank": 116
     },
     {
-      "id": "oh-story-claudecode",
-      "name": "oh-story-claudecode",
-      "domain": "data",
-      "desc": "网文写作 skill 包：扫榜、拆文、写作、去AI味、封面图一套流程，装进你正在用的编程 Agent。",
-      "license": "MIT",
-      "version": "2026-12-06",
-      "author": "zenstory-ai",
-      "repo": "zenstory-ai/oh-story-claudecode",
-      "repoUrl": "https://github.com/zenstory-ai/oh-story-claudecode",
-      "stars": 9182,
-      "updatedDays": 0,
-      "updated": "今天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## 当前位置\n- 当前章：第21章   卷：第一卷·军宣整顿   故事时间：《如愿》点击破亿后的第二天夜里\n\n## 长期约束\n- 军宣爽点必须通过作品效果、传播数据和围观反应链兑现，不能只靠系统播报。\n- 钟嘉嘉未公开的军方培养安排属于作者真相，正文揭示前不能当成读者已知。\n\n## 活跃伏笔\n- F054｜谭守义已给邻市地址，江晨定次日上门听故事｜埋第20章｜第22章｜高\n- F057｜谭守义有个讲了五十年没人听全过的故事，内容未揭示｜埋第21章｜第22章｜高\n- F055｜《离别开出花》伴奏已定为任务三作品，只弹过旋律，词未写｜埋第20章｜第25章｜高\n\n## 下一章承诺\n- 江晨向周薄森请假出营，赴邻市听谭守义讲完整故事并录音，揭示F057。\n\nnpx skills add zenstory-ai/oh-story-claudecode -y -g\n\n安装这个 skill https://github.com/zenstory-ai/oh-story-claudecode\n\n## 当前位置\n- 当前章：第21章   卷：第一卷·军宣整顿   故事时间：《如愿》点击破亿后的第二天夜里\n\n## 长期约束\n- 军宣爽点必须通过作品效果、传播数据和围观反应链兑现，不能只靠系统播报。\n- 钟嘉嘉未公开的军方培养安排属于作者真相，正文揭示前不能当成读者已知。\n\n## 活跃伏笔\n- F054｜谭守义已给邻市地址，江晨定次日上门听故事｜埋第20章｜第22章｜高\n- F057｜谭守义有个讲了五十年没人听全过的故事，内容未揭示｜埋第21章｜第22章｜高\n- F055｜《离别开出花》伴奏已定为任务三作品，只弹过旋律，词未写｜埋第20章｜第25章｜高\n\n## 下一章承诺\n- 江晨向周薄森请假出营，赴邻市听谭守义讲完整故事并录音，揭示F057。\n\n细纲       细纲_第022章.md              白话三列细纲：这章怎么走、分场、8 个情节点三列表格与账目核对，check-outline-contract.js 0 阻断\n章级检查   storyctl.js chapter check   ready · 可见字数 2308 / 目标 2300（短段 28%，叙述句中位 17.5 字）\n             ├ check-ai-patterns.js     0 命中\n             ├ check-degeneration.js    0 命中\n             └ normalize-punctuation    0 命中\n追踪提交   storyctl.js chapter commit  tracking_committed=true · state_revision 2 → 3\n追踪文件   tracking_commit.js",
-      "readme": [
-        "- 当前章：第21章 卷：第一卷·军宣整顿 故事时间：《如愿》点击破亿后的第二天夜里",
-        "- 军宣爽点必须通过作品效果、传播数据和围观反应链兑现，不能只靠系统播报。",
-        "- 钟嘉嘉未公开的军方培养安排属于作者真相，正文揭示前不能当成读者已知。"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-06",
-          "d": "索引自最近一次提交",
-          "t": "今天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "paperclip",
-        "archify",
-        "hyperframes"
-      ],
-      "installs": 5509,
-      "rank": 117
-    },
-    {
-      "id": "awesome-agentic-ai-zh",
-      "name": "awesome-agentic-ai-zh",
-      "domain": "code",
-      "desc": "🤖 一張從「AI Agent 是什麼」走到「能做出可靠系統」的學習地圖",
-      "license": "MIT",
-      "version": "2026-12-06",
-      "author": "WenyuChiou",
-      "repo": "WenyuChiou/awesome-agentic-ai-zh",
-      "repoUrl": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
-      "stars": 9141,
-      "updatedDays": 0,
-      "updated": "今天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\ngit clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git\ncd awesome-agentic-ai-zh\n\n@misc{awesome_agentic_ai_zh_2026,\n  title = {awesome-agentic-ai-zh: A Structured Learning Roadmap for Agentic AI},\n  author = {Chiou, Wenyu},\n  year = {2026},\n  url = {https://github.com/WenyuChiou/awesome-agentic-ai-zh}\n}\n",
-      "readme": [
-        "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git",
-        "cd awesome-agentic-ai-zh",
-        "@misc{awesome_agentic_ai_zh_2026,"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-06",
-          "d": "索引自最近一次提交",
-          "t": "今天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 5484,
-      "rank": 118
-    },
-    {
       "id": "marketing-engineering",
       "name": "marketing-engineering",
       "domain": "test",
@@ -5264,9 +5176,9 @@ window.SKILLHUB_DATA = {
       "author": "Ryze-AI-Adgent",
       "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
       "repoUrl": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 9137,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 9248,
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5286,7 +5198,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-03",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -5295,7 +5207,95 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 5482,
+      "installs": 5548,
+      "rank": 117
+    },
+    {
+      "id": "oh-story-claudecode",
+      "name": "oh-story-claudecode",
+      "domain": "data",
+      "desc": "网文写作 skill 包：扫榜、拆文、写作、去AI味、封面图一套流程，装进你正在用的编程 Agent。",
+      "license": "MIT",
+      "version": "2026-12-06",
+      "author": "zenstory-ai",
+      "repo": "zenstory-ai/oh-story-claudecode",
+      "repoUrl": "https://github.com/zenstory-ai/oh-story-claudecode",
+      "stars": 9218,
+      "updatedDays": 1,
+      "updated": "昨天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## 当前位置\n- 当前章：第21章   卷：第一卷·军宣整顿   故事时间：《如愿》点击破亿后的第二天夜里\n\n## 长期约束\n- 军宣爽点必须通过作品效果、传播数据和围观反应链兑现，不能只靠系统播报。\n- 钟嘉嘉未公开的军方培养安排属于作者真相，正文揭示前不能当成读者已知。\n\n## 活跃伏笔\n- F054｜谭守义已给邻市地址，江晨定次日上门听故事｜埋第20章｜第22章｜高\n- F057｜谭守义有个讲了五十年没人听全过的故事，内容未揭示｜埋第21章｜第22章｜高\n- F055｜《离别开出花》伴奏已定为任务三作品，只弹过旋律，词未写｜埋第20章｜第25章｜高\n\n## 下一章承诺\n- 江晨向周薄森请假出营，赴邻市听谭守义讲完整故事并录音，揭示F057。\n\nnpx skills add zenstory-ai/oh-story-claudecode -y -g\n\n安装这个 skill https://github.com/zenstory-ai/oh-story-claudecode\n\n## 当前位置\n- 当前章：第21章   卷：第一卷·军宣整顿   故事时间：《如愿》点击破亿后的第二天夜里\n\n## 长期约束\n- 军宣爽点必须通过作品效果、传播数据和围观反应链兑现，不能只靠系统播报。\n- 钟嘉嘉未公开的军方培养安排属于作者真相，正文揭示前不能当成读者已知。\n\n## 活跃伏笔\n- F054｜谭守义已给邻市地址，江晨定次日上门听故事｜埋第20章｜第22章｜高\n- F057｜谭守义有个讲了五十年没人听全过的故事，内容未揭示｜埋第21章｜第22章｜高\n- F055｜《离别开出花》伴奏已定为任务三作品，只弹过旋律，词未写｜埋第20章｜第25章｜高\n\n## 下一章承诺\n- 江晨向周薄森请假出营，赴邻市听谭守义讲完整故事并录音，揭示F057。\n\n细纲       细纲_第022章.md              白话三列细纲：这章怎么走、分场、8 个情节点三列表格与账目核对，check-outline-contract.js 0 阻断\n章级检查   storyctl.js chapter check   ready · 可见字数 2308 / 目标 2300（短段 28%，叙述句中位 17.5 字）\n             ├ check-ai-patterns.js     0 命中\n             ├ check-degeneration.js    0 命中\n             └ normalize-punctuation    0 命中\n追踪提交   storyctl.js chapter commit  tracking_committed=true · state_revision 2 → 3\n追踪文件   tracking_commit.js",
+      "readme": [
+        "- 当前章：第21章 卷：第一卷·军宣整顿 故事时间：《如愿》点击破亿后的第二天夜里",
+        "- 军宣爽点必须通过作品效果、传播数据和围观反应链兑现，不能只靠系统播报。",
+        "- 钟嘉嘉未公开的军方培养安排属于作者真相，正文揭示前不能当成读者已知。"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-06",
+          "d": "索引自最近一次提交",
+          "t": "昨天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "paperclip",
+        "archify",
+        "hyperframes"
+      ],
+      "installs": 5530,
+      "rank": 118
+    },
+    {
+      "id": "awesome-agentic-ai-zh",
+      "name": "awesome-agentic-ai-zh",
+      "domain": "code",
+      "desc": "🤖 一張從「AI Agent 是什麼」走到「能做出可靠系統」的學習地圖",
+      "license": "MIT",
+      "version": "2026-12-07",
+      "author": "WenyuChiou",
+      "repo": "WenyuChiou/awesome-agentic-ai-zh",
+      "repoUrl": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+      "stars": 9179,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\ngit clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git\ncd awesome-agentic-ai-zh\n\n@misc{awesome_agentic_ai_zh_2026,\n  title = {awesome-agentic-ai-zh: A Structured Learning Roadmap for Agentic AI},\n  author = {Chiou, Wenyu},\n  year = {2026},\n  url = {https://github.com/WenyuChiou/awesome-agentic-ai-zh}\n}\n",
+      "readme": [
+        "git clone https://github.com/WenyuChiou/awesome-agentic-ai-zh.git",
+        "cd awesome-agentic-ai-zh",
+        "@misc{awesome_agentic_ai_zh_2026,"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-07",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 5507,
       "rank": 119
     },
     {
@@ -5308,8 +5308,8 @@ window.SKILLHUB_DATA = {
       "author": "ScrapeCreators",
       "repo": "ScrapeCreators/social-media-research-skills",
       "repoUrl": "https://github.com/ScrapeCreators/social-media-research-skills",
-      "stars": 8903,
-      "updatedDays": 101,
+      "stars": 8981,
+      "updatedDays": 102,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -5339,7 +5339,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 5341,
+      "installs": 5388,
       "rank": 120
     },
     {
@@ -5352,8 +5352,8 @@ window.SKILLHUB_DATA = {
       "author": "SimoneAvogadro",
       "repo": "SimoneAvogadro/android-reverse-engineering-skill",
       "repoUrl": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
-      "stars": 8865,
-      "updatedDays": 55,
+      "stars": 8868,
+      "updatedDays": 56,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -5383,7 +5383,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 5319,
+      "installs": 5320,
       "rank": 121
     },
     {
@@ -5396,8 +5396,8 @@ window.SKILLHUB_DATA = {
       "author": "Master-cai",
       "repo": "Master-cai/Research-Paper-Writing-Skills",
       "repoUrl": "https://github.com/Master-cai/Research-Paper-Writing-Skills",
-      "stars": 8836,
-      "updatedDays": 166,
+      "stars": 8863,
+      "updatedDays": 167,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -5427,96 +5427,8 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 5301,
+      "installs": 5317,
       "rank": 122
-    },
-    {
-      "id": "superpowers-zh",
-      "name": "superpowers-zh",
-      "domain": "doc",
-      "desc": "Chinese community edition of — 21 skills across 26 AI coding tools, including full translations and China-specific development skills.",
-      "license": "MIT",
-      "version": "2026-12-01",
-      "author": "jnMetaCode",
-      "repo": "jnMetaCode/superpowers-zh",
-      "repoUrl": "https://github.com/jnMetaCode/superpowers-zh",
-      "stars": 8676,
-      "updatedDays": 5,
-      "updated": "5 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## ❤️ 赞助商 &nbsp;<sub>🙏 想出现在这里？联系 **jnMetaCode@qq.com** 赞助</sub>\n\n<p align=\"center\">\n  <a href=\"https://apinebula.ai/1Axi9F\">\n    <img src=\"assets/sponsors/apinebula.png\" alt=\"APINEBULA —— 企业级 AI 聚合平台，一个接口接入 Claude、GPT、Gemini 等全球顶尖模型，价格低至 1 折\" width=\"100%\">\n  </a>\n</p>\n\n感谢 [APINEBULA](https://apinebula.ai/1Axi9F) 大屏赞助本项目！APINEBULA 是银河录像局旗下的企业级 AI 聚合平台，背靠大平台资源，面向开发者、团队与企业用户提供稳定、高性价比的大模型 API 接入服务。平台聚合 Claude、GPT、Gemini 等主流满血模型，一个接口接入全球顶尖 AI 大模型，各大模型价格低至 1 折起，支持企业级高并发、正式合同、对公打款与开票服务，适合 AI 编程、Agent 开发、业务系统集成等多种场景！\n\n🎁 **通过[此链接](https://apinebula.ai/1Axi9F)注册并在充值时填写 `agent` 优惠码可享 9 折优惠！**\n\n<hr>\n\n<table>\n<tr>\n<td width=\"25%\">\n  <a href=\"https://modelgo.ai/?utm_source=superpowers-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=superpowers-zh&amp;ad_group_id=readme\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/modelgo-white.svg\">\n      <img src=\"assets/sponsors/modelgo-black.svg\" alt=\"ModelGo\" width=\"100%\">\n    </picture>\n  </a>\n</td>\n<td width=\"75%\" valign=\"middle\">\n\n[ModelGo](https://modelgo.ai/?utm_source=superpowers-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=superpowers-zh&ad_group_id=readme) 是稳定的企业级 AI 大模型 A",
-      "readme": [
-        "感谢 大屏赞助本项目！APINEBULA 是银河录像局旗下的企业级 AI 聚合平台，背靠大平台资源，面向开发者、团队与企业用户提供稳定、高性价比的大模型 API 接入服务。平台聚合 Claude、GPT、Gemini 等主流满血模型，一个接口接入全球顶尖 AI 大模型，各大模型价格低至 1 折起，支持企业级高并发、正式合同、对公打款与开票服务，适合 AI 编程、Agent 开发、业务系统集成等多种",
-        "🎁 通过注册并在充值时填写 agent 优惠码可享 9 折优惠！",
-        "是稳定的企业级 AI 大模型 API 平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等最新主流模型，兼容 OpenAI 与 Anthropic 协议。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-01",
-          "d": "索引自最近一次提交",
-          "t": "5 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "humanizer",
-        "academic-research",
-        "librechat"
-      ],
-      "installs": 5205,
-      "rank": 123
-    },
-    {
-      "id": "google-maps-scraper",
-      "name": "google-maps-scraper",
-      "domain": "data",
-      "desc": "Modes & data",
-      "license": "MIT",
-      "version": "2026-12-04",
-      "author": "gosom",
-      "repo": "gosom/google-maps-scraper",
-      "repoUrl": "https://github.com/gosom/google-maps-scraper",
-      "stars": 8641,
-      "updatedDays": 1,
-      "updated": "昨天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## Community\n\n[![Discord](https://img.shields.io/badge/Discord-Join%20Our%20Server-7289DA?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/fpaAVhNCCu)\n\nGet setup help, share your results, and discuss ideas with other users.\n\nFind up to 10 cafés within 2 km of central Athens, Greece. Show me three with their addresses and ratings, and give me the full CSV.\n\nmkdir -p gmaps-output\nprintf '%s\\n' 'cafes in Athens, Greece' > gmaps-queries.txt\n\ndocker run --rm \\\n  -v gmaps-playwright-cache:/opt \\\n  -v \"$PWD/gmaps-queries.txt:/queries.txt:ro\" \\\n  -v \"$PWD/gmaps-output:/out\" \\\n  gosom/google-maps-scraper \\\n  -input /queries.txt \\\n  -results /out/results.csv \\\n  -depth 1 \\\n  -exit-on-inactivity 3m\n\nmkdir -p gmapsdata\n\ndocker run --rm \\\n  -v gmaps-playwright-cache:/opt \\\n  -v \"$PWD/gmapsdata:/gmapsdata\" \\\n  -p 8080:8080 \\\n  gosom/google-maps-scraper \\\n  -data-folder /gmapsdata\n\nSet up Google Maps Scraper for this client. Use the current checkout if available,\nor clone https://github.com/gosom/google-maps-scraper.\nFollow the manual setup steps in the README and install the skill from the same checkout.\nVerify the connection. If I need a new session, tell me how to open it.",
-      "readme": [
-        "Get setup help, share your results, and discuss ideas with other users.",
-        "Find up to 10 cafés within 2 km of central Athens, Greece. Show me three with their addresses and ratings, and give me the full CSV.",
-        "mkdir -p gmaps-output"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-04",
-          "d": "索引自最近一次提交",
-          "t": "昨天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "paperclip",
-        "archify",
-        "hyperframes"
-      ],
-      "installs": 5184,
-      "rank": 124
     },
     {
       "id": "logo-design",
@@ -5528,9 +5440,9 @@ window.SKILLHUB_DATA = {
       "author": "kaankiziltug",
       "repo": "kaankiziltug/logo-design-skill",
       "repoUrl": "https://github.com/kaankiziltug/logo-design-skill",
-      "stars": 8603,
-      "updatedDays": 22,
-      "updated": "22 天前",
+      "stars": 8714,
+      "updatedDays": 23,
+      "updated": "23 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5550,7 +5462,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-13",
           "d": "索引自最近一次提交",
-          "t": "22 天前",
+          "t": "23 天前",
           "cur": true
         }
       ],
@@ -5559,7 +5471,95 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 5161,
+      "installs": 5228,
+      "rank": 123
+    },
+    {
+      "id": "superpowers-zh",
+      "name": "superpowers-zh",
+      "domain": "doc",
+      "desc": "Chinese community edition of — 21 skills across 26 AI coding tools, including full translations and China-specific development skills.",
+      "license": "MIT",
+      "version": "2026-12-01",
+      "author": "jnMetaCode",
+      "repo": "jnMetaCode/superpowers-zh",
+      "repoUrl": "https://github.com/jnMetaCode/superpowers-zh",
+      "stars": 8681,
+      "updatedDays": 6,
+      "updated": "6 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## ❤️ 赞助商 &nbsp;<sub>🙏 想出现在这里？联系 **jnMetaCode@qq.com** 赞助</sub>\n\n<p align=\"center\">\n  <a href=\"https://apinebula.ai/1Axi9F\">\n    <img src=\"assets/sponsors/apinebula.png\" alt=\"APINEBULA —— 企业级 AI 聚合平台，一个接口接入 Claude、GPT、Gemini 等全球顶尖模型，价格低至 1 折\" width=\"100%\">\n  </a>\n</p>\n\n感谢 [APINEBULA](https://apinebula.ai/1Axi9F) 大屏赞助本项目！APINEBULA 是银河录像局旗下的企业级 AI 聚合平台，背靠大平台资源，面向开发者、团队与企业用户提供稳定、高性价比的大模型 API 接入服务。平台聚合 Claude、GPT、Gemini 等主流满血模型，一个接口接入全球顶尖 AI 大模型，各大模型价格低至 1 折起，支持企业级高并发、正式合同、对公打款与开票服务，适合 AI 编程、Agent 开发、业务系统集成等多种场景！\n\n🎁 **通过[此链接](https://apinebula.ai/1Axi9F)注册并在充值时填写 `agent` 优惠码可享 9 折优惠！**\n\n<hr>\n\n<table>\n<tr>\n<td width=\"25%\">\n  <a href=\"https://modelgo.ai/?utm_source=superpowers-zh&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=superpowers-zh&amp;ad_group_id=readme\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/sponsors/modelgo-white.svg\">\n      <img src=\"assets/sponsors/modelgo-black.svg\" alt=\"ModelGo\" width=\"100%\">\n    </picture>\n  </a>\n</td>\n<td width=\"75%\" valign=\"middle\">\n\n[ModelGo](https://modelgo.ai/?utm_source=superpowers-zh&utm_medium=sponsorship&utm_content=readme&campaign_id=superpowers-zh&ad_group_id=readme) 是稳定的企业级 AI 大模型 A",
+      "readme": [
+        "感谢 大屏赞助本项目！APINEBULA 是银河录像局旗下的企业级 AI 聚合平台，背靠大平台资源，面向开发者、团队与企业用户提供稳定、高性价比的大模型 API 接入服务。平台聚合 Claude、GPT、Gemini 等主流满血模型，一个接口接入全球顶尖 AI 大模型，各大模型价格低至 1 折起，支持企业级高并发、正式合同、对公打款与开票服务，适合 AI 编程、Agent 开发、业务系统集成等多种",
+        "🎁 通过注册并在充值时填写 agent 优惠码可享 9 折优惠！",
+        "是稳定的企业级 AI 大模型 API 平台，一个 API Key 即可调用 Claude、GPT、Gemini、DeepSeek 等最新主流模型，兼容 OpenAI 与 Anthropic 协议。调用费用逐笔可查，提供可视化看板，支持预算与消费上限管理。"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-01",
+          "d": "索引自最近一次提交",
+          "t": "6 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "humanizer",
+        "academic-research",
+        "librechat"
+      ],
+      "installs": 5208,
+      "rank": 124
+    },
+    {
+      "id": "google-maps-scraper",
+      "name": "google-maps-scraper",
+      "domain": "data",
+      "desc": "Modes & data",
+      "license": "MIT",
+      "version": "2026-12-04",
+      "author": "gosom",
+      "repo": "gosom/google-maps-scraper",
+      "repoUrl": "https://github.com/gosom/google-maps-scraper",
+      "stars": 8660,
+      "updatedDays": 2,
+      "updated": "2 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## Community\n\n[![Discord](https://img.shields.io/badge/Discord-Join%20Our%20Server-7289DA?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/fpaAVhNCCu)\n\nGet setup help, share your results, and discuss ideas with other users.\n\nFind up to 10 cafés within 2 km of central Athens, Greece. Show me three with their addresses and ratings, and give me the full CSV.\n\nmkdir -p gmaps-output\nprintf '%s\\n' 'cafes in Athens, Greece' > gmaps-queries.txt\n\ndocker run --rm \\\n  -v gmaps-playwright-cache:/opt \\\n  -v \"$PWD/gmaps-queries.txt:/queries.txt:ro\" \\\n  -v \"$PWD/gmaps-output:/out\" \\\n  gosom/google-maps-scraper \\\n  -input /queries.txt \\\n  -results /out/results.csv \\\n  -depth 1 \\\n  -exit-on-inactivity 3m\n\nmkdir -p gmapsdata\n\ndocker run --rm \\\n  -v gmaps-playwright-cache:/opt \\\n  -v \"$PWD/gmapsdata:/gmapsdata\" \\\n  -p 8080:8080 \\\n  gosom/google-maps-scraper \\\n  -data-folder /gmapsdata\n\nSet up Google Maps Scraper for this client. Use the current checkout if available,\nor clone https://github.com/gosom/google-maps-scraper.\nFollow the manual setup steps in the README and install the skill from the same checkout.\nVerify the connection. If I need a new session, tell me how to open it.",
+      "readme": [
+        "Get setup help, share your results, and discuss ideas with other users.",
+        "Find up to 10 cafés within 2 km of central Athens, Greece. Show me three with their addresses and ratings, and give me the full CSV.",
+        "mkdir -p gmaps-output"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-04",
+          "d": "索引自最近一次提交",
+          "t": "2 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "paperclip",
+        "archify",
+        "hyperframes"
+      ],
+      "installs": 5196,
       "rank": 125
     },
     {
@@ -5572,8 +5572,8 @@ window.SKILLHUB_DATA = {
       "author": "op7418",
       "repo": "op7418/guizang-social-card-skill",
       "repoUrl": "https://github.com/op7418/guizang-social-card-skill",
-      "stars": 8406,
-      "updatedDays": 36,
+      "stars": 8422,
+      "updatedDays": 38,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -5603,7 +5603,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 5043,
+      "installs": 5053,
       "rank": 126
     },
     {
@@ -5616,9 +5616,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/huashu-art-motion",
       "repoUrl": "https://github.com/alchaincyf/huashu-art-motion",
-      "stars": 8322,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 8382,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5638,7 +5638,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -5647,7 +5647,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 4993,
+      "installs": 5029,
       "rank": 127
     },
     {
@@ -5656,13 +5656,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Ready-made PM skills for your AI assistant. A skill is a short instruction file that teaches an AI how to do one PM job the way a pro would,",
       "license": "UNKNOWN",
-      "version": "2026-11-13",
+      "version": "2026-12-07",
       "author": "deanpeters",
       "repo": "deanpeters/Product-Manager-Skills",
       "repoUrl": "https://github.com/deanpeters/Product-Manager-Skills",
-      "stars": 8280,
-      "updatedDays": 22,
-      "updated": "22 天前",
+      "stars": 8298,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5680,9 +5680,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-11-13",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "22 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -5691,7 +5691,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 4968,
+      "installs": 4978,
       "rank": 128
     },
     {
@@ -5704,9 +5704,9 @@ window.SKILLHUB_DATA = {
       "author": "Oldcircle",
       "repo": "Oldcircle/geo-sleuth",
       "repoUrl": "https://github.com/Oldcircle/geo-sleuth",
-      "stars": 8235,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 8287,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5726,7 +5726,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -5735,7 +5735,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 4941,
+      "installs": 4972,
       "rank": 129
     },
     {
@@ -5748,9 +5748,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/darwin-skill",
       "repoUrl": "https://github.com/alchaincyf/darwin-skill",
-      "stars": 7164,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 7208,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5768,7 +5768,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -5777,7 +5777,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 4298,
+      "installs": 4324,
       "rank": 130
     },
     {
@@ -5790,9 +5790,9 @@ window.SKILLHUB_DATA = {
       "author": "QingYunA",
       "repo": "QingYunA/answer-me-with-html",
       "repoUrl": "https://github.com/QingYunA/answer-me-with-html",
-      "stars": 6853,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 6871,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5812,7 +5812,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -5821,7 +5821,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 4111,
+      "installs": 4122,
       "rank": 131
     },
     {
@@ -5834,9 +5834,9 @@ window.SKILLHUB_DATA = {
       "author": "sergebulaev",
       "repo": "sergebulaev/linkedin-skills",
       "repoUrl": "https://github.com/sergebulaev/linkedin-skills",
-      "stars": 6440,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 6462,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5856,7 +5856,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -5865,7 +5865,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 3864,
+      "installs": 3877,
       "rank": 132
     },
     {
@@ -5878,9 +5878,9 @@ window.SKILLHUB_DATA = {
       "author": "ikaijua",
       "repo": "ikaijua/Awesome-AITools",
       "repoUrl": "https://github.com/ikaijua/Awesome-AITools",
-      "stars": 6410,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 6416,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -5898,7 +5898,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -5907,7 +5907,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 3846,
+      "installs": 3849,
       "rank": 133
     },
     {
@@ -5916,11 +5916,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "pstack — standalone mirror",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "backnotprop",
       "repo": "backnotprop/pstack",
       "repoUrl": "https://github.com/backnotprop/pstack",
-      "stars": 6141,
+      "stars": 6283,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -5940,7 +5940,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -5951,7 +5951,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 3684,
+      "installs": 3769,
       "rank": 134
     },
     {
@@ -5964,8 +5964,8 @@ window.SKILLHUB_DATA = {
       "author": "arjun988",
       "repo": "arjun988/blender-skills",
       "repoUrl": "https://github.com/arjun988/blender-skills",
-      "stars": 6075,
-      "updatedDays": 30,
+      "stars": 6200,
+      "updatedDays": 31,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -5995,7 +5995,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 3645,
+      "installs": 3720,
       "rank": 135
     },
     {
@@ -6008,8 +6008,8 @@ window.SKILLHUB_DATA = {
       "author": "Jakeschincariol",
       "repo": "Jakeschincariol/founder-skill",
       "repoUrl": "https://github.com/Jakeschincariol/founder-skill",
-      "stars": 6069,
-      "updatedDays": 60,
+      "stars": 6144,
+      "updatedDays": 61,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -6039,7 +6039,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 3641,
+      "installs": 3686,
       "rank": 136
     },
     {
@@ -6052,9 +6052,9 @@ window.SKILLHUB_DATA = {
       "author": "Appllama",
       "repo": "Appllama/appllama-skills",
       "repoUrl": "https://github.com/Appllama/appllama-skills",
-      "stars": 5805,
-      "updatedDays": 15,
-      "updated": "15 天前",
+      "stars": 5849,
+      "updatedDays": 16,
+      "updated": "16 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6074,7 +6074,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-21",
           "d": "索引自最近一次提交",
-          "t": "15 天前",
+          "t": "16 天前",
           "cur": true
         }
       ],
@@ -6083,7 +6083,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 3483,
+      "installs": 3509,
       "rank": 137
     },
     {
@@ -6096,9 +6096,9 @@ window.SKILLHUB_DATA = {
       "author": "zenstory-ai",
       "repo": "zenstory-ai/drama-skills",
       "repoUrl": "https://github.com/zenstory-ai/drama-skills",
-      "stars": 5432,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "stars": 5475,
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6118,7 +6118,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -6127,7 +6127,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 3259,
+      "installs": 3285,
       "rank": 138
     },
     {
@@ -6136,11 +6136,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Lauren Tan's is an opinionated Cursor skill stack that improves agent outcomes. This is a port for Claude Code, Codex, Pi, GitHub Copilot, M",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "michael-denyer",
       "repo": "michael-denyer/pstack-claude",
       "repoUrl": "https://github.com/michael-denyer/pstack-claude",
-      "stars": 5300,
+      "stars": 5338,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -6160,7 +6160,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -6171,7 +6171,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 3180,
+      "installs": 3202,
       "rank": 139
     },
     {
@@ -6184,9 +6184,9 @@ window.SKILLHUB_DATA = {
       "author": "nowork-studio",
       "repo": "nowork-studio/notfair-plugin",
       "repoUrl": "https://github.com/nowork-studio/notfair-plugin",
-      "stars": 4372,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 4379,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6206,7 +6206,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -6215,7 +6215,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 2623,
+      "installs": 2627,
       "rank": 140
     },
     {
@@ -6228,9 +6228,9 @@ window.SKILLHUB_DATA = {
       "author": "rebelytics",
       "repo": "rebelytics/one-skill-to-rule-them-all",
       "repoUrl": "https://github.com/rebelytics/one-skill-to-rule-them-all",
-      "stars": 4118,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 4126,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6248,7 +6248,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -6257,7 +6257,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 2470,
+      "installs": 2475,
       "rank": 141
     },
     {
@@ -6271,8 +6271,8 @@ window.SKILLHUB_DATA = {
       "repo": "parcadei/Continuous-Claude-v3",
       "repoUrl": "https://github.com/parcadei/Continuous-Claude-v3",
       "stars": 3956,
-      "updatedDays": 19,
-      "updated": "19 天前",
+      "updatedDays": 21,
+      "updated": "21 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6292,7 +6292,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-16",
           "d": "索引自最近一次提交",
-          "t": "19 天前",
+          "t": "21 天前",
           "cur": true
         }
       ],
@@ -6314,8 +6314,8 @@ window.SKILLHUB_DATA = {
       "author": "bergside",
       "repo": "bergside/awesome-design-skills",
       "repoUrl": "https://github.com/bergside/awesome-design-skills",
-      "stars": 3920,
-      "updatedDays": 161,
+      "stars": 3931,
+      "updatedDays": 162,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -6345,7 +6345,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 2352,
+      "installs": 2358,
       "rank": 143
     },
     {
@@ -6358,9 +6358,9 @@ window.SKILLHUB_DATA = {
       "author": "foryourhealth111-pixel",
       "repo": "foryourhealth111-pixel/Vibe-Skills",
       "repoUrl": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
-      "stars": 3859,
-      "updatedDays": 27,
-      "updated": "27 天前",
+      "stars": 3860,
+      "updatedDays": 28,
+      "updated": "28 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6380,7 +6380,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-09",
           "d": "索引自最近一次提交",
-          "t": "27 天前",
+          "t": "28 天前",
           "cur": true
         }
       ],
@@ -6389,7 +6389,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 2315,
+      "installs": 2316,
       "rank": 144
     },
     {
@@ -6402,9 +6402,9 @@ window.SKILLHUB_DATA = {
       "author": "ljagiello",
       "repo": "ljagiello/ctf-skills",
       "repoUrl": "https://github.com/ljagiello/ctf-skills",
-      "stars": 3844,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 3846,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6424,7 +6424,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -6433,7 +6433,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 2306,
+      "installs": 2307,
       "rank": 145
     },
     {
@@ -6446,9 +6446,9 @@ window.SKILLHUB_DATA = {
       "author": "geekjourneyx",
       "repo": "geekjourneyx/md2wechat-skill",
       "repoUrl": "https://github.com/geekjourneyx/md2wechat-skill",
-      "stars": 3837,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 3840,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6468,7 +6468,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -6477,7 +6477,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 2302,
+      "installs": 2304,
       "rank": 146
     },
     {
@@ -6490,9 +6490,9 @@ window.SKILLHUB_DATA = {
       "author": "wesammustafa",
       "repo": "wesammustafa/Claude-Code-Quest",
       "repoUrl": "https://github.com/wesammustafa/Claude-Code-Quest",
-      "stars": 3750,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 3754,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6510,7 +6510,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -6519,7 +6519,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 2250,
+      "installs": 2252,
       "rank": 147
     },
     {
@@ -6532,9 +6532,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/huashu-motion",
       "repoUrl": "https://github.com/alchaincyf/huashu-motion",
-      "stars": 3492,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 3517,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6554,7 +6554,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -6563,7 +6563,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 2095,
+      "installs": 2110,
       "rank": 148
     },
     {
@@ -6576,8 +6576,8 @@ window.SKILLHUB_DATA = {
       "author": "ciembor",
       "repo": "ciembor/agent-rules-books",
       "repoUrl": "https://github.com/ciembor/agent-rules-books",
-      "stars": 3441,
-      "updatedDays": 87,
+      "stars": 3452,
+      "updatedDays": 88,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -6607,7 +6607,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 2064,
+      "installs": 2071,
       "rank": 149
     },
     {
@@ -6620,8 +6620,8 @@ window.SKILLHUB_DATA = {
       "author": "elementalsouls",
       "repo": "elementalsouls/Claude-OSINT",
       "repoUrl": "https://github.com/elementalsouls/Claude-OSINT",
-      "stars": 3249,
-      "updatedDays": 46,
+      "stars": 3252,
+      "updatedDays": 47,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -6651,7 +6651,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 1949,
+      "installs": 1951,
       "rank": 150
     },
     {
@@ -6664,8 +6664,8 @@ window.SKILLHUB_DATA = {
       "author": "rohitg00",
       "repo": "rohitg00/pro-workflow",
       "repoUrl": "https://github.com/rohitg00/pro-workflow",
-      "stars": 2974,
-      "updatedDays": 68,
+      "stars": 2978,
+      "updatedDays": 69,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -6695,7 +6695,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 1784,
+      "installs": 1786,
       "rank": 151
     },
     {
@@ -6704,13 +6704,13 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Create your fleet of lanes. One orchestrator, the right implementer for every job.",
       "license": "MIT",
-      "version": "2026-12-02",
+      "version": "2026-12-07",
       "author": "amElnagdy",
       "repo": "amElnagdy/delegate-skills",
       "repoUrl": "https://github.com/amElnagdy/delegate-skills",
-      "stars": 2706,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 2715,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6728,9 +6728,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-02",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -6739,7 +6739,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 1623,
+      "installs": 1629,
       "rank": 152
     },
     {
@@ -6752,8 +6752,8 @@ window.SKILLHUB_DATA = {
       "author": "Weizhena",
       "repo": "Weizhena/Deep-Research-skills",
       "repoUrl": "https://github.com/Weizhena/Deep-Research-skills",
-      "stars": 2665,
-      "updatedDays": 105,
+      "stars": 2671,
+      "updatedDays": 106,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -6783,7 +6783,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 1599,
+      "installs": 1602,
       "rank": 153
     },
     {
@@ -6796,9 +6796,9 @@ window.SKILLHUB_DATA = {
       "author": "docmd-io",
       "repo": "docmd-io/docmd",
       "repoUrl": "https://github.com/docmd-io/docmd",
-      "stars": 2579,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 2580,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6818,7 +6818,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -6827,7 +6827,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 1547,
+      "installs": 1548,
       "rank": 154
     },
     {
@@ -6836,13 +6836,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "动画由 huashu-design skill制作",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "alchaincyf",
       "repo": "alchaincyf/huashu-skills",
       "repoUrl": "https://github.com/alchaincyf/huashu-skills",
-      "stars": 2399,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 2402,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6860,9 +6860,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -6871,7 +6871,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 1439,
+      "installs": 1441,
       "rank": 155
     },
     {
@@ -6884,9 +6884,9 @@ window.SKILLHUB_DATA = {
       "author": "Illyism",
       "repo": "Illyism/seo-skills",
       "repoUrl": "https://github.com/Illyism/seo-skills",
-      "stars": 2326,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 2337,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6906,7 +6906,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-03",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -6915,7 +6915,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 1395,
+      "installs": 1402,
       "rank": 156
     },
     {
@@ -6928,9 +6928,9 @@ window.SKILLHUB_DATA = {
       "author": "JuneYaooo",
       "repo": "JuneYaooo/nihaisha-nishi-tcm",
       "repoUrl": "https://github.com/JuneYaooo/nihaisha-nishi-tcm",
-      "stars": 2317,
-      "updatedDays": 6,
-      "updated": "6 天前",
+      "stars": 2320,
+      "updatedDays": 7,
+      "updated": "7 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6948,7 +6948,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-30",
           "d": "索引自最近一次提交",
-          "t": "6 天前",
+          "t": "7 天前",
           "cur": true
         }
       ],
@@ -6957,7 +6957,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 1390,
+      "installs": 1392,
       "rank": 157
     },
     {
@@ -6970,9 +6970,9 @@ window.SKILLHUB_DATA = {
       "author": "Trystan-SA",
       "repo": "Trystan-SA/product-engineer-skills",
       "repoUrl": "https://github.com/Trystan-SA/product-engineer-skills",
-      "stars": 2071,
-      "updatedDays": 12,
-      "updated": "12 天前",
+      "stars": 2072,
+      "updatedDays": 13,
+      "updated": "13 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -6992,7 +6992,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-23",
           "d": "索引自最近一次提交",
-          "t": "12 天前",
+          "t": "13 天前",
           "cur": true
         }
       ],
@@ -7001,7 +7001,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 1242,
+      "installs": 1243,
       "rank": 158
     },
     {
@@ -7014,8 +7014,8 @@ window.SKILLHUB_DATA = {
       "author": "a5c-ai",
       "repo": "a5c-ai/babysitter",
       "repoUrl": "https://github.com/a5c-ai/babysitter",
-      "stars": 1956,
-      "updatedDays": 34,
+      "stars": 1957,
+      "updatedDays": 35,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -7045,7 +7045,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 1173,
+      "installs": 1174,
       "rank": 159
     },
     {
@@ -7058,9 +7058,9 @@ window.SKILLHUB_DATA = {
       "author": "aklofas",
       "repo": "aklofas/kicad-happy",
       "repoUrl": "https://github.com/aklofas/kicad-happy",
-      "stars": 1870,
-      "updatedDays": 11,
-      "updated": "11 天前",
+      "stars": 1906,
+      "updatedDays": 12,
+      "updated": "12 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7080,7 +7080,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-24",
           "d": "索引自最近一次提交",
-          "t": "11 天前",
+          "t": "12 天前",
           "cur": true
         }
       ],
@@ -7089,7 +7089,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 1122,
+      "installs": 1143,
       "rank": 160
     },
     {
@@ -7098,13 +7098,13 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "Tell your agents once. MEX keeps it true.",
       "license": "MIT",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "mex-memory",
       "repo": "mex-memory/mex",
       "repoUrl": "https://github.com/mex-memory/mex",
-      "stars": 1797,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 1798,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7122,9 +7122,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -7146,9 +7146,9 @@ window.SKILLHUB_DATA = {
       "author": "pedrohcgs",
       "repo": "pedrohcgs/claude-code-my-workflow",
       "repoUrl": "https://github.com/pedrohcgs/claude-code-my-workflow",
-      "stars": 1764,
-      "updatedDays": 28,
-      "updated": "28 天前",
+      "stars": 1766,
+      "updatedDays": 29,
+      "updated": "29 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7168,7 +7168,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-07",
           "d": "索引自最近一次提交",
-          "t": "28 天前",
+          "t": "29 天前",
           "cur": true
         }
       ],
@@ -7177,7 +7177,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 1058,
+      "installs": 1059,
       "rank": 162
     },
     {
@@ -7190,9 +7190,9 @@ window.SKILLHUB_DATA = {
       "author": "EtienneLescot",
       "repo": "EtienneLescot/n8n-as-code",
       "repoUrl": "https://github.com/EtienneLescot/n8n-as-code",
-      "stars": 1678,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 1679,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7211,7 +7211,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -7220,7 +7220,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 1006,
+      "installs": 1007,
       "rank": 163
     },
     {
@@ -7233,8 +7233,8 @@ window.SKILLHUB_DATA = {
       "author": "feichanggege",
       "repo": "feichanggege/ecommerce-visual-copywriting-skill",
       "repoUrl": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
-      "stars": 1649,
-      "updatedDays": 37,
+      "stars": 1668,
+      "updatedDays": 38,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -7264,7 +7264,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 989,
+      "installs": 1000,
       "rank": 164
     },
     {
@@ -7277,9 +7277,9 @@ window.SKILLHUB_DATA = {
       "author": "nexscope-ai",
       "repo": "nexscope-ai/eCommerce-Skills",
       "repoUrl": "https://github.com/nexscope-ai/eCommerce-Skills",
-      "stars": 1630,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 1652,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7299,7 +7299,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -7308,7 +7308,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 978,
+      "installs": 991,
       "rank": 165
     },
     {
@@ -7317,11 +7317,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Alook is where people and AI agents share the same rooms. Your local coding agents get persistent identities — a handle, inbox, and membersh",
       "license": "Apache-2.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "alookai",
       "repo": "alookai/alook",
       "repoUrl": "https://github.com/alookai/alook",
-      "stars": 1555,
+      "stars": 1557,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -7341,7 +7341,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -7352,7 +7352,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 933,
+      "installs": 934,
       "rank": 166
     },
     {
@@ -7365,9 +7365,9 @@ window.SKILLHUB_DATA = {
       "author": "JuneYaooo",
       "repo": "JuneYaooo/gpt-image2-ppt-skills",
       "repoUrl": "https://github.com/JuneYaooo/gpt-image2-ppt-skills",
-      "stars": 1520,
-      "updatedDays": 6,
-      "updated": "6 天前",
+      "stars": 1521,
+      "updatedDays": 7,
+      "updated": "7 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7387,7 +7387,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-30",
           "d": "索引自最近一次提交",
-          "t": "6 天前",
+          "t": "7 天前",
           "cur": true
         }
       ],
@@ -7409,8 +7409,8 @@ window.SKILLHUB_DATA = {
       "author": "zjunlp",
       "repo": "zjunlp/SkillNet",
       "repoUrl": "https://github.com/zjunlp/SkillNet",
-      "stars": 1475,
-      "updatedDays": 34,
+      "stars": 1479,
+      "updatedDays": 35,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -7440,7 +7440,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 885,
+      "installs": 887,
       "rank": 168
     },
     {
@@ -7449,13 +7449,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Turn your AI development conversations into searchable, shareable knowledge.",
       "license": "Apache-2.0",
-      "version": "2026-12-05",
+      "version": "2026-12-07",
       "author": "specstoryai",
       "repo": "specstoryai/getspecstory",
       "repoUrl": "https://github.com/specstoryai/getspecstory",
-      "stars": 1389,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 1391,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7473,9 +7473,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -7484,7 +7484,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 833,
+      "installs": 834,
       "rank": 169
     },
     {
@@ -7497,9 +7497,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/x-mentor-skill",
       "repoUrl": "https://github.com/alchaincyf/x-mentor-skill",
-      "stars": 1363,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 1366,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7519,7 +7519,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -7528,7 +7528,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 817,
+      "installs": 819,
       "rank": 170
     },
     {
@@ -7541,9 +7541,9 @@ window.SKILLHUB_DATA = {
       "author": "zenstory-ai",
       "repo": "zenstory-ai/novel-to-game",
       "repoUrl": "https://github.com/zenstory-ai/novel-to-game",
-      "stars": 1348,
-      "updatedDays": 8,
-      "updated": "8 天前",
+      "stars": 1355,
+      "updatedDays": 9,
+      "updated": "9 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7563,7 +7563,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-27",
           "d": "索引自最近一次提交",
-          "t": "8 天前",
+          "t": "9 天前",
           "cur": true
         }
       ],
@@ -7572,7 +7572,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 808,
+      "installs": 813,
       "rank": 171
     },
     {
@@ -7585,9 +7585,9 @@ window.SKILLHUB_DATA = {
       "author": "Light0305",
       "repo": "Light0305/Light-Science",
       "repoUrl": "https://github.com/Light0305/Light-Science",
-      "stars": 1225,
-      "updatedDays": 28,
-      "updated": "28 天前",
+      "stars": 1228,
+      "updatedDays": 29,
+      "updated": "29 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7607,7 +7607,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-08",
           "d": "索引自最近一次提交",
-          "t": "28 天前",
+          "t": "29 天前",
           "cur": true
         }
       ],
@@ -7616,7 +7616,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 735,
+      "installs": 736,
       "rank": 172
     },
     {
@@ -7625,11 +7625,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Plugins from Microsoft that teach AI assistants, such as GitHub Copilot and Claude Code, to build on Power Platform.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "microsoft",
       "repo": "microsoft/power-platform-skills",
       "repoUrl": "https://github.com/microsoft/power-platform-skills",
-      "stars": 1214,
+      "stars": 1215,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -7649,7 +7649,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -7660,7 +7660,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 728,
+      "installs": 729,
       "rank": 173
     },
     {
@@ -7674,7 +7674,7 @@ window.SKILLHUB_DATA = {
       "repo": "CreminiAI/skillpack",
       "repoUrl": "https://github.com/CreminiAI/skillpack",
       "stars": 1209,
-      "updatedDays": 81,
+      "updatedDays": 82,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -7717,9 +7717,9 @@ window.SKILLHUB_DATA = {
       "author": "rorkai",
       "repo": "rorkai/app-store-connect-cli-skills",
       "repoUrl": "https://github.com/rorkai/app-store-connect-cli-skills",
-      "stars": 1173,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 1175,
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7739,7 +7739,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-03",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -7748,7 +7748,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 703,
+      "installs": 705,
       "rank": 175
     },
     {
@@ -7757,13 +7757,13 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "You want to build with AI, but setting up the right context, prompts, and workflows takes time. AI Factory handles all of that so you can fo",
       "license": "UNKNOWN",
-      "version": "2026-11-30",
+      "version": "2026-12-07",
       "author": "lee-to",
       "repo": "lee-to/ai-factory",
       "repoUrl": "https://github.com/lee-to/ai-factory",
-      "stars": 1172,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "stars": 1173,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7773,7 +7773,7 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "## Why AI Factory?\n\n- **Zero configuration** — installs relevant skills, configures integrations\n- **Best practices built-in** — logging, commits, code review, all following industry standards\n- **Spec-driven development** — AI follows plans, not random exploration. Predictable, resumable, reviewable\n- **Community skills** — leverage [skills.sh](https://skills.sh) ecosystem or generate custom skills\n- **Stack-agnostic** — works with any language, framework, or platform\n- **Multi-agent support** — Claude Code, Cursor, Devin CLI, Devin Desktop (formerly Windsurf), Roo Code, Kilo Code, Antigravity 2.0, ChatGPT CLI, OpenRouter CLI, OpenCode, Warp, Zencoder, Codex CLI, Codex app, GitHub Copilot, Gemini CLI, Junie, Qwen Code, or [any agent](docs/getting-started.md#supported-agents)\n\n# In your project directory (interactive wizard)\nai-factory init\n\n# Or non-interactive with flags\nai-factory init --agents claude,codex --mcp playwright,github\n\n# Explore options and requirements before planning (optional)\n/aif-explore Add user authentication with OAuth\n\n# Need a strictly verified answer before changing anything?\n/aif-grounded Does this repo already support OAuth providers?\n\n# Plan a feature ",
+      "skillmd": "## Why AI Factory?\n\n- **Zero configuration** — installs relevant skills, configures integrations\n- **Best practices built-in** — logging, commits, code review, all following industry standards\n- **Spec-driven development** — AI follows plans, not random exploration. Predictable, resumable, reviewable\n- **Community skills** — leverage [skills.sh](https://skills.sh) ecosystem or generate custom skills\n- **Stack-agnostic** — works with any language, framework, or platform\n- **Multi-agent support** — Claude Code, Cursor, Devin CLI, Devin Desktop (formerly Windsurf), Roo Code, Kilo Code, Antigravity 2.0, ChatGPT CLI, OpenRouter CLI, OpenCode, Warp, Zencoder, ZCode, Codex CLI, Codex app, GitHub Copilot, Gemini CLI, Junie, Qwen Code, or [any agent](docs/getting-started.md#supported-agents)\n\n# In your project directory (interactive wizard)\nai-factory init\n\n# Or non-interactive with flags\nai-factory init --agents claude,codex --mcp playwright,github\n\n# Explore options and requirements before planning (optional)\n/aif-explore Add user authentication with OAuth\n\n# Need a strictly verified answer before changing anything?\n/aif-grounded Does this repo already support OAuth providers?\n\n# Plan a f",
       "readme": [
         "- Zero configuration — installs relevant skills, configures integrations",
         "- Best practices built-in — logging, commits, code review, all following industry standards",
@@ -7781,9 +7781,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-11-30",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -7805,8 +7805,8 @@ window.SKILLHUB_DATA = {
       "author": "Bhanunamikaze",
       "repo": "Bhanunamikaze/Agentic-SEO-Skill",
       "repoUrl": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
-      "stars": 1120,
-      "updatedDays": 52,
+      "stars": 1123,
+      "updatedDays": 54,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -7836,7 +7836,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 672,
+      "installs": 673,
       "rank": 177
     },
     {
@@ -7849,8 +7849,8 @@ window.SKILLHUB_DATA = {
       "author": "zhanghao123vip",
       "repo": "zhanghao123vip/ai-manju-skills",
       "repoUrl": "https://github.com/zhanghao123vip/ai-manju-skills",
-      "stars": 1112,
-      "updatedDays": 35,
+      "stars": 1118,
+      "updatedDays": 36,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -7878,7 +7878,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 667,
+      "installs": 670,
       "rank": 178
     },
     {
@@ -7891,8 +7891,8 @@ window.SKILLHUB_DATA = {
       "author": "jiweiyeah",
       "repo": "jiweiyeah/Skills-Manager",
       "repoUrl": "https://github.com/jiweiyeah/Skills-Manager",
-      "stars": 1074,
-      "updatedDays": 86,
+      "stars": 1075,
+      "updatedDays": 87,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -7922,7 +7922,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 644,
+      "installs": 645,
       "rank": 179
     },
     {
@@ -7935,9 +7935,9 @@ window.SKILLHUB_DATA = {
       "author": "jame581",
       "repo": "jame581/GodotPrompter",
       "repoUrl": "https://github.com/jame581/GodotPrompter",
-      "stars": 1026,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "stars": 1028,
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -7957,7 +7957,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -7966,7 +7966,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 615,
+      "installs": 616,
       "rank": 180
     },
     {
@@ -7975,11 +7975,11 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "A lightweight, zero-dependency CLI tool to manage and activate capabilities for AI coding assistants (such as Claude Code, Cursor, Trae, etc",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "guanyang",
       "repo": "guanyang/open-agent-hub",
       "repoUrl": "https://github.com/guanyang/open-agent-hub",
-      "stars": 1015,
+      "stars": 1016,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -7999,7 +7999,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -8023,9 +8023,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/steve-jobs-skill",
       "repoUrl": "https://github.com/alchaincyf/steve-jobs-skill",
-      "stars": 990,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 992,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8045,7 +8045,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -8054,7 +8054,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 594,
+      "installs": 595,
       "rank": 182
     },
     {
@@ -8068,8 +8068,8 @@ window.SKILLHUB_DATA = {
       "repo": "alchaincyf/huashu-md-html",
       "repoUrl": "https://github.com/alchaincyf/huashu-md-html",
       "stars": 954,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8089,7 +8089,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -8111,8 +8111,8 @@ window.SKILLHUB_DATA = {
       "author": "agiwhitelist",
       "repo": "agiwhitelist/auteur",
       "repoUrl": "https://github.com/agiwhitelist/auteur",
-      "stars": 940,
-      "updatedDays": 121,
+      "stars": 941,
+      "updatedDays": 122,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -8151,13 +8151,13 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "中文开发者最好的 Claude Code Skills 资源站。 不只是列表，更包含可直接安装的原创技能包。",
       "license": "MIT",
-      "version": "2026-12-01",
+      "version": "2026-12-07",
       "author": "laolaoshiren",
       "repo": "laolaoshiren/claude-code-skills-zh",
       "repoUrl": "https://github.com/laolaoshiren/claude-code-skills-zh",
-      "stars": 933,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 935,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8175,9 +8175,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-01",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -8186,16 +8186,16 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 559,
+      "installs": 561,
       "rank": 185
     },
     {
       "id": "aiden",
       "name": "aiden",
-      "domain": "design",
+      "domain": "doc",
       "desc": "Autonomous Work Engine — plans, acts, recovers, and proves the result",
       "license": "AGPL-3.0",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "taracodlabs",
       "repo": "taracodlabs/aiden",
       "repoUrl": "https://github.com/taracodlabs/aiden",
@@ -8211,24 +8211,24 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "<div align=\"center\">\n\n**By Taracod**\n\n</div>\n\n█████╗  ██╗██████╗ ███████╗███╗   ██╗\n██╔══██╗██║██╔══██╗██╔════╝████╗  ██║\n███████║██║██║  ██║█████╗  ██╔██╗ ██║\n██╔══██║██║██║  ██║██╔══╝  ██║╚██╗██║\n██║  ██║██║██████╔╝███████╗██║ ╚████║\n╚═╝  ╚═╝╚═╝╚═════╝ ╚══════╝╚═╝  ╚═══╝\n\nAutonomous Work Engine — plans, acts, recovers, and proves the result\n\nBundled Skills · durable tools · multiple providers · connected channels · AGPL-3.0\n\nWindows · Linux · WSL · macOS (API Mode)\n\nGoal\n→ Job\n→ Plan & Claims\n→ Attempt\n→ Effect\n→ Approval\n→ Execution\n→ Evidence\n→ Verification\n→ Verdict\n→ Proof\n\nInspect this repository, explain how it works, identify the three highest-risk areas, and support the findings with repository Evidence.\n\nFind the cause of the failing tests, fix the root problem, rerun the relevant tests, and show me exactly what changed.\n\nResearch this topic, compare the strongest findings, and save a structured Markdown report.\n\nexport AIDEN_DAEMON=1          # PowerShell: $env:AIDEN_DAEMON = \"1\"\naiden trigger add file --path ~/Documents/inbox --label \"watch-inbox\" --include \"*.txt\"\naiden                          # boots the REPL + dispatcher\n\nGoal\n→ Job\n→ Plan & Claims\n→ Attempt\n→ Effe",
+      "skillmd": "<div align=\"center\">\n\n**By Taracod**\n\n</div>\n\n█████╗  ██╗██████╗ ███████╗███╗   ██╗\n██╔══██╗██║██╔══██╗██╔════╝████╗  ██║\n███████║██║██║  ██║█████╗  ██╔██╗ ██║\n██╔══██║██║██║  ██║██╔══╝  ██║╚██╗██║\n██║  ██║██║██████╔╝███████╗██║ ╚████║\n╚═╝  ╚═╝╚═╝╚═════╝ ╚══════╝╚═╝  ╚═══╝\n\nAutonomous Work Engine — plans, acts, recovers, and proves the result\n\nBundled Skills · durable tools · multiple providers · connected channels · AGPL-3.0\n\nWindows x64 npm release · Node.js 20 and 22\n\nGoal\n→ Job\n→ Plan & Claims\n→ Attempt\n→ Effect\n→ Approval\n→ Execution\n→ Evidence\n→ Verification\n→ Verdict\n→ Proof\n\nInspect this repository, explain how it works, identify the three highest-risk areas, and support the findings with repository Evidence.\n\nFind the cause of the failing tests, fix the root problem, rerun the relevant tests, and show me exactly what changed.\n\nResearch this topic, compare the strongest findings, and save a structured Markdown report.\n\nexport AIDEN_DAEMON=1          # PowerShell: $env:AIDEN_DAEMON = \"1\"\naiden trigger add file --path ~/Documents/inbox --label \"watch-inbox\" --include \"*.txt\"\naiden                          # boots the REPL + dispatcher\n\nGoal\n→ Job\n→ Plan & Claims\n→ Attempt\n→ E",
       "readme": [
         "Autonomous Work Engine — plans, acts, recovers, and proves the result",
         "Bundled Skills · durable tools · multiple providers · connected channels · AGPL-3.0",
-        "Windows · Linux · WSL · macOS (API Mode)"
+        "Windows x64 npm release · Node.js 20 and 22"
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
         }
       ],
       "related": [
-        "ui-ux-pro-max",
-        "agent-skills",
-        "career-ops"
+        "humanizer",
+        "academic-research",
+        "librechat"
       ],
       "installs": 549,
       "rank": 186
@@ -8239,7 +8239,7 @@ window.SKILLHUB_DATA = {
       "domain": "doc",
       "desc": "Read in other languages: English",
       "license": "Apache-2.0",
-      "version": "2026-12-05",
+      "version": "2026-12-06",
       "author": "sno-ai",
       "repo": "sno-ai/sno-station-skills",
       "repoUrl": "https://github.com/sno-ai/sno-station-skills",
@@ -8263,7 +8263,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-05",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -8283,7 +8283,7 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "I was running 35 AI agents across multiple terminals and became the human mailman between them. So I built AI Maestro.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "23blocks-OS",
       "repo": "23blocks-OS/ai-maestro",
       "repoUrl": "https://github.com/23blocks-OS/ai-maestro",
@@ -8307,7 +8307,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -8332,8 +8332,8 @@ window.SKILLHUB_DATA = {
       "repo": "AxiomCodeAI/axiomcodegraph",
       "repoUrl": "https://github.com/AxiomCodeAI/axiomcodegraph",
       "stars": 862,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8353,7 +8353,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -8371,11 +8371,11 @@ window.SKILLHUB_DATA = {
       "domain": "data",
       "desc": "Daily-updated Top 100 Agent Skills rankings — installs, growth, and social buzz aggregated from skills.sh, ClawHub, Tencent SkillHub, GitHub",
       "license": "UNKNOWN",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "LinklyAI",
       "repo": "LinklyAI/best-skills",
       "repoUrl": "https://github.com/LinklyAI/best-skills",
-      "stars": 832,
+      "stars": 834,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -8395,7 +8395,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -8406,7 +8406,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 499,
+      "installs": 500,
       "rank": 190
     },
     {
@@ -8419,9 +8419,9 @@ window.SKILLHUB_DATA = {
       "author": "kharmanskyi",
       "repo": "kharmanskyi/open-steps",
       "repoUrl": "https://github.com/kharmanskyi/open-steps",
-      "stars": 796,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 795,
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8441,7 +8441,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -8463,8 +8463,8 @@ window.SKILLHUB_DATA = {
       "author": "aiworkskills",
       "repo": "aiworkskills/wechat-article-skills",
       "repoUrl": "https://github.com/aiworkskills/wechat-article-skills",
-      "stars": 789,
-      "updatedDays": 74,
+      "stars": 792,
+      "updatedDays": 75,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -8494,7 +8494,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 473,
+      "installs": 475,
       "rank": 192
     },
     {
@@ -8508,7 +8508,7 @@ window.SKILLHUB_DATA = {
       "repo": "decebals/claude-code-java",
       "repoUrl": "https://github.com/decebals/claude-code-java",
       "stars": 784,
-      "updatedDays": 37,
+      "updatedDays": 38,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -8551,9 +8551,9 @@ window.SKILLHUB_DATA = {
       "author": "dongshuyan",
       "repo": "dongshuyan/compass-skills",
       "repoUrl": "https://github.com/dongshuyan/compass-skills",
-      "stars": 772,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 771,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8573,7 +8573,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -8582,7 +8582,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 463,
+      "installs": 462,
       "rank": 194
     },
     {
@@ -8591,7 +8591,7 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "收集一切将真实的人蒸馏成 AI Skill 的项目",
       "license": "UNKNOWN",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "mliu98",
       "repo": "mliu98/awesome-human-distillation",
       "repoUrl": "https://github.com/mliu98/awesome-human-distillation",
@@ -8613,7 +8613,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -8633,11 +8633,11 @@ window.SKILLHUB_DATA = {
       "domain": "ops",
       "desc": "Find a skill for your next coding task. Search community skills, inspect the original source, and install only what you need.",
       "license": "MIT",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "majiayu000",
       "repo": "majiayu000/claude-skill-registry",
       "repoUrl": "https://github.com/majiayu000/claude-skill-registry",
-      "stars": 756,
+      "stars": 759,
       "updatedDays": 0,
       "updated": "今天",
       "scan": {
@@ -8657,7 +8657,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -8668,7 +8668,7 @@ window.SKILLHUB_DATA = {
         "impeccable",
         "security-audit"
       ],
-      "installs": 453,
+      "installs": 455,
       "rank": 196
     },
     {
@@ -8681,9 +8681,9 @@ window.SKILLHUB_DATA = {
       "author": "bitwize-music-studio",
       "repo": "bitwize-music-studio/claude-ai-music-skills",
       "repoUrl": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
-      "stars": 744,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "stars": 747,
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8702,7 +8702,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-03",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -8711,7 +8711,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 446,
+      "installs": 448,
       "rank": 197
     },
     {
@@ -8725,8 +8725,8 @@ window.SKILLHUB_DATA = {
       "repo": "evanca/flutter-ai-rules",
       "repoUrl": "https://github.com/evanca/flutter-ai-rules",
       "stars": 678,
-      "updatedDays": 23,
-      "updated": "23 天前",
+      "updatedDays": 24,
+      "updated": "24 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8746,7 +8746,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-12",
           "d": "索引自最近一次提交",
-          "t": "23 天前",
+          "t": "24 天前",
           "cur": true
         }
       ],
@@ -8764,11 +8764,11 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "Быстрый старт, одна команда для любого агента (Claude Code, Cursor, Codex, Copilot, Cline и ещё десятки):",
       "license": "MIT",
-      "version": "2026-12-04",
+      "version": "2026-12-06",
       "author": "ilyautov",
       "repo": "ilyautov/humanizer-ru",
       "repoUrl": "https://github.com/ilyautov/humanizer-ru",
-      "stars": 649,
+      "stars": 654,
       "updatedDays": 1,
       "updated": "昨天",
       "scan": {
@@ -8788,7 +8788,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-04",
+          "v": "2026-12-06",
           "d": "索引自最近一次提交",
           "t": "昨天",
           "cur": true
@@ -8799,7 +8799,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 389,
+      "installs": 392,
       "rank": 199
     },
     {
@@ -8813,8 +8813,8 @@ window.SKILLHUB_DATA = {
       "repo": "nWave-ai/nWave",
       "repoUrl": "https://github.com/nWave-ai/nWave",
       "stars": 638,
-      "updatedDays": 17,
-      "updated": "17 天前",
+      "updatedDays": 18,
+      "updated": "18 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8834,7 +8834,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-19",
           "d": "索引自最近一次提交",
-          "t": "17 天前",
+          "t": "18 天前",
           "cur": true
         }
       ],
@@ -8857,7 +8857,7 @@ window.SKILLHUB_DATA = {
       "repo": "coldteadotai/abide",
       "repoUrl": "https://github.com/coldteadotai/abide",
       "stars": 636,
-      "updatedDays": 56,
+      "updatedDays": 57,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -8900,7 +8900,7 @@ window.SKILLHUB_DATA = {
       "repo": "sno-ai/mda",
       "repoUrl": "https://github.com/sno-ai/mda",
       "stars": 618,
-      "updatedDays": 194,
+      "updatedDays": 195,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -8944,8 +8944,8 @@ window.SKILLHUB_DATA = {
       "repo": "levnikolaevich/claude-code-skills",
       "repoUrl": "https://github.com/levnikolaevich/claude-code-skills",
       "stars": 599,
-      "updatedDays": 25,
-      "updated": "25 天前",
+      "updatedDays": 26,
+      "updated": "26 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -8965,7 +8965,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-11",
           "d": "索引自最近一次提交",
-          "t": "25 天前",
+          "t": "26 天前",
           "cur": true
         }
       ],
@@ -8987,9 +8987,9 @@ window.SKILLHUB_DATA = {
       "author": "alchaincyf",
       "repo": "alchaincyf/elon-musk-skill",
       "repoUrl": "https://github.com/alchaincyf/elon-musk-skill",
-      "stars": 593,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 595,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9009,7 +9009,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -9018,7 +9018,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 355,
+      "installs": 357,
       "rank": 204
     },
     {
@@ -9031,9 +9031,9 @@ window.SKILLHUB_DATA = {
       "author": "TheQtCompanyRnD",
       "repo": "TheQtCompanyRnD/agent-skills",
       "repoUrl": "https://github.com/TheQtCompanyRnD/agent-skills",
-      "stars": 586,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 589,
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9053,7 +9053,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -9062,7 +9062,7 @@ window.SKILLHUB_DATA = {
         "agent-skills",
         "career-ops"
       ],
-      "installs": 351,
+      "installs": 353,
       "rank": 205
     },
     {
@@ -9075,8 +9075,8 @@ window.SKILLHUB_DATA = {
       "author": "MaxKmet",
       "repo": "MaxKmet/idea-validation-agents",
       "repoUrl": "https://github.com/MaxKmet/idea-validation-agents",
-      "stars": 529,
-      "updatedDays": 172,
+      "stars": 530,
+      "updatedDays": 173,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -9106,7 +9106,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 317,
+      "installs": 318,
       "rank": 206
     },
     {
@@ -9119,8 +9119,8 @@ window.SKILLHUB_DATA = {
       "author": "iusztinpaul",
       "repo": "iusztinpaul/designing-real-world-ai-agents-workshop",
       "repoUrl": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",
-      "stars": 526,
-      "updatedDays": 186,
+      "stars": 527,
+      "updatedDays": 187,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -9150,7 +9150,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 315,
+      "installs": 316,
       "rank": 207
     },
     {
@@ -9164,8 +9164,8 @@ window.SKILLHUB_DATA = {
       "repo": "mxyhi/ok-skills",
       "repoUrl": "https://github.com/mxyhi/ok-skills",
       "stars": 519,
-      "updatedDays": 15,
-      "updated": "15 天前",
+      "updatedDays": 16,
+      "updated": "16 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9185,7 +9185,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-20",
           "d": "索引自最近一次提交",
-          "t": "15 天前",
+          "t": "16 天前",
           "cur": true
         }
       ],
@@ -9207,8 +9207,8 @@ window.SKILLHUB_DATA = {
       "author": "tizzy916",
       "repo": "tizzy916/humanities-writing-companion",
       "repoUrl": "https://github.com/tizzy916/humanities-writing-companion",
-      "stars": 516,
-      "updatedDays": 75,
+      "stars": 517,
+      "updatedDays": 76,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -9237,7 +9237,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 309,
+      "installs": 310,
       "rank": 209
     },
     {
@@ -9251,8 +9251,8 @@ window.SKILLHUB_DATA = {
       "repo": "secondsky/sap-skills",
       "repoUrl": "https://github.com/secondsky/sap-skills",
       "stars": 514,
-      "updatedDays": 22,
-      "updated": "22 天前",
+      "updatedDays": 23,
+      "updated": "23 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9272,7 +9272,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-13",
           "d": "索引自最近一次提交",
-          "t": "22 天前",
+          "t": "23 天前",
           "cur": true
         }
       ],
@@ -9334,7 +9334,7 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "This is the open-source content repository behind",
       "license": "UNKNOWN",
-      "version": "2026-12-06",
+      "version": "2026-12-07",
       "author": "aiskillstore",
       "repo": "aiskillstore/marketplace",
       "repoUrl": "https://github.com/aiskillstore/marketplace",
@@ -9358,7 +9358,7 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
           "t": "今天",
           "cur": true
@@ -9383,7 +9383,7 @@ window.SKILLHUB_DATA = {
       "repo": "AgentSkillOS/SkillAnything",
       "repoUrl": "https://github.com/AgentSkillOS/SkillAnything",
       "stars": 486,
-      "updatedDays": 244,
+      "updatedDays": 245,
       "updated": "8 个月前",
       "scan": {
         "state": "pass",
@@ -9420,13 +9420,13 @@ window.SKILLHUB_DATA = {
       "domain": "code",
       "desc": "An opinionated AI-native workflow for evolving modern Java Enterprise SDLC practices through reusable Skills, Agents, Commands & MCP servers",
       "license": "Apache-2.0",
-      "version": "2026-12-03",
+      "version": "2026-12-07",
       "author": "jabrena",
       "repo": "jabrena/plinth",
       "repoUrl": "https://github.com/jabrena/plinth",
       "stars": 470,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9444,9 +9444,9 @@ window.SKILLHUB_DATA = {
       ],
       "versions": [
         {
-          "v": "2026-12-03",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -9459,6 +9459,50 @@ window.SKILLHUB_DATA = {
       "rank": 214
     },
     {
+      "id": "ratchet",
+      "name": "ratchet",
+      "domain": "code",
+      "desc": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules that lint in milliseconds and enforce at",
+      "license": "MIT",
+      "version": "2026-12-02",
+      "author": "itsthecsguy",
+      "repo": "itsthecsguy/ratchet",
+      "repoUrl": "https://github.com/itsthecsguy/ratchet",
+      "stars": 469,
+      "updatedDays": 4,
+      "updated": "4 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## How It Works\n\n**No LLM is involved in enforcement.** Ratchet hooks directly into your coding agent's native lifecycle hooks (`PreToolUse`, `PostToolUse`, `Stop`):\n\n```text\n  Your CLAUDE.md / AGENTS.md / SKILL.md\n                  │\n                  ▼  ratchet setup (compiles rules + wires native hooks)\n  Agent tries: Bash(\"npm test\")\n                  │\n                  ▼  harness pauses BEFORE execution and pipes JSON to `ratchet`\n  ratchet (4 MB Rust binary, ~1.8 ms, 100% offline, zero API calls)\n    • lexes the shell command deterministically (including `sh -c`, `cmd /c`, `pwsh -Command`, pipes, redirects, `git -C`, env prefixes)\n    • matches against your rules -> returns `deny` + `fix: pnpm test`\n                  │\n                  ▼  command never executes; harness hands the error back to the model\n  Agent self-corrects: Bash(\"pnpm test\") -> allowed\n```\n\nRules support four enforcement levels (`shadow` < `warn` < `ask` < `enforce`):\n- **`enforce`** (default): blocks violations before execution and gives the agent a concrete `fix:` command. Need a one-time exception without turning the rule off? Run `ratchet approve` (or `!ratchet approve` in Claude Code) to allow that e",
+      "readme": [
+        "No LLM is involved in enforcement. Ratchet hooks directly into your coding agent's native lifecycle hooks (PreToolUse, PostToolUse, Stop):",
+        "Rules support four enforcement levels (shadow < warn < ask < enforce):",
+        "- enforce (default): blocks violations before execution and gives the agent a concrete fix: command. Need a one-time exception without turning the rule off? Run ratchet approve (or !ratchet approve in"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-02",
+          "d": "索引自最近一次提交",
+          "t": "4 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 281,
+      "rank": 215
+    },
+    {
       "id": "skill-name",
       "name": "skill-name",
       "domain": "data",
@@ -9469,7 +9513,7 @@ window.SKILLHUB_DATA = {
       "repo": "sanjay3290/ai-skills",
       "repoUrl": "https://github.com/sanjay3290/ai-skills",
       "stars": 465,
-      "updatedDays": 33,
+      "updatedDays": 34,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -9500,50 +9544,6 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 279,
-      "rank": 215
-    },
-    {
-      "id": "ratchet",
-      "name": "ratchet",
-      "domain": "code",
-      "desc": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules that lint in milliseconds and enforce at",
-      "license": "MIT",
-      "version": "2026-12-02",
-      "author": "itsthecsguy",
-      "repo": "itsthecsguy/ratchet",
-      "repoUrl": "https://github.com/itsthecsguy/ratchet",
-      "stars": 453,
-      "updatedDays": 3,
-      "updated": "3 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## How It Works\n\n**No LLM is involved in enforcement.** Ratchet hooks directly into your coding agent's native lifecycle hooks (`PreToolUse`, `PostToolUse`, `Stop`):\n\n```text\n  Your CLAUDE.md / AGENTS.md / SKILL.md\n                  │\n                  ▼  ratchet setup (compiles rules + wires native hooks)\n  Agent tries: Bash(\"npm test\")\n                  │\n                  ▼  harness pauses BEFORE execution and pipes JSON to `ratchet`\n  ratchet (4 MB Rust binary, ~1.8 ms, 100% offline, zero API calls)\n    • lexes the shell command deterministically (including `sh -c`, `cmd /c`, `pwsh -Command`, pipes, redirects, `git -C`, env prefixes)\n    • matches against your rules -> returns `deny` + `fix: pnpm test`\n                  │\n                  ▼  command never executes; harness hands the error back to the model\n  Agent self-corrects: Bash(\"pnpm test\") -> allowed\n```\n\nRules support four enforcement levels (`shadow` < `warn` < `ask` < `enforce`):\n- **`enforce`** (default): blocks violations before execution and gives the agent a concrete `fix:` command. Need a one-time exception without turning the rule off? Run `ratchet approve` (or `!ratchet approve` in Claude Code) to allow that e",
-      "readme": [
-        "No LLM is involved in enforcement. Ratchet hooks directly into your coding agent's native lifecycle hooks (PreToolUse, PostToolUse, Stop):",
-        "Rules support four enforcement levels (shadow < warn < ask < enforce):",
-        "- enforce (default): blocks violations before execution and gives the agent a concrete fix: command. Need a one-time exception without turning the rule off? Run ratchet approve (or !ratchet approve in"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-02",
-          "d": "索引自最近一次提交",
-          "t": "3 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 271,
       "rank": 216
     },
     {
@@ -9557,8 +9557,8 @@ window.SKILLHUB_DATA = {
       "repo": "notque/vexjoy-agent",
       "repoUrl": "https://github.com/notque/vexjoy-agent",
       "stars": 452,
-      "updatedDays": 0,
-      "updated": "今天",
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9578,7 +9578,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -9600,9 +9600,9 @@ window.SKILLHUB_DATA = {
       "author": "currents-dev",
       "repo": "currents-dev/playwright-best-practices-skill",
       "repoUrl": "https://github.com/currents-dev/playwright-best-practices-skill",
-      "stars": 449,
-      "updatedDays": 0,
-      "updated": "今天",
+      "stars": 451,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9620,7 +9620,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -9629,22 +9629,22 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 269,
+      "installs": 270,
       "rank": 218
     },
     {
       "id": "robotics",
       "name": "robotics",
       "domain": "test",
-      "desc": "Production-grade robotics knowledge for AI coding agents, and a harness that lets an",
+      "desc": "Production-grade robotics knowledge for AI coding agents,and a harness that lets an agent build robot software and prove it works.",
       "license": "Apache-2.0",
-      "version": "2026-11-19",
+      "version": "2026-12-07",
       "author": "arpitg1304",
       "repo": "arpitg1304/robotics-agent-skills",
       "repoUrl": "https://github.com/arpitg1304/robotics-agent-skills",
-      "stars": 445,
-      "updatedDays": 17,
-      "updated": "17 天前",
+      "stars": 451,
+      "updatedDays": 0,
+      "updated": "今天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9654,17 +9654,17 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "\nprobe the rig ──> write app.py ──> rah run (dev seeds) ──> read report ──┐\n                        ^                                                 │\n                        └───────────────── fix one thing ─────────────────┘\n                                                   └──> rah verify (held-out seeds)\n\ngit clone https://github.com/arpitg1304/armature.git\n(cd armature && npm ci && npm run build)     # the build is only needed for replay\nexport ARMATURE_HOME=$PWD/armature\n\ncd robotics-agent-skills/harness\nbin/rah doctor\nbin/rah probe  --rig rigs/armature-panda-bench.json\nbin/rah run    --rig rigs/armature-panda-bench.json --task tasks/stack-blocks.json --app examples/pick_place/app.py\nbin/rah verify --rig rigs/armature-panda-bench.json --task tasks/stack-blocks.json --app examples/pick_place/app.py\nbin/rah replay runs/<run-directory>\n\ngit clone https://github.com/arpitg1304/robotics-agent-skills.git\ncd robotics-agent-skills\n./install.sh --target /path/to/your/robot/.claude/skills --skills ros2 robotics-testing robot-bringup\n\n./install.sh --target /path/to/your/robot/.autohand/skills --skills ros2 robotics-testing robot-bringup\n\ncp -R skills/ros2 /path/to/your/robot/.claude/s",
+      "skillmd": "\n/plugin install agentic-robotics --marketplace arpitg1304/robotics-agent-skills\n\n/plugin marketplace add arpitg1304/robotics-agent-skills\n/plugin install ros@robotics-agent-skills\n\n/plugin install robotics-foundations --marketplace arpitg1304/robotics-agent-skills\n/plugin install ros                  --marketplace arpitg1304/robotics-agent-skills\n/plugin install robot-perception     --marketplace arpitg1304/robotics-agent-skills\n/plugin install robot-deployment     --marketplace arpitg1304/robotics-agent-skills\n/plugin install robot-learning       --marketplace arpitg1304/robotics-agent-skills\n/plugin install robot-simulation     --marketplace arpitg1304/robotics-agent-skills\n/plugin install agentic-robotics     --marketplace arpitg1304/robotics-agent-skills\n\nnpx skills add arpitg1304/robotics-agent-skills                                  # choose interactively\nnpx skills add arpitg1304/robotics-agent-skills --skill ros2 --skill robotics-testing\n\ngit clone https://github.com/arpitg1304/robotics-agent-skills.git\ncd robotics-agent-skills\n./install.sh --list                                            # every available skill\n./install.sh --target ../my_robot/.claude/skills            ",
       "readme": [
-        "probe the rig ── write app.py ── rah run (dev seeds) ── read report ──┐",
-        "└───────────────── fix one thing ─────────────────┘",
-        "└── rah verify (held-out seeds)"
+        "/plugin install agentic-robotics --marketplace arpitg1304/robotics-agent-skills",
+        "/plugin marketplace add arpitg1304/robotics-agent-skills",
+        "/plugin install ros@robotics-agent-skills"
       ],
       "versions": [
         {
-          "v": "2026-11-19",
+          "v": "2026-12-07",
           "d": "索引自最近一次提交",
-          "t": "17 天前",
+          "t": "今天",
           "cur": true
         }
       ],
@@ -9673,7 +9673,7 @@ window.SKILLHUB_DATA = {
         "marketing",
         "agents"
       ],
-      "installs": 267,
+      "installs": 270,
       "rank": 219
     },
     {
@@ -9686,9 +9686,9 @@ window.SKILLHUB_DATA = {
       "author": "testdino-hq",
       "repo": "testdino-hq/playwright-skill",
       "repoUrl": "https://github.com/testdino-hq/playwright-skill",
-      "stars": 431,
-      "updatedDays": 10,
-      "updated": "10 天前",
+      "stars": 432,
+      "updatedDays": 11,
+      "updated": "11 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9708,7 +9708,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-25",
           "d": "索引自最近一次提交",
-          "t": "10 天前",
+          "t": "11 天前",
           "cur": true
         }
       ],
@@ -9717,7 +9717,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 258,
+      "installs": 259,
       "rank": 220
     },
     {
@@ -9730,8 +9730,8 @@ window.SKILLHUB_DATA = {
       "author": "futantan",
       "repo": "futantan/agent-skills.md",
       "repoUrl": "https://github.com/futantan/agent-skills.md",
-      "stars": 381,
-      "updatedDays": 36,
+      "stars": 383,
+      "updatedDays": 37,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -9759,7 +9759,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 228,
+      "installs": 229,
       "rank": 221
     },
     {
@@ -9772,8 +9772,8 @@ window.SKILLHUB_DATA = {
       "author": "likaku",
       "repo": "likaku/Mck-ppt-design-skill",
       "repoUrl": "https://github.com/likaku/Mck-ppt-design-skill",
-      "stars": 361,
-      "updatedDays": 32,
+      "stars": 360,
+      "updatedDays": 33,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -9816,9 +9816,9 @@ window.SKILLHUB_DATA = {
       "author": "yucezerey",
       "repo": "yucezerey/turkish-anti-ai-skill",
       "repoUrl": "https://github.com/yucezerey/turkish-anti-ai-skill",
-      "stars": 347,
-      "updatedDays": 25,
-      "updated": "25 天前",
+      "stars": 349,
+      "updatedDays": 26,
+      "updated": "26 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -9838,7 +9838,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-11",
           "d": "索引自最近一次提交",
-          "t": "25 天前",
+          "t": "26 天前",
           "cur": true
         }
       ],
@@ -9847,7 +9847,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 208,
+      "installs": 209,
       "rank": 223
     },
     {
@@ -9860,8 +9860,8 @@ window.SKILLHUB_DATA = {
       "author": "marketingjuliancongdanh79-pixel",
       "repo": "marketingjuliancongdanh79-pixel/skill-generator",
       "repoUrl": "https://github.com/marketingjuliancongdanh79-pixel/skill-generator",
-      "stars": 340,
-      "updatedDays": 275,
+      "stars": 341,
+      "updatedDays": 277,
       "updated": "9 个月前",
       "scan": {
         "state": "pass",
@@ -9905,7 +9905,7 @@ window.SKILLHUB_DATA = {
       "repo": "Jianing1117/jianing-skills",
       "repoUrl": "https://github.com/Jianing1117/jianing-skills",
       "stars": 330,
-      "updatedDays": 37,
+      "updatedDays": 38,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -9949,7 +9949,7 @@ window.SKILLHUB_DATA = {
       "repo": "mrhlaingbwardev/agentic-hacking-skills",
       "repoUrl": "https://github.com/mrhlaingbwardev/agentic-hacking-skills",
       "stars": 330,
-      "updatedDays": 35,
+      "updatedDays": 36,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -9992,7 +9992,7 @@ window.SKILLHUB_DATA = {
       "repo": "Narwhal-Lab/MagicSkills",
       "repoUrl": "https://github.com/Narwhal-Lab/MagicSkills",
       "stars": 324,
-      "updatedDays": 242,
+      "updatedDays": 243,
       "updated": "8 个月前",
       "scan": {
         "state": "pass",
@@ -10033,9 +10033,9 @@ window.SKILLHUB_DATA = {
       "author": "heyixuan2",
       "repo": "heyixuan2/bambu-studio-ai",
       "repoUrl": "https://github.com/heyixuan2/bambu-studio-ai",
-      "stars": 305,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "stars": 310,
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10055,7 +10055,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-30",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -10064,7 +10064,7 @@ window.SKILLHUB_DATA = {
         "academic-research",
         "librechat"
       ],
-      "installs": 183,
+      "installs": 186,
       "rank": 228
     },
     {
@@ -10078,7 +10078,7 @@ window.SKILLHUB_DATA = {
       "repo": "MarcoNasi/AI-Skills",
       "repoUrl": "https://github.com/MarcoNasi/AI-Skills",
       "stars": 294,
-      "updatedDays": 72,
+      "updatedDays": 73,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -10112,6 +10112,50 @@ window.SKILLHUB_DATA = {
       "rank": 229
     },
     {
+      "id": "test-automation-skills-agents",
+      "name": "test-automation-skills-agents",
+      "domain": "test",
+      "desc": "A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on production-oriented s",
+      "license": "MIT",
+      "version": "2026-12-01",
+      "author": "fugazi",
+      "repo": "fugazi/test-automation-skills-agents",
+      "repoUrl": "https://github.com/fugazi/test-automation-skills-agents",
+      "stars": 276,
+      "updatedDays": 6,
+      "updated": "6 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## Key Features\n\nThis repository is designed to be **copied/embedded into real testing projects** so your AI assistant can actively assist with:\n\n- UI, API, E2E, smoke, and regression testing\n- Accessibility testing (WCAG 2.2 AA)\n- Flaky test investigation and stabilization\n- Test planning (ISTQB-aligned) and documentation\n- Framework patterns (Playwright TypeScript, Selenium Java)\n\n> Important: This repository is a **documentation/knowledge base** — no build or test system. The only validation is a dependency-free structural linter: `node scripts/lint-skills.mjs` (**0 errors required**; runs in CI on PRs touching `skills/`, `agents/`, or `instructions/`).\n\n## What you get\n\n- **Agents** (in `agents/`): persona + responsibilities + boundaries for specialized AI behavior\n- **Instructions** (in `instructions/`): lean, scoped essentials (locator priority, no-hard-waits rules) — deep content lives in skills\n- **Skills** (in `skills/`): reusable workflows + references + scripts/templates (progressively loaded by supporting tools; otherwise used as playbooks)\n\n## Repository structure\n\n```\nagents/           # Custom agent definitions (*.agent.md)\ninstructions/     # Lean, scoped coding ess",
+      "readme": [
+        "This repository is designed to be copied/embedded into real testing projects so your AI assistant can actively assist with:",
+        "- UI, API, E2E, smoke, and regression testing",
+        "- Accessibility testing (WCAG 2.2 AA)"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-01",
+          "d": "索引自最近一次提交",
+          "t": "6 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "gstack",
+        "marketing",
+        "agents"
+      ],
+      "installs": 165,
+      "rank": 230
+    },
+    {
       "id": "writing-style",
       "name": "writing-style",
       "domain": "doc",
@@ -10122,7 +10166,7 @@ window.SKILLHUB_DATA = {
       "repo": "jzOcb/writing-style-skill",
       "repoUrl": "https://github.com/jzOcb/writing-style-skill",
       "stars": 276,
-      "updatedDays": 256,
+      "updatedDays": 257,
       "updated": "8 个月前",
       "scan": {
         "state": "pass",
@@ -10153,50 +10197,6 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 165,
-      "rank": 230
-    },
-    {
-      "id": "test-automation-skills-agents",
-      "name": "test-automation-skills-agents",
-      "domain": "test",
-      "desc": "A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on production-oriented s",
-      "license": "MIT",
-      "version": "2026-12-01",
-      "author": "fugazi",
-      "repo": "fugazi/test-automation-skills-agents",
-      "repoUrl": "https://github.com/fugazi/test-automation-skills-agents",
-      "stars": 275,
-      "updatedDays": 5,
-      "updated": "5 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## Key Features\n\nThis repository is designed to be **copied/embedded into real testing projects** so your AI assistant can actively assist with:\n\n- UI, API, E2E, smoke, and regression testing\n- Accessibility testing (WCAG 2.2 AA)\n- Flaky test investigation and stabilization\n- Test planning (ISTQB-aligned) and documentation\n- Framework patterns (Playwright TypeScript, Selenium Java)\n\n> Important: This repository is a **documentation/knowledge base** — no build or test system. The only validation is a dependency-free structural linter: `node scripts/lint-skills.mjs` (**0 errors required**; runs in CI on PRs touching `skills/`, `agents/`, or `instructions/`).\n\n## What you get\n\n- **Agents** (in `agents/`): persona + responsibilities + boundaries for specialized AI behavior\n- **Instructions** (in `instructions/`): lean, scoped essentials (locator priority, no-hard-waits rules) — deep content lives in skills\n- **Skills** (in `skills/`): reusable workflows + references + scripts/templates (progressively loaded by supporting tools; otherwise used as playbooks)\n\n## Repository structure\n\n```\nagents/           # Custom agent definitions (*.agent.md)\ninstructions/     # Lean, scoped coding ess",
-      "readme": [
-        "This repository is designed to be copied/embedded into real testing projects so your AI assistant can actively assist with:",
-        "- UI, API, E2E, smoke, and regression testing",
-        "- Accessibility testing (WCAG 2.2 AA)"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-01",
-          "d": "索引自最近一次提交",
-          "t": "5 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "gstack",
-        "marketing",
-        "agents"
-      ],
-      "installs": 165,
       "rank": 231
     },
     {
@@ -10209,9 +10209,9 @@ window.SKILLHUB_DATA = {
       "author": "dbwls99706",
       "repo": "dbwls99706/ros2-engineering-skills",
       "repoUrl": "https://github.com/dbwls99706/ros2-engineering-skills",
-      "stars": 259,
-      "updatedDays": 2,
-      "updated": "2 天前",
+      "stars": 264,
+      "updatedDays": 3,
+      "updated": "3 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10231,7 +10231,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "2 天前",
+          "t": "3 天前",
           "cur": true
         }
       ],
@@ -10240,7 +10240,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 155,
+      "installs": 158,
       "rank": 232
     },
     {
@@ -10253,9 +10253,9 @@ window.SKILLHUB_DATA = {
       "author": "oracle",
       "repo": "oracle/Fusion-Setup-Configuration-Registry",
       "repoUrl": "https://github.com/oracle/Fusion-Setup-Configuration-Registry",
-      "stars": 256,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 258,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10275,7 +10275,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -10284,7 +10284,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 153,
+      "installs": 154,
       "rank": 233
     },
     {
@@ -10297,9 +10297,9 @@ window.SKILLHUB_DATA = {
       "author": "TabooHarmony",
       "repo": "TabooHarmony/roblox-brain",
       "repoUrl": "https://github.com/TabooHarmony/roblox-brain",
-      "stars": 248,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 251,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10319,7 +10319,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -10328,7 +10328,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 148,
+      "installs": 150,
       "rank": 234
     },
     {
@@ -10341,8 +10341,8 @@ window.SKILLHUB_DATA = {
       "author": "O0000-code",
       "repo": "O0000-code/paper-search-pro",
       "repoUrl": "https://github.com/O0000-code/paper-search-pro",
-      "stars": 244,
-      "updatedDays": 32,
+      "stars": 245,
+      "updatedDays": 34,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -10372,7 +10372,7 @@ window.SKILLHUB_DATA = {
         "archify",
         "hyperframes"
       ],
-      "installs": 146,
+      "installs": 147,
       "rank": 235
     },
     {
@@ -10386,7 +10386,7 @@ window.SKILLHUB_DATA = {
       "repo": "tigerless-labs/design-harness",
       "repoUrl": "https://github.com/tigerless-labs/design-harness",
       "stars": 237,
-      "updatedDays": 95,
+      "updatedDays": 96,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -10429,8 +10429,8 @@ window.SKILLHUB_DATA = {
       "author": "Yusuke710",
       "repo": "Yusuke710/manim-skill",
       "repoUrl": "https://github.com/Yusuke710/manim-skill",
-      "stars": 233,
-      "updatedDays": 60,
+      "stars": 234,
+      "updatedDays": 61,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -10460,7 +10460,7 @@ window.SKILLHUB_DATA = {
         "skills",
         "superpowers"
       ],
-      "installs": 139,
+      "installs": 140,
       "rank": 237
     },
     {
@@ -10474,8 +10474,8 @@ window.SKILLHUB_DATA = {
       "repo": "Aif4thah/Dojo-101",
       "repoUrl": "https://github.com/Aif4thah/Dojo-101",
       "stars": 231,
-      "updatedDays": 3,
-      "updated": "3 天前",
+      "updatedDays": 4,
+      "updated": "4 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10495,7 +10495,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "3 天前",
+          "t": "4 天前",
           "cur": true
         }
       ],
@@ -10518,8 +10518,8 @@ window.SKILLHUB_DATA = {
       "repo": "iusztinpaul/squid",
       "repoUrl": "https://github.com/iusztinpaul/squid",
       "stars": 230,
-      "updatedDays": 18,
-      "updated": "18 天前",
+      "updatedDays": 19,
+      "updated": "19 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10539,7 +10539,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-17",
           "d": "索引自最近一次提交",
-          "t": "18 天前",
+          "t": "19 天前",
           "cur": true
         }
       ],
@@ -10562,7 +10562,7 @@ window.SKILLHUB_DATA = {
       "repo": "tigerless-labs/paper-radar",
       "repoUrl": "https://github.com/tigerless-labs/paper-radar",
       "stars": 226,
-      "updatedDays": 95,
+      "updatedDays": 96,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -10606,8 +10606,8 @@ window.SKILLHUB_DATA = {
       "repo": "initializ/forge",
       "repoUrl": "https://github.com/initializ/forge",
       "stars": 223,
-      "updatedDays": 15,
-      "updated": "15 天前",
+      "updatedDays": 16,
+      "updated": "16 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -10627,7 +10627,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-20",
           "d": "索引自最近一次提交",
-          "t": "15 天前",
+          "t": "16 天前",
           "cur": true
         }
       ],
@@ -10650,7 +10650,7 @@ window.SKILLHUB_DATA = {
       "repo": "Impertio-Studio/Frappe_Claude_Skill_Package",
       "repoUrl": "https://github.com/Impertio-Studio/Frappe_Claude_Skill_Package",
       "stars": 214,
-      "updatedDays": 80,
+      "updatedDays": 81,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -10694,7 +10694,7 @@ window.SKILLHUB_DATA = {
       "repo": "shaom/brand-to-design-md-skill",
       "repoUrl": "https://github.com/shaom/brand-to-design-md-skill",
       "stars": 213,
-      "updatedDays": 120,
+      "updatedDays": 121,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -10737,7 +10737,7 @@ window.SKILLHUB_DATA = {
       "repo": "KorroAi/drunk-claude",
       "repoUrl": "https://github.com/KorroAi/drunk-claude",
       "stars": 212,
-      "updatedDays": 56,
+      "updatedDays": 57,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -10770,6 +10770,50 @@ window.SKILLHUB_DATA = {
       "rank": 244
     },
     {
+      "id": "awesome-gaussian",
+      "name": "Awesome-Gaussian",
+      "domain": "doc",
+      "desc": "You shouldn't search 20 repos for 3DGS papers. This is the only one you need.",
+      "license": "Apache-2.0",
+      "version": "2026-12-07",
+      "author": "jaccen",
+      "repo": "jaccen/Awesome-Gaussian-Skills",
+      "repoUrl": "https://github.com/jaccen/Awesome-Gaussian-Skills",
+      "stars": 203,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "<table align=\"center\"><tr><td align=\"center\">\n<b>🏆 Knowledge Base Registered as Data IP</b><br>\n<i>Issued by Shanghai Intellectual Property Administration · Reg. No. SZ2026510010837.2</i><br><br>\n<a href=\"assets/data-ip-certificate.png\" target=\"_blank\">\n<img src=\"assets/data-ip-certificate.png\" width=\"280\" alt=\"Data Product IP Registration Certificate (redacted)\" style=\"border:1px solid #ccc;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.12)\">\n</a><br>\n<sub>The \"3DGS Method Knowledge Base\" passed substantive examination and obtained <b>Data Product IP Registration</b> (sensitive info redacted, click for full view)</sub>\n</td></tr></table>\n\ngit clone https://github.com/jaccen/Awesome-Gaussian-Skills.git\n\n# Option 1: Claude Code\ncp -r Awesome-Gaussian-Skills/skills/* .claude/\n\n# Option 2: Cursor\ncp -r Awesome-Gaussian-Skills/skills/* .cursor/rules/\n\n# Option 3: One-Click Install\ncurl -sSL https://raw.githubusercontent.com/jaccen/Awesome-Gaussian-Skills/main/scripts/setup.sh | bash\n\npython scripts/paper_evidence.py lookup \"2DGS\"\npython scripts/paper_evidence.py coverage --pending\npython scripts/paper_evidence.py validate\n\nAwesome-Gaussian-Skills/\n├── data/                      # ",
+      "readme": [
+        "git clone https://github.com/jaccen/Awesome-Gaussian-Skills.git",
+        "cp -r Awesome-Gaussian-Skills/skills/ .claude/",
+        "cp -r Awesome-Gaussian-Skills/skills/ .cursor/rules/"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-07",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "humanizer",
+        "academic-research",
+        "librechat"
+      ],
+      "installs": 121,
+      "rank": 245
+    },
+    {
       "id": "skillhone",
       "name": "SkillHone",
       "domain": "code",
@@ -10780,7 +10824,7 @@ window.SKILLHUB_DATA = {
       "repo": "Tencent/SkillHone",
       "repoUrl": "https://github.com/Tencent/SkillHone",
       "stars": 203,
-      "updatedDays": 31,
+      "updatedDays": 32,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -10809,51 +10853,49 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 121,
-      "rank": 245
+      "rank": 246
     },
     {
-      "id": "awesome-gaussian",
-      "name": "Awesome-Gaussian",
-      "domain": "doc",
-      "desc": "You shouldn't search 20 repos for 3DGS papers. This is the only one you need.",
-      "license": "Apache-2.0",
-      "version": "2026-12-06",
-      "author": "jaccen",
-      "repo": "jaccen/Awesome-Gaussian-Skills",
-      "repoUrl": "https://github.com/jaccen/Awesome-Gaussian-Skills",
-      "stars": 200,
-      "updatedDays": 0,
-      "updated": "今天",
+      "id": "awesome-muse",
+      "name": "awesome-muse",
+      "domain": "code",
+      "desc": "A community catalog of agent skills for Meta's Muse personal assistant — 901 original skills written from scratch, plus 2,560 curated import",
+      "license": "MIT",
+      "version": "2026-12-05",
+      "author": "aicodedecode",
+      "repo": "aicodedecode/awesome-muse-skills",
+      "repoUrl": "https://github.com/aicodedecode/awesome-muse-skills",
+      "stars": 199,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
         "ruleSet": "r2026.10",
         "high": 0,
-        "ext": 1,
+        "ext": 0,
         "cred": 0,
         "low": 0
       },
-      "skillmd": "<table align=\"center\"><tr><td align=\"center\">\n<b>🏆 Knowledge Base Registered as Data IP</b><br>\n<i>Issued by Shanghai Intellectual Property Administration · Reg. No. SZ2026510010837.2</i><br><br>\n<a href=\"assets/data-ip-certificate.png\" target=\"_blank\">\n<img src=\"assets/data-ip-certificate.png\" width=\"280\" alt=\"Data Product IP Registration Certificate (redacted)\" style=\"border:1px solid #ccc;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.12)\">\n</a><br>\n<sub>The \"3DGS Method Knowledge Base\" passed substantive examination and obtained <b>Data Product IP Registration</b> (sensitive info redacted, click for full view)</sub>\n</td></tr></table>\n\ngit clone https://github.com/jaccen/Awesome-Gaussian-Skills.git\n\n# Option 1: Claude Code\ncp -r Awesome-Gaussian-Skills/skills/* .claude/\n\n# Option 2: Cursor\ncp -r Awesome-Gaussian-Skills/skills/* .cursor/rules/\n\n# Option 3: One-Click Install\ncurl -sSL https://raw.githubusercontent.com/jaccen/Awesome-Gaussian-Skills/main/scripts/setup.sh | bash\n\npython scripts/paper_evidence.py lookup \"2DGS\"\npython scripts/paper_evidence.py coverage --pending\npython scripts/paper_evidence.py validate\n\nAwesome-Gaussian-Skills/\n├── data/                      # ",
+      "skillmd": "\n",
       "readme": [
-        "git clone https://github.com/jaccen/Awesome-Gaussian-Skills.git",
-        "cp -r Awesome-Gaussian-Skills/skills/ .claude/",
-        "cp -r Awesome-Gaussian-Skills/skills/ .cursor/rules/"
+        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
       ],
       "versions": [
         {
-          "v": "2026-12-06",
+          "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "2 天前",
           "cur": true
         }
       ],
       "related": [
-        "humanizer",
-        "academic-research",
-        "librechat"
+        "rea",
+        "skills",
+        "superpowers"
       ],
       "installs": 120,
-      "rank": 246
+      "rank": 247
     },
     {
       "id": "ultracode",
@@ -10866,7 +10908,7 @@ window.SKILLHUB_DATA = {
       "repo": "PabloNAX/ultracode-skill",
       "repoUrl": "https://github.com/PabloNAX/ultracode-skill",
       "stars": 199,
-      "updatedDays": 174,
+      "updatedDays": 175,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -10897,7 +10939,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 247
+      "rank": 248
     },
     {
       "id": "ai-research-os-workshop",
@@ -10909,8 +10951,8 @@ window.SKILLHUB_DATA = {
       "author": "iusztinpaul",
       "repo": "iusztinpaul/ai-research-os-workshop",
       "repoUrl": "https://github.com/iusztinpaul/ai-research-os-workshop",
-      "stars": 187,
-      "updatedDays": 162,
+      "stars": 188,
+      "updatedDays": 163,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -10941,48 +10983,6 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 248
-    },
-    {
-      "id": "awesome-muse",
-      "name": "awesome-muse",
-      "domain": "code",
-      "desc": "A community catalog of agent skills for Meta's Muse personal assistant — 901 original skills written from scratch, plus 2,560 curated import",
-      "license": "MIT",
-      "version": "2026-12-05",
-      "author": "aicodedecode",
-      "repo": "aicodedecode/awesome-muse-skills",
-      "repoUrl": "https://github.com/aicodedecode/awesome-muse-skills",
-      "stars": 187,
-      "updatedDays": 1,
-      "updated": "昨天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\n",
-      "readme": [
-        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-05",
-          "d": "索引自最近一次提交",
-          "t": "昨天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 120,
       "rank": 249
     },
     {
@@ -10995,9 +10995,9 @@ window.SKILLHUB_DATA = {
       "author": "brenoepics",
       "repo": "brenoepics/video-to-skill",
       "repoUrl": "https://github.com/brenoepics/video-to-skill",
-      "stars": 185,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 186,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -11017,7 +11017,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -11030,6 +11030,50 @@ window.SKILLHUB_DATA = {
       "rank": 250
     },
     {
+      "id": "venice-chat",
+      "name": "venice-chat",
+      "domain": "code",
+      "desc": "…when the agent should load this skill and what's in it…",
+      "license": "MIT",
+      "version": "2026-12-07",
+      "author": "veniceai",
+      "repo": "veniceai/skills",
+      "repoUrl": "https://github.com/veniceai/skills",
+      "stars": 184,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "name: venice-chat\ndescription: …when the agent should load this skill and what's in it…\nskills/        One folder per skill, each with a SKILL.md\ntemplate/      Copy this as a starting point for a new skill\n\n---\nname: venice-chat\ndescription: …when the agent should load this skill and what's in it…\n---\n\n# project-local, pinned to a release\ngit clone --branch v0.2.0 git@github.com:veniceai/skills.git .cursor/skills-venice\n# or copy individual skills\ncp -r skills/venice-chat .cursor/skills/\n\n/plugin marketplace add veniceai/skills\n/plugin install venice@venice\n\nclaude plugin marketplace add veniceai/skills\nclaude plugin install venice@venice\n\n# clone once, pinned to a release\ngit clone --branch v0.2.0 https://github.com/veniceai/skills.git ~/src/venice-skills\n\n# symlink into every runtime you use\nln -s ~/src/venice-skills/skills ~/.claude/skills/venice\nln -s ~/src/venice-skills/skills ~/.codex/skills/venice\nln -s ~/src/venice-skills/skills ~/.config/opencode/skills/venice\nln -s ~/src/venice-skills/skills ~/.hermes/skills/venice\n\ncd ~/src/venice-skills\ngit fetch --tags\ngit diff v0.2.0 <new-tag> -- skills/   # review what changed\ngit checkout <new-tag>\n\ngit submodule add git@github.com",
+      "readme": [
+        "Agent Skills for the . Skills are self-contained folders of instructions (one SKILL.md each) that an LLM agent loads on demand to work correctly against a specific surface area of the API.",
+        "This repository is the canonical source of truth for Venice skills and is kept in sync with . Use it with Cursor, Claude, Codex, Cline, or any other agent runtime that supports the Agent Skills format",
+        "Task-level skills that chain the reference skills above into a finished result. They use the tools when it is connected, and the REST endpoints otherwise."
+      ],
+      "versions": [
+        {
+          "v": "2026-12-07",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 251
+    },
+    {
       "id": "better-documents",
       "name": "better-documents",
       "domain": "data",
@@ -11040,7 +11084,7 @@ window.SKILLHUB_DATA = {
       "repo": "anildash/better-documents",
       "repoUrl": "https://github.com/anildash/better-documents",
       "stars": 183,
-      "updatedDays": 50,
+      "updatedDays": 51,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -11071,50 +11115,6 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 251
-    },
-    {
-      "id": "alpaca",
-      "name": "alpaca",
-      "domain": "code",
-      "desc": "Open agent skills for Alpaca's Trading API and Broker API. Each skill is a SKILL.md file with step-by-step instructions your AI coding assis",
-      "license": "Apache-2.0",
-      "version": "2026-11-24",
-      "author": "alpacahq",
-      "repo": "alpacahq/alpaca-skills",
-      "repoUrl": "https://github.com/alpacahq/alpaca-skills",
-      "stars": 175,
-      "updatedDays": 11,
-      "updated": "11 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\n  brew install alpacahq/tap/cli\n  # or\n  go install github.com/alpacahq/cli/cmd/alpaca@latest\n  \n# Interactive install\nnpx skills add alpacahq/alpaca-skills\n\n# Preview available skills\nnpx skills add alpacahq/alpaca-skills --list\n\n# Install one specific skill\nnpx skills add alpacahq/alpaca-skills --skill alpaca-trading-backtest\n\nmkdir -p .cursor/skills\ncp -r path/to/alpaca-skills/skills/trading-api/backtest .cursor/skills/alpaca-trading-backtest\n",
-      "readme": [
-        "brew install alpacahq/tap/cli",
-        "go install github.com/alpacahq/cli/cmd/alpaca@latest",
-        "npx skills add alpacahq/alpaca-skills"
-      ],
-      "versions": [
-        {
-          "v": "2026-11-24",
-          "d": "索引自最近一次提交",
-          "t": "11 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 120,
       "rank": 252
     },
     {
@@ -11127,9 +11127,9 @@ window.SKILLHUB_DATA = {
       "author": "avenoxai",
       "repo": "avenoxai/avenoxskills",
       "repoUrl": "https://github.com/avenoxai/avenoxskills",
-      "stars": 170,
-      "updatedDays": 26,
-      "updated": "26 天前",
+      "stars": 175,
+      "updatedDays": 27,
+      "updated": "27 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -11149,7 +11149,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-10",
           "d": "索引自最近一次提交",
-          "t": "26 天前",
+          "t": "27 天前",
           "cur": true
         }
       ],
@@ -11162,6 +11162,50 @@ window.SKILLHUB_DATA = {
       "rank": 253
     },
     {
+      "id": "alpaca",
+      "name": "alpaca",
+      "domain": "code",
+      "desc": "Open agent skills for Alpaca's Trading API and Broker API. Each skill is a SKILL.md file with step-by-step instructions your AI coding assis",
+      "license": "Apache-2.0",
+      "version": "2026-11-24",
+      "author": "alpacahq",
+      "repo": "alpacahq/alpaca-skills",
+      "repoUrl": "https://github.com/alpacahq/alpaca-skills",
+      "stars": 175,
+      "updatedDays": 12,
+      "updated": "12 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\n  brew install alpacahq/tap/cli\n  # or\n  go install github.com/alpacahq/cli/cmd/alpaca@latest\n  \n# Interactive install\nnpx skills add alpacahq/alpaca-skills\n\n# Preview available skills\nnpx skills add alpacahq/alpaca-skills --list\n\n# Install one specific skill\nnpx skills add alpacahq/alpaca-skills --skill alpaca-trading-backtest\n\nmkdir -p .cursor/skills\ncp -r path/to/alpaca-skills/skills/trading-api/backtest .cursor/skills/alpaca-trading-backtest\n",
+      "readme": [
+        "brew install alpacahq/tap/cli",
+        "go install github.com/alpacahq/cli/cmd/alpaca@latest",
+        "npx skills add alpacahq/alpaca-skills"
+      ],
+      "versions": [
+        {
+          "v": "2026-11-24",
+          "d": "索引自最近一次提交",
+          "t": "12 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 254
+    },
+    {
       "id": "validate-skill-preview-upload",
       "name": "Validate Skill Preview Upload",
       "domain": "code",
@@ -11172,7 +11216,7 @@ window.SKILLHUB_DATA = {
       "repo": "hashgraph-online/skill-publish",
       "repoUrl": "https://github.com/hashgraph-online/skill-publish",
       "stars": 168,
-      "updatedDays": 237,
+      "updatedDays": 238,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -11203,7 +11247,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 254
+      "rank": 255
     },
     {
       "id": "design-md-figma",
@@ -11215,8 +11259,8 @@ window.SKILLHUB_DATA = {
       "author": "bergside",
       "repo": "bergside/design-md-figma",
       "repoUrl": "https://github.com/bergside/design-md-figma",
-      "stars": 161,
-      "updatedDays": 194,
+      "stars": 162,
+      "updatedDays": 195,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -11247,7 +11291,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 255
+      "rank": 256
     },
     {
       "id": "gdpr-expert",
@@ -11259,8 +11303,8 @@ window.SKILLHUB_DATA = {
       "author": "ThomasMoreAI",
       "repo": "ThomasMoreAI/legal-skills-open",
       "repoUrl": "https://github.com/ThomasMoreAI/legal-skills-open",
-      "stars": 155,
-      "updatedDays": 54,
+      "stars": 156,
+      "updatedDays": 55,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -11289,7 +11333,7 @@ window.SKILLHUB_DATA = {
         "agents"
       ],
       "installs": 120,
-      "rank": 256
+      "rank": 257
     },
     {
       "id": "bazi-ziwei",
@@ -11301,8 +11345,8 @@ window.SKILLHUB_DATA = {
       "author": "dzcmemory-web",
       "repo": "dzcmemory-web/bazi-ziwei-skills",
       "repoUrl": "https://github.com/dzcmemory-web/bazi-ziwei-skills",
-      "stars": 148,
-      "updatedDays": 98,
+      "stars": 149,
+      "updatedDays": 99,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -11333,7 +11377,7 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 257
+      "rank": 258
     },
     {
       "id": "astro-conversion-kit",
@@ -11346,7 +11390,7 @@ window.SKILLHUB_DATA = {
       "repo": "ethanplusai/astro-conversion-kit",
       "repoUrl": "https://github.com/ethanplusai/astro-conversion-kit",
       "stars": 144,
-      "updatedDays": 35,
+      "updatedDays": 36,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -11377,7 +11421,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 258
+      "rank": 259
     },
     {
       "id": "lets-scroll",
@@ -11390,7 +11434,7 @@ window.SKILLHUB_DATA = {
       "repo": "AIwithhassan/lets-scroll",
       "repoUrl": "https://github.com/AIwithhassan/lets-scroll",
       "stars": 139,
-      "updatedDays": 113,
+      "updatedDays": 114,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -11421,7 +11465,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 259
+      "rank": 260
     },
     {
       "id": "arvancloud",
@@ -11433,8 +11477,8 @@ window.SKILLHUB_DATA = {
       "author": "erfnzdeh",
       "repo": "erfnzdeh/arvancloud-agent-skill",
       "repoUrl": "https://github.com/erfnzdeh/arvancloud-agent-skill",
-      "stars": 136,
-      "updatedDays": 68,
+      "stars": 137,
+      "updatedDays": 69,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -11465,7 +11509,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 260
+      "rank": 261
     },
     {
       "id": "artcraft",
@@ -11477,9 +11521,9 @@ window.SKILLHUB_DATA = {
       "author": "midasmatterhorn",
       "repo": "midasmatterhorn/artcraft-skills",
       "repoUrl": "https://github.com/midasmatterhorn/artcraft-skills",
-      "stars": 124,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "stars": 125,
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -11499,7 +11543,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -11509,7 +11553,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 261
+      "rank": 262
     },
     {
       "id": "support-agent",
@@ -11522,7 +11566,7 @@ window.SKILLHUB_DATA = {
       "repo": "Helpercraft/helpercraft",
       "repoUrl": "https://github.com/Helpercraft/helpercraft",
       "stars": 109,
-      "updatedDays": 58,
+      "updatedDays": 59,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -11553,7 +11597,49 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 262
+      "rank": 263
+    },
+    {
+      "id": "claude-skill-code-cleanup",
+      "name": "claude-skill-code-cleanup",
+      "domain": "code",
+      "desc": "兩個可安裝到 Codex 或 Claude Code 的工程 Skills：",
+      "license": "MIT",
+      "version": "2026-12-03",
+      "author": "Hao0321",
+      "repo": "Hao0321/claude-skill-code-cleanup",
+      "repoUrl": "https://github.com/Hao0321/claude-skill-code-cleanup",
+      "stars": 108,
+      "updatedDays": 3,
+      "updated": "3 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\n",
+      "readme": [
+        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-03",
+          "d": "索引自最近一次提交",
+          "t": "3 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 264
     },
     {
       "id": "sail",
@@ -11566,7 +11652,7 @@ window.SKILLHUB_DATA = {
       "repo": "pillar-labs/sail-skill",
       "repoUrl": "https://github.com/pillar-labs/sail-skill",
       "stars": 106,
-      "updatedDays": 151,
+      "updatedDays": 152,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -11597,7 +11683,51 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 263
+      "rank": 265
+    },
+    {
+      "id": "routeros",
+      "name": "routeros",
+      "domain": "code",
+      "desc": "Custom instruction skills for , Claude Code, Codex, and similar AI coding assistants that teach them about v7.",
+      "license": "MIT",
+      "version": "2026-11-21",
+      "author": "tikoci",
+      "repo": "tikoci/routeros-skills",
+      "repoUrl": "https://github.com/tikoci/routeros-skills",
+      "stars": 100,
+      "updatedDays": 15,
+      "updated": "15 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\ngit clone https://github.com/tikoci/routeros-skills.git\ncd routeros-skills\nmake link   # ~/.agents/skills plus each installed harness's skills dir\nmake check\n",
+      "readme": [
+        "git clone https://github.com/tikoci/routeros-skills.git",
+        "cd routeros-skills",
+        "make link ~/.agents/skills plus each installed harness's skills dir"
+      ],
+      "versions": [
+        {
+          "v": "2026-11-21",
+          "d": "索引自最近一次提交",
+          "t": "15 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 266
     },
     {
       "id": "claude-orchestrator",
@@ -11610,7 +11740,7 @@ window.SKILLHUB_DATA = {
       "repo": "DylXBT/claude-orchestrator-skills",
       "repoUrl": "https://github.com/DylXBT/claude-orchestrator-skills",
       "stars": 100,
-      "updatedDays": 187,
+      "updatedDays": 188,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -11640,51 +11770,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 264
-    },
-    {
-      "id": "routeros",
-      "name": "routeros",
-      "domain": "code",
-      "desc": "Custom instruction skills for , Claude Code, Codex, and similar AI coding assistants that teach them about v7.",
-      "license": "MIT",
-      "version": "2026-11-21",
-      "author": "tikoci",
-      "repo": "tikoci/routeros-skills",
-      "repoUrl": "https://github.com/tikoci/routeros-skills",
-      "stars": 99,
-      "updatedDays": 14,
-      "updated": "14 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\ngit clone https://github.com/tikoci/routeros-skills.git\ncd routeros-skills\nmake link   # ~/.agents/skills plus each installed harness's skills dir\nmake check\n",
-      "readme": [
-        "git clone https://github.com/tikoci/routeros-skills.git",
-        "cd routeros-skills",
-        "make link ~/.agents/skills plus each installed harness's skills dir"
-      ],
-      "versions": [
-        {
-          "v": "2026-11-21",
-          "d": "索引自最近一次提交",
-          "t": "14 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 120,
-      "rank": 265
+      "rank": 267
     },
     {
       "id": "agent-skill-sync",
@@ -11697,7 +11783,7 @@ window.SKILLHUB_DATA = {
       "repo": "kina-cmd/agent-skill-sync",
       "repoUrl": "https://github.com/kina-cmd/agent-skill-sync",
       "stars": 97,
-      "updatedDays": 85,
+      "updatedDays": 86,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -11728,7 +11814,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 266
+      "rank": 268
     },
     {
       "id": "stream-coding",
@@ -11741,7 +11827,7 @@ window.SKILLHUB_DATA = {
       "repo": "frmoretto/stream-coding",
       "repoUrl": "https://github.com/frmoretto/stream-coding",
       "stars": 96,
-      "updatedDays": 282,
+      "updatedDays": 283,
       "updated": "9 个月前",
       "scan": {
         "state": "pass",
@@ -11772,7 +11858,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 267
+      "rank": 269
     },
     {
       "id": "sync",
@@ -11785,7 +11871,7 @@ window.SKILLHUB_DATA = {
       "repo": "william-garden/sync-skill",
       "repoUrl": "https://github.com/william-garden/sync-skill",
       "stars": 96,
-      "updatedDays": 130,
+      "updatedDays": 131,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -11816,49 +11902,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 268
-    },
-    {
-      "id": "claude-skill-code-cleanup",
-      "name": "claude-skill-code-cleanup",
-      "domain": "code",
-      "desc": "兩個可安裝到 Codex 或 Claude Code 的工程 Skills：",
-      "license": "MIT",
-      "version": "2026-12-03",
-      "author": "Hao0321",
-      "repo": "Hao0321/claude-skill-code-cleanup",
-      "repoUrl": "https://github.com/Hao0321/claude-skill-code-cleanup",
-      "stars": 92,
-      "updatedDays": 2,
-      "updated": "2 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\n",
-      "readme": [
-        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-03",
-          "d": "索引自最近一次提交",
-          "t": "2 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 120,
-      "rank": 269
+      "rank": 270
     },
     {
       "id": "build-your-harness",
@@ -11870,9 +11914,9 @@ window.SKILLHUB_DATA = {
       "author": "SpaceZephyr",
       "repo": "SpaceZephyr/build-your-harness",
       "repoUrl": "https://github.com/SpaceZephyr/build-your-harness",
-      "stars": 81,
-      "updatedDays": 6,
-      "updated": "6 天前",
+      "stars": 83,
+      "updatedDays": 7,
+      "updated": "7 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -11892,7 +11936,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-30",
           "d": "索引自最近一次提交",
-          "t": "6 天前",
+          "t": "7 天前",
           "cur": true
         }
       ],
@@ -11902,7 +11946,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 270
+      "rank": 271
     },
     {
       "id": "open-skill-sunset",
@@ -11915,7 +11959,7 @@ window.SKILLHUB_DATA = {
       "repo": "ooocooc/open-skill-sunset",
       "repoUrl": "https://github.com/ooocooc/open-skill-sunset",
       "stars": 79,
-      "updatedDays": 96,
+      "updatedDays": 97,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -11946,7 +11990,7 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 271
+      "rank": 272
     },
     {
       "id": "serac",
@@ -11958,9 +12002,9 @@ window.SKILLHUB_DATA = {
       "author": "serac-labs",
       "repo": "serac-labs/serac",
       "repoUrl": "https://github.com/serac-labs/serac",
-      "stars": 77,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "stars": 78,
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -11980,7 +12024,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-01",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -11990,7 +12034,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 272
+      "rank": 273
     },
     {
       "id": "claude-office",
@@ -12003,7 +12047,7 @@ window.SKILLHUB_DATA = {
       "repo": "fivetaku/claude-office-skills",
       "repoUrl": "https://github.com/fivetaku/claude-office-skills",
       "stars": 74,
-      "updatedDays": 242,
+      "updatedDays": 243,
       "updated": "8 个月前",
       "scan": {
         "state": "pass",
@@ -12034,7 +12078,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 273
+      "rank": 274
     },
     {
       "id": "codex-gpt-image",
@@ -12047,8 +12091,8 @@ window.SKILLHUB_DATA = {
       "repo": "ningzimu/codex-gpt-image",
       "repoUrl": "https://github.com/ningzimu/codex-gpt-image",
       "stars": 72,
-      "updatedDays": 29,
-      "updated": "29 天前",
+      "updatedDays": 30,
+      "updated": "1 个月前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12068,7 +12112,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-07",
           "d": "索引自最近一次提交",
-          "t": "29 天前",
+          "t": "1 个月前",
           "cur": true
         }
       ],
@@ -12078,7 +12122,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 274
+      "rank": 275
     },
     {
       "id": "design-md",
@@ -12091,7 +12135,7 @@ window.SKILLHUB_DATA = {
       "repo": "arumwu/design-md-skill",
       "repoUrl": "https://github.com/arumwu/design-md-skill",
       "stars": 72,
-      "updatedDays": 146,
+      "updatedDays": 147,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -12122,7 +12166,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 275
+      "rank": 276
     },
     {
       "id": "unreal-engine-5-c-expert",
@@ -12135,7 +12179,7 @@ window.SKILLHUB_DATA = {
       "repo": "mrSutivu/Unreal-Engine-5-C-Expert-Skills",
       "repoUrl": "https://github.com/mrSutivu/Unreal-Engine-5-C-Expert-Skills",
       "stars": 71,
-      "updatedDays": 218,
+      "updatedDays": 219,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -12166,7 +12210,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 276
+      "rank": 277
     },
     {
       "id": "md-to-docx",
@@ -12179,7 +12223,7 @@ window.SKILLHUB_DATA = {
       "repo": "pickle-an/md-to-docx-skill",
       "repoUrl": "https://github.com/pickle-an/md-to-docx-skill",
       "stars": 68,
-      "updatedDays": 243,
+      "updatedDays": 244,
       "updated": "8 个月前",
       "scan": {
         "state": "pass",
@@ -12210,7 +12254,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 277
+      "rank": 278
     },
     {
       "id": "excel-analyst-pro-skill-md",
@@ -12223,7 +12267,7 @@ window.SKILLHUB_DATA = {
       "repo": "jeremylongshore/excel-analyst-pro-skill-md",
       "repoUrl": "https://github.com/jeremylongshore/excel-analyst-pro-skill-md",
       "stars": 66,
-      "updatedDays": 53,
+      "updatedDays": 54,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -12254,7 +12298,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 278
+      "rank": 279
     },
     {
       "id": "sensei",
@@ -12267,8 +12311,8 @@ window.SKILLHUB_DATA = {
       "repo": "spboyer/sensei",
       "repoUrl": "https://github.com/spboyer/sensei",
       "stars": 61,
-      "updatedDays": 0,
-      "updated": "今天",
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12288,7 +12332,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-05",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -12298,7 +12342,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 279
+      "rank": 280
     },
     {
       "id": "money-atlas-intelligence-os",
@@ -12311,8 +12355,8 @@ window.SKILLHUB_DATA = {
       "repo": "ElmatadorZ/Money-Atlas-Intelligence-OS",
       "repoUrl": "https://github.com/ElmatadorZ/Money-Atlas-Intelligence-OS",
       "stars": 61,
-      "updatedDays": 19,
-      "updated": "19 天前",
+      "updatedDays": 20,
+      "updated": "20 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12332,7 +12376,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-17",
           "d": "索引自最近一次提交",
-          "t": "19 天前",
+          "t": "20 天前",
           "cur": true
         }
       ],
@@ -12342,7 +12386,7 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 280
+      "rank": 281
     },
     {
       "id": "socratic-method",
@@ -12355,7 +12399,7 @@ window.SKILLHUB_DATA = {
       "repo": "malkreide/socratic-method-skill",
       "repoUrl": "https://github.com/malkreide/socratic-method-skill",
       "stars": 57,
-      "updatedDays": 290,
+      "updatedDays": 291,
       "updated": "9 个月前",
       "scan": {
         "state": "pass",
@@ -12384,7 +12428,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 281
+      "rank": 282
     },
     {
       "id": "pomodoro",
@@ -12397,7 +12441,7 @@ window.SKILLHUB_DATA = {
       "repo": "jakedahn/pomodoro",
       "repoUrl": "https://github.com/jakedahn/pomodoro",
       "stars": 56,
-      "updatedDays": 409,
+      "updatedDays": 410,
       "updated": "1 年前",
       "scan": {
         "state": "pass",
@@ -12428,7 +12472,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 282
+      "rank": 283
     },
     {
       "id": "healthcare-agents",
@@ -12441,8 +12485,8 @@ window.SKILLHUB_DATA = {
       "repo": "ajhcs/healthcare-agents",
       "repoUrl": "https://github.com/ajhcs/healthcare-agents",
       "stars": 56,
-      "updatedDays": 17,
-      "updated": "17 天前",
+      "updatedDays": 18,
+      "updated": "18 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12462,7 +12506,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-18",
           "d": "索引自最近一次提交",
-          "t": "17 天前",
+          "t": "18 天前",
           "cur": true
         }
       ],
@@ -12472,7 +12516,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 283
+      "rank": 284
     },
     {
       "id": "awesome-copilot-cowork",
@@ -12485,8 +12529,8 @@ window.SKILLHUB_DATA = {
       "repo": "kesslernity/awesome-copilot-cowork-skills",
       "repoUrl": "https://github.com/kesslernity/awesome-copilot-cowork-skills",
       "stars": 55,
-      "updatedDays": 0,
-      "updated": "今天",
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12506,7 +12550,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -12516,7 +12560,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 284
+      "rank": 285
     },
     {
       "id": "agentskill-kit",
@@ -12529,8 +12573,8 @@ window.SKILLHUB_DATA = {
       "repo": "Lethe044/agentskill-kit",
       "repoUrl": "https://github.com/Lethe044/agentskill-kit",
       "stars": 54,
-      "updatedDays": 22,
-      "updated": "22 天前",
+      "updatedDays": 23,
+      "updated": "23 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12550,7 +12594,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-13",
           "d": "索引自最近一次提交",
-          "t": "22 天前",
+          "t": "23 天前",
           "cur": true
         }
       ],
@@ -12560,7 +12604,7 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 285
+      "rank": 286
     },
     {
       "id": "hermes-skill-deck",
@@ -12573,7 +12617,7 @@ window.SKILLHUB_DATA = {
       "repo": "runninwithitmarketing/hermes-skill-deck",
       "repoUrl": "https://github.com/runninwithitmarketing/hermes-skill-deck",
       "stars": 54,
-      "updatedDays": 69,
+      "updatedDays": 70,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -12604,7 +12648,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 286
+      "rank": 287
     },
     {
       "id": "openhop",
@@ -12617,8 +12661,8 @@ window.SKILLHUB_DATA = {
       "repo": "naorsabag/openhop",
       "repoUrl": "https://github.com/naorsabag/openhop",
       "stars": 52,
-      "updatedDays": 27,
-      "updated": "27 天前",
+      "updatedDays": 28,
+      "updated": "28 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12638,7 +12682,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-08",
           "d": "索引自最近一次提交",
-          "t": "27 天前",
+          "t": "28 天前",
           "cur": true
         }
       ],
@@ -12648,7 +12692,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 287
+      "rank": 288
     },
     {
       "id": "trip-planner",
@@ -12661,7 +12705,7 @@ window.SKILLHUB_DATA = {
       "repo": "skywain/trip-planner-skill",
       "repoUrl": "https://github.com/skywain/trip-planner-skill",
       "stars": 52,
-      "updatedDays": 56,
+      "updatedDays": 57,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -12692,7 +12736,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 288
+      "rank": 289
     },
     {
       "id": "ai-skills-not-awesome",
@@ -12705,8 +12749,8 @@ window.SKILLHUB_DATA = {
       "repo": "The-Omid/AI-Skills-Not-Awesome",
       "repoUrl": "https://github.com/The-Omid/AI-Skills-Not-Awesome",
       "stars": 49,
-      "updatedDays": 20,
-      "updated": "20 天前",
+      "updatedDays": 21,
+      "updated": "21 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12726,7 +12770,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-15",
           "d": "索引自最近一次提交",
-          "t": "20 天前",
+          "t": "21 天前",
           "cur": true
         }
       ],
@@ -12736,7 +12780,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 289
+      "rank": 290
     },
     {
       "id": "skillmd",
@@ -12748,9 +12792,9 @@ window.SKILLHUB_DATA = {
       "author": "skillmds",
       "repo": "skillmds/SkillMD",
       "repoUrl": "https://github.com/skillmds/SkillMD",
-      "stars": 43,
-      "updatedDays": 5,
-      "updated": "5 天前",
+      "stars": 42,
+      "updatedDays": 6,
+      "updated": "6 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12770,7 +12814,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-30",
           "d": "索引自最近一次提交",
-          "t": "5 天前",
+          "t": "6 天前",
           "cur": true
         }
       ],
@@ -12780,7 +12824,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 290
+      "rank": 291
     },
     {
       "id": "null200ok-bug-bounty",
@@ -12793,8 +12837,8 @@ window.SKILLHUB_DATA = {
       "repo": "NULL200OK/null200ok-bug-bounty-skill",
       "repoUrl": "https://github.com/NULL200OK/null200ok-bug-bounty-skill",
       "stars": 41,
-      "updatedDays": 27,
-      "updated": "27 天前",
+      "updatedDays": 28,
+      "updated": "28 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -12812,7 +12856,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-08",
           "d": "索引自最近一次提交",
-          "t": "27 天前",
+          "t": "28 天前",
           "cur": true
         }
       ],
@@ -12822,7 +12866,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 291
+      "rank": 292
     },
     {
       "id": "awesome-agent-conventions",
@@ -12835,7 +12879,7 @@ window.SKILLHUB_DATA = {
       "repo": "ItamarZand88/awesome-agent-conventions",
       "repoUrl": "https://github.com/ItamarZand88/awesome-agent-conventions",
       "stars": 39,
-      "updatedDays": 136,
+      "updatedDays": 137,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -12866,7 +12910,51 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 292
+      "rank": 293
+    },
+    {
+      "id": "nixos-ai",
+      "name": "nixos-ai",
+      "domain": "doc",
+      "desc": "Auto-updated and documentation for AI coding assistants.",
+      "license": "UNKNOWN",
+      "version": "2026-12-06",
+      "author": "marceloeatworld",
+      "repo": "marceloeatworld/nixos-ai-skill",
+      "repoUrl": "https://github.com/marceloeatworld/nixos-ai-skill",
+      "stars": 38,
+      "updatedDays": 0,
+      "updated": "今天",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\n# Cursor\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .cursor/skills/nixos\n\n# Windsurf\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .windsurf/skills/nixos\n\n# GitHub Copilot\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .github/skills/nixos\n\n# Cline\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .cline/skills/nixos\n\n# Claude Code (global, all projects)\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git ~/.claude/skills/nixos\n\n# Claude Code (project-local)\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .claude/skills/nixos\n\n# OpenCode\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .opencode/skills/nixos\n\n# Aider\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .aider/skills/nixos\n\n# Amp\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .amp/skills/nixos\n\n# ForgeCode\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .forgecode/skills/nixos\n\n# Gemini CLI\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .gemini/skills/nixos\n\n# OpenAI Codex\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .agents/",
+      "readme": [
+        "git clone https://github.com/marceloeatworld/nixos-ai-skill.git .cursor/skills/nixos",
+        "git clone https://github.com/marceloeatworld/nixos-ai-skill.git .windsurf/skills/nixos",
+        "git clone https://github.com/marceloeatworld/nixos-ai-skill.git .github/skills/nixos"
+      ],
+      "versions": [
+        {
+          "v": "2026-12-06",
+          "d": "索引自最近一次提交",
+          "t": "今天",
+          "cur": true
+        }
+      ],
+      "related": [
+        "humanizer",
+        "academic-research",
+        "librechat"
+      ],
+      "installs": 120,
+      "rank": 294
     },
     {
       "id": "aligndev",
@@ -12879,7 +12967,7 @@ window.SKILLHUB_DATA = {
       "repo": "razr001/aligndev",
       "repoUrl": "https://github.com/razr001/aligndev",
       "stars": 37,
-      "updatedDays": 164,
+      "updatedDays": 165,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -12910,51 +12998,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 293
-    },
-    {
-      "id": "nixos-ai",
-      "name": "nixos-ai",
-      "domain": "doc",
-      "desc": "Auto-updated and documentation for AI coding assistants.",
-      "license": "UNKNOWN",
-      "version": "2026-12-05",
-      "author": "marceloeatworld",
-      "repo": "marceloeatworld/nixos-ai-skill",
-      "repoUrl": "https://github.com/marceloeatworld/nixos-ai-skill",
-      "stars": 37,
-      "updatedDays": 0,
-      "updated": "今天",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\n# Cursor\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .cursor/skills/nixos\n\n# Windsurf\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .windsurf/skills/nixos\n\n# GitHub Copilot\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .github/skills/nixos\n\n# Cline\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .cline/skills/nixos\n\n# Claude Code (global, all projects)\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git ~/.claude/skills/nixos\n\n# Claude Code (project-local)\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .claude/skills/nixos\n\n# OpenCode\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .opencode/skills/nixos\n\n# Aider\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .aider/skills/nixos\n\n# Amp\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .amp/skills/nixos\n\n# ForgeCode\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .forgecode/skills/nixos\n\n# Gemini CLI\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .gemini/skills/nixos\n\n# OpenAI Codex\ngit clone https://github.com/marceloeatworld/nixos-ai-skill.git .agents/",
-      "readme": [
-        "git clone https://github.com/marceloeatworld/nixos-ai-skill.git .cursor/skills/nixos",
-        "git clone https://github.com/marceloeatworld/nixos-ai-skill.git .windsurf/skills/nixos",
-        "git clone https://github.com/marceloeatworld/nixos-ai-skill.git .github/skills/nixos"
-      ],
-      "versions": [
-        {
-          "v": "2026-12-05",
-          "d": "索引自最近一次提交",
-          "t": "今天",
-          "cur": true
-        }
-      ],
-      "related": [
-        "humanizer",
-        "academic-research",
-        "librechat"
-      ],
-      "installs": 120,
-      "rank": 294
+      "rank": 295
     },
     {
       "id": "skill.md-inspector",
@@ -12967,7 +13011,7 @@ window.SKILLHUB_DATA = {
       "repo": "Krusty84/SKILL.md-Inspector",
       "repoUrl": "https://github.com/Krusty84/SKILL.md-Inspector",
       "stars": 36,
-      "updatedDays": 127,
+      "updatedDays": 128,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -12998,7 +13042,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 295
+      "rank": 296
     },
     {
       "id": "accessibility.md",
@@ -13011,7 +13055,7 @@ window.SKILLHUB_DATA = {
       "repo": "KreerC/ACCESSIBILITY.md",
       "repoUrl": "https://github.com/KreerC/ACCESSIBILITY.md",
       "stars": 34,
-      "updatedDays": 200,
+      "updatedDays": 201,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -13040,7 +13084,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 296
+      "rank": 297
     },
     {
       "id": "swift-api-design-guidelines",
@@ -13053,7 +13097,7 @@ window.SKILLHUB_DATA = {
       "repo": "Erikote04/Swift-API-Design-Guidelines-Agent-Skill",
       "repoUrl": "https://github.com/Erikote04/Swift-API-Design-Guidelines-Agent-Skill",
       "stars": 34,
-      "updatedDays": 290,
+      "updatedDays": 291,
       "updated": "9 个月前",
       "scan": {
         "state": "pass",
@@ -13084,7 +13128,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 297
+      "rank": 298
     },
     {
       "id": "app-quality",
@@ -13097,8 +13141,8 @@ window.SKILLHUB_DATA = {
       "repo": "hudagraph/app-quality",
       "repoUrl": "https://github.com/hudagraph/app-quality",
       "stars": 31,
-      "updatedDays": 0,
-      "updated": "今天",
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -13118,7 +13162,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-06",
           "d": "索引自最近一次提交",
-          "t": "今天",
+          "t": "昨天",
           "cur": true
         }
       ],
@@ -13128,7 +13172,7 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 298
+      "rank": 299
     },
     {
       "id": "awesome-data-engineering",
@@ -13141,7 +13185,7 @@ window.SKILLHUB_DATA = {
       "repo": "Unknown-333/awesome-data-engineering-skills",
       "repoUrl": "https://github.com/Unknown-333/awesome-data-engineering-skills",
       "stars": 28,
-      "updatedDays": 97,
+      "updatedDays": 99,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -13172,7 +13216,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 299
+      "rank": 300
     },
     {
       "id": "vscode-agent-skill-ninja",
@@ -13185,8 +13229,8 @@ window.SKILLHUB_DATA = {
       "repo": "aktsmm/vscode-agent-skill-ninja",
       "repoUrl": "https://github.com/aktsmm/vscode-agent-skill-ninja",
       "stars": 27,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -13206,7 +13250,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -13216,7 +13260,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 300
+      "rank": 301
     },
     {
       "id": "doc-writer",
@@ -13229,7 +13273,7 @@ window.SKILLHUB_DATA = {
       "repo": "anilcancakir/laravel-ai-sdk-skills",
       "repoUrl": "https://github.com/anilcancakir/laravel-ai-sdk-skills",
       "stars": 27,
-      "updatedDays": 83,
+      "updatedDays": 84,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -13260,7 +13304,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 301
+      "rank": 302
     },
     {
       "id": "boring-engineering",
@@ -13273,7 +13317,7 @@ window.SKILLHUB_DATA = {
       "repo": "alvindemesadev/boring-engineering",
       "repoUrl": "https://github.com/alvindemesadev/boring-engineering",
       "stars": 27,
-      "updatedDays": 101,
+      "updatedDays": 102,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -13304,7 +13348,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 302
+      "rank": 303
     },
     {
       "id": "vc-skills.md",
@@ -13317,7 +13361,7 @@ window.SKILLHUB_DATA = {
       "repo": "luisschmitzheadline/VC-Skills.md",
       "repoUrl": "https://github.com/luisschmitzheadline/VC-Skills.md",
       "stars": 27,
-      "updatedDays": 298,
+      "updatedDays": 299,
       "updated": "9 个月前",
       "scan": {
         "state": "pass",
@@ -13348,7 +13392,7 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 303
+      "rank": 304
     },
     {
       "id": "humanize",
@@ -13360,8 +13404,8 @@ window.SKILLHUB_DATA = {
       "author": "shir-danishyar",
       "repo": "shir-danishyar/humanize",
       "repoUrl": "https://github.com/shir-danishyar/humanize",
-      "stars": 25,
-      "updatedDays": 94,
+      "stars": 26,
+      "updatedDays": 95,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -13392,7 +13436,95 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 304
+      "rank": 305
+    },
+    {
+      "id": "proxyman-skill.md",
+      "name": "proxyman-SKILL.md",
+      "domain": "code",
+      "desc": "Official agent skills for , a web debugging proxy for inspecting, replaying, and debugging HTTP, HTTPS, WebSocket, device, and application t",
+      "license": "UNKNOWN",
+      "version": "2026-08-21",
+      "author": "ProxymanApp",
+      "repo": "ProxymanApp/proxyman-SKILL.md",
+      "repoUrl": "https://github.com/ProxymanApp/proxyman-SKILL.md",
+      "stars": 25,
+      "updatedDays": 107,
+      "updated": "3 个月前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\nnpx skills add ProxymanApp/proxyman-SKILL.md/skills\n\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-download-setup\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-app-settings\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-certificates-recovery\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-mcp-setup\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-traffic-debugging\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-debugging-tools\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-license-management\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-cli\nnpx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-https-capture\n\ngit clone https://github.com/ProxymanApp/proxyman-SKILL.md.git\n",
+      "readme": [
+        "npx skills add ProxymanApp/proxyman-SKILL.md/skills",
+        "npx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-download-setup",
+        "npx skills add ProxymanApp/proxyman-SKILL.md --skill proxyman-app-settings"
+      ],
+      "versions": [
+        {
+          "v": "2026-08-21",
+          "d": "索引自最近一次提交",
+          "t": "3 个月前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 306
+    },
+    {
+      "id": "onto",
+      "name": "onto",
+      "domain": "data",
+      "desc": "The deterministic enterprise AI agent platform.",
+      "license": "MIT",
+      "version": "2026-11-24",
+      "author": "mareasw",
+      "repo": "mareasw/ontoskills",
+      "repoUrl": "https://github.com/mareasw/ontoskills",
+      "stars": 24,
+      "updatedDays": 12,
+      "updated": "12 天前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## What is OntoSkills?\n\nOntoSkills transforms natural language skill definitions into **validated OWL 2 ontologies** — queryable knowledge graphs that enable deterministic reasoning for AI agents.\n\n**The problem:** LLMs read skills probabilistically. Same query, different results. Long skill files burn tokens and confuse smaller models.\n\n**The solution:** Compile skills to ontologies. Query with SPARQL. Get exact answers, every time.\n\n```mermaid\nflowchart LR\n    CORE[\"OntoCore<br/>━━━━━━━━━━<br/>SKILL.md → .ttl<br/>LLM + SHACL\"] -->|\"compiles\"| CENTER[\"OntoSkills<br/>━━━━━━━━━━<br/>OWL 2 Ontologies<br/>.ttl artifacts\"]\n    CENTER -->|\"loads\"| MCP[\"OntoMCP<br/>━━━━━━━━━━<br/>Rust SPARQL<br/>in-memory graph\"]\n    MCP <-->|\"queries\"| AGENT[\"AI Agent<br/>━━━━━━━━━━<br/>Deterministic<br/>reasoning\"]\n\n    style CORE fill:#e91e63,stroke:#2a2a3e,color:#f0f0f5\n    style CENTER fill:#abf9cc,stroke:#2a2a3e,color:#0d0d14\n    style MCP fill:#92eff4,stroke:#2a2a3e,color:#0d0d14\n    style AGENT fill:#6dc9ee,stroke:#2a2a3e,color:#0d0d14\n```\n\nflowchart LR\n    CORE[\"OntoCore<br/>━━━━━━━━━━<br/>SKILL.md → .ttl<br/>LLM + SHACL\"] -->|\"compiles\"| CENTER[\"OntoSkills<br/>━━━━━━━━━━<br/>OWL 2 Ontologies<br",
+      "readme": [
+        "OntoSkills transforms natural language skill definitions into validated OWL 2 ontologies — queryable knowledge graphs that enable deterministic reasoning for AI agents.",
+        "The problem: LLMs read skills probabilistically. Same query, different results. Long skill files burn tokens and confuse smaller models.",
+        "The solution: Compile skills to ontologies. Query with SPARQL. Get exact answers, every time."
+      ],
+      "versions": [
+        {
+          "v": "2026-11-24",
+          "d": "索引自最近一次提交",
+          "t": "12 天前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "paperclip",
+        "archify",
+        "hyperframes"
+      ],
+      "installs": 120,
+      "rank": 307
     },
     {
       "id": "qa-skill.md-files",
@@ -13405,7 +13537,7 @@ window.SKILLHUB_DATA = {
       "repo": "govardhanrekha/QA-Skill.md-files",
       "repoUrl": "https://github.com/govardhanrekha/QA-Skill.md-files",
       "stars": 24,
-      "updatedDays": 115,
+      "updatedDays": 116,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -13436,51 +13568,7 @@ window.SKILLHUB_DATA = {
         "agents"
       ],
       "installs": 120,
-      "rank": 305
-    },
-    {
-      "id": "onto",
-      "name": "onto",
-      "domain": "data",
-      "desc": "The deterministic enterprise AI agent platform.",
-      "license": "MIT",
-      "version": "2026-11-24",
-      "author": "mareasw",
-      "repo": "mareasw/ontoskills",
-      "repoUrl": "https://github.com/mareasw/ontoskills",
-      "stars": 23,
-      "updatedDays": 11,
-      "updated": "11 天前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## What is OntoSkills?\n\nOntoSkills transforms natural language skill definitions into **validated OWL 2 ontologies** — queryable knowledge graphs that enable deterministic reasoning for AI agents.\n\n**The problem:** LLMs read skills probabilistically. Same query, different results. Long skill files burn tokens and confuse smaller models.\n\n**The solution:** Compile skills to ontologies. Query with SPARQL. Get exact answers, every time.\n\n```mermaid\nflowchart LR\n    CORE[\"OntoCore<br/>━━━━━━━━━━<br/>SKILL.md → .ttl<br/>LLM + SHACL\"] -->|\"compiles\"| CENTER[\"OntoSkills<br/>━━━━━━━━━━<br/>OWL 2 Ontologies<br/>.ttl artifacts\"]\n    CENTER -->|\"loads\"| MCP[\"OntoMCP<br/>━━━━━━━━━━<br/>Rust SPARQL<br/>in-memory graph\"]\n    MCP <-->|\"queries\"| AGENT[\"AI Agent<br/>━━━━━━━━━━<br/>Deterministic<br/>reasoning\"]\n\n    style CORE fill:#e91e63,stroke:#2a2a3e,color:#f0f0f5\n    style CENTER fill:#abf9cc,stroke:#2a2a3e,color:#0d0d14\n    style MCP fill:#92eff4,stroke:#2a2a3e,color:#0d0d14\n    style AGENT fill:#6dc9ee,stroke:#2a2a3e,color:#0d0d14\n```\n\nflowchart LR\n    CORE[\"OntoCore<br/>━━━━━━━━━━<br/>SKILL.md → .ttl<br/>LLM + SHACL\"] -->|\"compiles\"| CENTER[\"OntoSkills<br/>━━━━━━━━━━<br/>OWL 2 Ontologies<br",
-      "readme": [
-        "OntoSkills transforms natural language skill definitions into validated OWL 2 ontologies — queryable knowledge graphs that enable deterministic reasoning for AI agents.",
-        "The problem: LLMs read skills probabilistically. Same query, different results. Long skill files burn tokens and confuse smaller models.",
-        "The solution: Compile skills to ontologies. Query with SPARQL. Get exact answers, every time."
-      ],
-      "versions": [
-        {
-          "v": "2026-11-24",
-          "d": "索引自最近一次提交",
-          "t": "11 天前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "paperclip",
-        "archify",
-        "hyperframes"
-      ],
-      "installs": 120,
-      "rank": 306
+      "rank": 308
     },
     {
       "id": "genedrug-automd",
@@ -13493,7 +13581,7 @@ window.SKILLHUB_DATA = {
       "repo": "a1665779280-cyber/GeneDrug-AutoMD-Skill",
       "repoUrl": "https://github.com/a1665779280-cyber/GeneDrug-AutoMD-Skill",
       "stars": 23,
-      "updatedDays": 131,
+      "updatedDays": 132,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -13524,7 +13612,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 307
+      "rank": 309
     },
     {
       "id": "pdf2md-by-mineru-api",
@@ -13537,7 +13625,7 @@ window.SKILLHUB_DATA = {
       "repo": "lilyuan258/PDF2md-by-MinerU-api-skill",
       "repoUrl": "https://github.com/lilyuan258/PDF2md-by-MinerU-api-skill",
       "stars": 23,
-      "updatedDays": 275,
+      "updatedDays": 276,
       "updated": "9 个月前",
       "scan": {
         "state": "pass",
@@ -13568,7 +13656,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 308
+      "rank": 310
     },
     {
       "id": "pattern",
@@ -13581,7 +13669,7 @@ window.SKILLHUB_DATA = {
       "repo": "spyderweb47/Vibe-Trade",
       "repoUrl": "https://github.com/spyderweb47/Vibe-Trade",
       "stars": 21,
-      "updatedDays": 228,
+      "updatedDays": 229,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -13612,107 +13700,21 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 309
-    },
-    {
-      "id": "libtv-shortdrama-storyboard",
-      "name": "libtv-shortdrama-storyboard",
-      "domain": "doc",
-      "desc": "这是一个自包含、可移植的工作流框架。它逆向还原自一个验证过的 LibTV「爆款短剧」skill，目的是让你（或任何一个 AI agent）拿到任意剧本，都能复现同样的结果——而不依赖某个特定助手的个人记忆，也不绑定任何具体剧情。",
-      "license": "MIT",
-      "version": "2026-07-20",
-      "author": "yanshangcha01",
-      "repo": "yanshangcha01/libtv-shortdrama-storyboard",
-      "repoUrl": "https://github.com/yanshangcha01/libtv-shortdrama-storyboard",
-      "stars": 21,
-      "updatedDays": 139,
-      "updated": "4 个月前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## 它能做什么\n\n输入一段剧本（网文、自由格式脚本、四幕混排文本都行），自动产出：\n\n| 产物 | 说明 |\n|------|------|\n| **结构化分析摘要** | 题材双标签、核心冲突、四幕情绪弧线、角色/场景/道具清单 |\n| **修改意见** | 钩子够不够、弧线断层、台词爽感、节奏建议（**先停下来等人敲定**） |\n| **锚点清单** | 每个角色/场景/道具一张\"定妆照\"生图节点的 prompt 来源 |\n| **分镜表** | 每个镜头含内容片段、引用锚点、镜头描述、台词、时长 |\n| **建好的节点** | 通过 `libtv` CLI 在指定画布上创建：锚点→生图节点，分镜→生视频节点，引用边自动连好 |\n\n不自动生成视频（`-r/--run` 永不调用）。最后一步永远是列节点清单给你审阅，点生成的鼠标在你手上。\n\nlibtv-shortdrama-storyboard/\n├── README.md                 # ← 你在这\n├── SKILL.md                  # agent 入口：支持 skill 的 agent 直接加载\n├── AGENT_WORKFLOW.md         # 5 步详细工作流（人类/agent 都可读）\n├── LICENSE\n├── .gitignore\n├── prompts/                  # 知识库（核心\"大脑\"，与剧情无关）\n│   ├── analyzer.md           # 剧本分析引擎：从自由文本提取结构化信息（规则 A-E）\n│   ├── anchor_template.md     # 锚点清单模板（角色/场景/道具定妆描述写法）\n│   ├── storyboard_template.md # 分镜表模板（6 元素镜头公式）\n│   └── node_prompts.md       # 生图/生视频 prompt 组装规则 + 拍摄手法词库\n├── scripts/\n│   └── create_nodes.py       # 读 manifest → 调 libtv CLI 批量建节点（不生成）\n├── examples/\n│   └── template/             # 占位符模板（不含具体剧情，填空即用）\n│       ├── script.txt        #   剧本占位模板\n│       ├── analysis.md       #   分析摘要占位模板\n│       ├── anchors.md        #   锚点清单占位模板\n│       ├── storyboard.md     #   分镜表占位模板\n│       ├── nodes_ma",
-      "readme": [
-        "输入一段剧本（网文、自由格式脚本、四幕混排文本都行），自动产出：",
-        "不自动生成视频（-r/--run 永不调用）。最后一步永远是列节点清单给你审阅，点生成的鼠标在你手上。",
-        "├── SKILL.md agent 入口：支持 skill 的 agent 直接加载"
-      ],
-      "versions": [
-        {
-          "v": "2026-07-20",
-          "d": "索引自最近一次提交",
-          "t": "4 个月前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "humanizer",
-        "academic-research",
-        "librechat"
-      ],
-      "installs": 120,
-      "rank": 310
-    },
-    {
-      "id": "claude-design-md",
-      "name": "Claude-design-md",
-      "domain": "code",
-      "desc": "Use this skill whenever a user wants to create, write, or improve a DESIGN.md file — the markdown format used to give AI coding tools (Claud",
-      "license": "UNKNOWN",
-      "version": "2026-07-17",
-      "author": "llsbet-digital",
-      "repo": "llsbet-digital/Claude-design-md-skill",
-      "repoUrl": "https://github.com/llsbet-digital/Claude-design-md-skill",
-      "stars": 21,
-      "updatedDays": 142,
-      "updated": "4 个月前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\n",
-      "readme": [
-        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
-      ],
-      "versions": [
-        {
-          "v": "2026-07-17",
-          "d": "索引自最近一次提交",
-          "t": "4 个月前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 120,
       "rank": 311
     },
     {
-      "id": "agent-skill-architecture-guide",
-      "name": "Agent-Skill-Architecture-Guide",
-      "domain": "code",
-      "desc": "📄 Get the Full Guide",
+      "id": "sql-query-reviewer",
+      "name": "sql-query-reviewer",
+      "domain": "data",
+      "desc": "Review SQL queries, migrations and ORM query code for correctness, performance and injection risk. Use when the user asks to review, optimize, explain or write SQL, when a PR touches migrations, or when a query is slow.",
       "license": "MIT",
-      "version": "2026-06-15",
-      "author": "shane9coy",
-      "repo": "shane9coy/Agent-Skill-Architecture-Guide",
-      "repoUrl": "https://github.com/shane9coy/Agent-Skill-Architecture-Guide",
-      "stars": 20,
-      "updatedDays": 174,
-      "updated": "5 个月前",
+      "version": "1.0.0",
+      "author": "Leeli0324",
+      "repo": "Leeli0324/skillbridge",
+      "repoUrl": "https://github.com/Leeli0324/skillbridge",
+      "stars": 21,
+      "updatedDays": 1,
+      "updated": "昨天",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -13722,22 +13724,24 @@ window.SKILLHUB_DATA = {
         "cred": 0,
         "low": 0
       },
-      "skillmd": "\nInstall the Agent Skills Architecture Guide into my local agent setup.\n\nRepo: https://github.com/shane9coy/Agent-Skill-Architecture-Guide\n\nTasks:\n1. Clone or download the repo.\n2. Copy the repo's AGENTS.md into my canonical global agent instruction file.\n   - Default Codex target: ~/.codex/AGENTS.md\n   - If I use Claude Code or another agent, ask me to confirm the correct global instruction path before writing.\n3. Copy these skills into my agent skills folder:\n   - skills/agent-copy\n   - skills/new-skill-builder\n   - skills/new-mcp-builder\n4. Default Codex skills target: ~/.codex/skills/\n5. Claude Code skills example: ~/.claude/skills/\n6. Do not overwrite an existing AGENTS.md or skill folder without showing me what will change first.\n7. Verify the installed files exist and report the final paths.\n\nAGENTS.md -> ~/.codex/AGENTS.md\nskills/*  -> ~/.codex/skills/\n\ngit clone https://github.com/shane9coy/Agent-Skill-Architecture-Guide.git\ncd Agent-Skill-Architecture-Guide\n\nmkdir -p \"$HOME/.codex\" \"$HOME/.codex/skills\"\n\ncp AGENTS.md \"$HOME/.codex/AGENTS.md\"\ncp -R skills/agent-copy \"$HOME/.codex/skills/\"\ncp -R skills/new-skill-builder \"$HOME/.codex/skills/\"\ncp -R skills/new-mcp-builder \"$",
+      "skillmd": "## Why\n\nEvery coding agent grew its own skill system in 2025–2026:\n\n| Agent | Where skills live |\n|---|---|\n| Claude Code | `.claude/skills/<name>/SKILL.md` |\n| Cursor | `.cursor/skills/<name>/SKILL.md` + `.cursor/rules/*.mdc` |\n| Codex | `.agents/skills/<name>/SKILL.md` (+ legacy `.codex/skills/`) |\n| Gemini CLI | `.gemini/skills/<name>/SKILL.md` (name+description *only*) |\n| Copilot | `.github/skills/`, `copilot-instructions.md`, `.github/agents/`, `.github/prompts/` |\n| Cline | no SKILL.md at all — rules with `paths:` + workflows |\n| Aider | no SKILL.md at all — conventions + `read:` config |\n| Kiro | `.kiro/skills/` + steering files with `inclusion:` |\n| ... | ... |\n\nMaintaining the same skill for 20+ agents by hand means 20 copies that\ndrift apart. **skillbridge keeps one source of truth and renders the\nrest** — including agents that don't have a skills system at all.\n\n```bash\n# one canonical skill, one command:\nskillbridge sync\n# -> .claude/skills/..., .cursor/rules/..., AGENTS.md, JULES.md, ...\n```\n\n## Quickstart\n\n```bash\n# install (zero runtime dependencies)\npip install skillbridge-cli\n# or straight from the repo (no PyPI needed):\npipx install git+https://github.com/leeli03",
       "readme": [
-        "Install the Agent Skills Architecture Guide into my local agent setup."
+        "Every coding agent grew its own skill system in 2025–2026:",
+        "Maintaining the same skill for 20+ agents by hand means 20 copies that",
+        "drift apart. skillbridge keeps one source of truth and renders the"
       ],
       "versions": [
         {
-          "v": "2026-06-15",
+          "v": "1.0.0",
           "d": "索引自最近一次提交",
-          "t": "5 个月前",
+          "t": "昨天",
           "cur": true
         }
       ],
       "related": [
-        "rea",
-        "skills",
-        "superpowers"
+        "paperclip",
+        "archify",
+        "hyperframes"
       ],
       "installs": 120,
       "rank": 312
@@ -13752,8 +13756,8 @@ window.SKILLHUB_DATA = {
       "author": "OpenGHz",
       "repo": "OpenGHz/embodied-ai-paper-writer",
       "repoUrl": "https://github.com/OpenGHz/embodied-ai-paper-writer",
-      "stars": 20,
-      "updatedDays": 43,
+      "stars": 21,
+      "updatedDays": 44,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -13787,6 +13791,134 @@ window.SKILLHUB_DATA = {
       "rank": 313
     },
     {
+      "id": "libtv-shortdrama-storyboard",
+      "name": "libtv-shortdrama-storyboard",
+      "domain": "doc",
+      "desc": "这是一个自包含、可移植的工作流框架。它逆向还原自一个验证过的 LibTV「爆款短剧」skill，目的是让你（或任何一个 AI agent）拿到任意剧本，都能复现同样的结果——而不依赖某个特定助手的个人记忆，也不绑定任何具体剧情。",
+      "license": "MIT",
+      "version": "2026-07-20",
+      "author": "yanshangcha01",
+      "repo": "yanshangcha01/libtv-shortdrama-storyboard",
+      "repoUrl": "https://github.com/yanshangcha01/libtv-shortdrama-storyboard",
+      "stars": 21,
+      "updatedDays": 140,
+      "updated": "4 个月前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "## 它能做什么\n\n输入一段剧本（网文、自由格式脚本、四幕混排文本都行），自动产出：\n\n| 产物 | 说明 |\n|------|------|\n| **结构化分析摘要** | 题材双标签、核心冲突、四幕情绪弧线、角色/场景/道具清单 |\n| **修改意见** | 钩子够不够、弧线断层、台词爽感、节奏建议（**先停下来等人敲定**） |\n| **锚点清单** | 每个角色/场景/道具一张\"定妆照\"生图节点的 prompt 来源 |\n| **分镜表** | 每个镜头含内容片段、引用锚点、镜头描述、台词、时长 |\n| **建好的节点** | 通过 `libtv` CLI 在指定画布上创建：锚点→生图节点，分镜→生视频节点，引用边自动连好 |\n\n不自动生成视频（`-r/--run` 永不调用）。最后一步永远是列节点清单给你审阅，点生成的鼠标在你手上。\n\nlibtv-shortdrama-storyboard/\n├── README.md                 # ← 你在这\n├── SKILL.md                  # agent 入口：支持 skill 的 agent 直接加载\n├── AGENT_WORKFLOW.md         # 5 步详细工作流（人类/agent 都可读）\n├── LICENSE\n├── .gitignore\n├── prompts/                  # 知识库（核心\"大脑\"，与剧情无关）\n│   ├── analyzer.md           # 剧本分析引擎：从自由文本提取结构化信息（规则 A-E）\n│   ├── anchor_template.md     # 锚点清单模板（角色/场景/道具定妆描述写法）\n│   ├── storyboard_template.md # 分镜表模板（6 元素镜头公式）\n│   └── node_prompts.md       # 生图/生视频 prompt 组装规则 + 拍摄手法词库\n├── scripts/\n│   └── create_nodes.py       # 读 manifest → 调 libtv CLI 批量建节点（不生成）\n├── examples/\n│   └── template/             # 占位符模板（不含具体剧情，填空即用）\n│       ├── script.txt        #   剧本占位模板\n│       ├── analysis.md       #   分析摘要占位模板\n│       ├── anchors.md        #   锚点清单占位模板\n│       ├── storyboard.md     #   分镜表占位模板\n│       ├── nodes_ma",
+      "readme": [
+        "输入一段剧本（网文、自由格式脚本、四幕混排文本都行），自动产出：",
+        "不自动生成视频（-r/--run 永不调用）。最后一步永远是列节点清单给你审阅，点生成的鼠标在你手上。",
+        "├── SKILL.md agent 入口：支持 skill 的 agent 直接加载"
+      ],
+      "versions": [
+        {
+          "v": "2026-07-20",
+          "d": "索引自最近一次提交",
+          "t": "4 个月前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "humanizer",
+        "academic-research",
+        "librechat"
+      ],
+      "installs": 120,
+      "rank": 314
+    },
+    {
+      "id": "claude-design-md",
+      "name": "Claude-design-md",
+      "domain": "code",
+      "desc": "Use this skill whenever a user wants to create, write, or improve a DESIGN.md file — the markdown format used to give AI coding tools (Claud",
+      "license": "UNKNOWN",
+      "version": "2026-07-17",
+      "author": "llsbet-digital",
+      "repo": "llsbet-digital/Claude-design-md-skill",
+      "repoUrl": "https://github.com/llsbet-digital/Claude-design-md-skill",
+      "stars": 21,
+      "updatedDays": 143,
+      "updated": "4 个月前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 1,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\n",
+      "readme": [
+        "该仓库未提供可渲染的说明文档，建议查看原文链接。"
+      ],
+      "versions": [
+        {
+          "v": "2026-07-17",
+          "d": "索引自最近一次提交",
+          "t": "4 个月前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 315
+    },
+    {
+      "id": "agent-skill-architecture-guide",
+      "name": "Agent-Skill-Architecture-Guide",
+      "domain": "code",
+      "desc": "📄 Get the Full Guide",
+      "license": "MIT",
+      "version": "2026-06-15",
+      "author": "shane9coy",
+      "repo": "shane9coy/Agent-Skill-Architecture-Guide",
+      "repoUrl": "https://github.com/shane9coy/Agent-Skill-Architecture-Guide",
+      "stars": 20,
+      "updatedDays": 175,
+      "updated": "5 个月前",
+      "scan": {
+        "state": "pass",
+        "scanned": "刚刚",
+        "ruleSet": "r2026.10",
+        "high": 0,
+        "ext": 0,
+        "cred": 0,
+        "low": 0
+      },
+      "skillmd": "\nInstall the Agent Skills Architecture Guide into my local agent setup.\n\nRepo: https://github.com/shane9coy/Agent-Skill-Architecture-Guide\n\nTasks:\n1. Clone or download the repo.\n2. Copy the repo's AGENTS.md into my canonical global agent instruction file.\n   - Default Codex target: ~/.codex/AGENTS.md\n   - If I use Claude Code or another agent, ask me to confirm the correct global instruction path before writing.\n3. Copy these skills into my agent skills folder:\n   - skills/agent-copy\n   - skills/new-skill-builder\n   - skills/new-mcp-builder\n4. Default Codex skills target: ~/.codex/skills/\n5. Claude Code skills example: ~/.claude/skills/\n6. Do not overwrite an existing AGENTS.md or skill folder without showing me what will change first.\n7. Verify the installed files exist and report the final paths.\n\nAGENTS.md -> ~/.codex/AGENTS.md\nskills/*  -> ~/.codex/skills/\n\ngit clone https://github.com/shane9coy/Agent-Skill-Architecture-Guide.git\ncd Agent-Skill-Architecture-Guide\n\nmkdir -p \"$HOME/.codex\" \"$HOME/.codex/skills\"\n\ncp AGENTS.md \"$HOME/.codex/AGENTS.md\"\ncp -R skills/agent-copy \"$HOME/.codex/skills/\"\ncp -R skills/new-skill-builder \"$HOME/.codex/skills/\"\ncp -R skills/new-mcp-builder \"$",
+      "readme": [
+        "Install the Agent Skills Architecture Guide into my local agent setup."
+      ],
+      "versions": [
+        {
+          "v": "2026-06-15",
+          "d": "索引自最近一次提交",
+          "t": "5 个月前",
+          "cur": true
+        }
+      ],
+      "related": [
+        "rea",
+        "skills",
+        "superpowers"
+      ],
+      "installs": 120,
+      "rank": 316
+    },
+    {
       "id": "superpowers-design-workflow-skill.md",
       "name": "-superpowers-design-workflow-SKILL.md",
       "domain": "design",
@@ -13797,7 +13929,7 @@ window.SKILLHUB_DATA = {
       "repo": "seanxwcz/-superpowers-design-workflow-SKILL.md",
       "repoUrl": "https://github.com/seanxwcz/-superpowers-design-workflow-SKILL.md",
       "stars": 20,
-      "updatedDays": 189,
+      "updatedDays": 190,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -13828,51 +13960,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 314
-    },
-    {
-      "id": "obsidian-skills-manager",
-      "name": "obsidian-skills-manager",
-      "domain": "ops",
-      "desc": "Manage AI agent skills visually inside Obsidian — install, toggle, update, and organize skills for Claude Code, Cursor, Copilot, and other A",
-      "license": "UNKNOWN",
-      "version": "2026-02-20",
-      "author": "cbruyndoncx",
-      "repo": "cbruyndoncx/obsidian-skills-manager",
-      "repoUrl": "https://github.com/cbruyndoncx/obsidian-skills-manager",
-      "stars": 19,
-      "updatedDays": 288,
-      "updated": "9 个月前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 1,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "## Settings Tab\n\nAll management happens in **Settings > Skills Manager**. The tab has three sections:\n\n### Configuration (collapsed by default)\n\nClick the **Configuration** heading to expand. Contains:\n\n- **Skills directory** — path relative to vault root (default: `.claude/skills`)\n- **GitHub PAT** — Personal Access Token for private repos and higher rate limits\n- **Auto-check for updates** — toggle to check on startup\n- **Default category** — category assigned to skills missing one\n- **Custom categories** — comma-separated list of additional categories\n- **Generate SKILLS.md** — toggle to auto-generate a skill index at vault root\n- **Marketplace registries** — add/remove/configure registry sources\n- **Cross-tool export** — toggle and configure export targets\n\n### Installed Tab\n\nShows all skills found in your skills directory, grouped by category.\n\n- **Categories are collapsible** — click a category header to expand/collapse\n- **Per-category toggle** — enable/disable all skills in a category\n- **Search bar** — filters skills by name (toggle to include description)\n- **Stats line** — total skills, enabled/disabled count\n- **Bulk buttons** — Enable All, Disable All, Update All (GitH",
-      "readme": [
-        "All management happens in Settings Skills Manager. The tab has three sections:",
-        "Click the Configuration heading to expand. Contains:",
-        "- Skills directory — path relative to vault root (default: .claude/skills)"
-      ],
-      "versions": [
-        {
-          "v": "2026-02-20",
-          "d": "索引自最近一次提交",
-          "t": "9 个月前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "code-reviewer",
-        "impeccable",
-        "security-audit"
-      ],
-      "installs": 120,
-      "rank": 315
+      "rank": 317
     },
     {
       "id": "md2",
@@ -13885,8 +13973,8 @@ window.SKILLHUB_DATA = {
       "repo": "dromlakhani/MD2SKILL",
       "repoUrl": "https://github.com/dromlakhani/MD2SKILL",
       "stars": 14,
-      "updatedDays": 1,
-      "updated": "昨天",
+      "updatedDays": 2,
+      "updated": "2 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -13906,7 +13994,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-04",
           "d": "索引自最近一次提交",
-          "t": "昨天",
+          "t": "2 天前",
           "cur": true
         }
       ],
@@ -13916,7 +14004,7 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 316
+      "rank": 318
     },
     {
       "id": "codex-skill-awesome-design-md",
@@ -13929,8 +14017,8 @@ window.SKILLHUB_DATA = {
       "repo": "taffy-owo/codex-skill-awesome-design-md",
       "repoUrl": "https://github.com/taffy-owo/codex-skill-awesome-design-md",
       "stars": 14,
-      "updatedDays": 25,
-      "updated": "25 天前",
+      "updatedDays": 26,
+      "updated": "26 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -13950,7 +14038,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-10",
           "d": "索引自最近一次提交",
-          "t": "25 天前",
+          "t": "26 天前",
           "cur": true
         }
       ],
@@ -13960,7 +14048,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 317
+      "rank": 319
     },
     {
       "id": "marker-pdf2md",
@@ -13973,7 +14061,7 @@ window.SKILLHUB_DATA = {
       "repo": "duration97/marker-pdf2md-skills",
       "repoUrl": "https://github.com/duration97/marker-pdf2md-skills",
       "stars": 10,
-      "updatedDays": 50,
+      "updatedDays": 51,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -14004,7 +14092,7 @@ window.SKILLHUB_DATA = {
         "hyperframes"
       ],
       "installs": 120,
-      "rank": 318
+      "rank": 320
     },
     {
       "id": "claude-md",
@@ -14017,7 +14105,7 @@ window.SKILLHUB_DATA = {
       "repo": "RedondoK/claude-md-skill",
       "repoUrl": "https://github.com/RedondoK/claude-md-skill",
       "stars": 8,
-      "updatedDays": 316,
+      "updatedDays": 317,
       "updated": "10 个月前",
       "scan": {
         "state": "pass",
@@ -14048,7 +14136,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 319
+      "rank": 321
     },
     {
       "id": "better-md",
@@ -14061,7 +14149,7 @@ window.SKILLHUB_DATA = {
       "repo": "FrekiJoms/better-md-skill",
       "repoUrl": "https://github.com/FrekiJoms/better-md-skill",
       "stars": 8,
-      "updatedDays": 112,
+      "updatedDays": 113,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -14092,7 +14180,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 320
+      "rank": 322
     },
     {
       "id": "pdf2md",
@@ -14105,7 +14193,7 @@ window.SKILLHUB_DATA = {
       "repo": "taotaoboom/pdf2md-agent-skill",
       "repoUrl": "https://github.com/taotaoboom/pdf2md-agent-skill",
       "stars": 8,
-      "updatedDays": 133,
+      "updatedDays": 134,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -14136,7 +14224,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 321
+      "rank": 323
     },
     {
       "id": "awesome-skill-md",
@@ -14149,7 +14237,7 @@ window.SKILLHUB_DATA = {
       "repo": "appssemble/awesome-skill-md",
       "repoUrl": "https://github.com/appssemble/awesome-skill-md",
       "stars": 7,
-      "updatedDays": 40,
+      "updatedDays": 41,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -14178,7 +14266,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 322
+      "rank": 324
     },
     {
       "id": "mdsel",
@@ -14191,7 +14279,7 @@ window.SKILLHUB_DATA = {
       "repo": "dabstractor/mdsel-skill",
       "repoUrl": "https://github.com/dabstractor/mdsel-skill",
       "stars": 7,
-      "updatedDays": 170,
+      "updatedDays": 171,
       "updated": "5 个月前",
       "scan": {
         "state": "pass",
@@ -14222,7 +14310,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 323
+      "rank": 325
     },
     {
       "id": "bake-claude-md-files",
@@ -14235,7 +14323,7 @@ window.SKILLHUB_DATA = {
       "repo": "publicala/bake-claude-md-files-skill",
       "repoUrl": "https://github.com/publicala/bake-claude-md-files-skill",
       "stars": 7,
-      "updatedDays": 103,
+      "updatedDays": 104,
       "updated": "3 个月前",
       "scan": {
         "state": "pass",
@@ -14266,7 +14354,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 324
+      "rank": 326
     },
     {
       "id": "skill.md",
@@ -14279,7 +14367,7 @@ window.SKILLHUB_DATA = {
       "repo": "garyblankenship/SKILL.md",
       "repoUrl": "https://github.com/garyblankenship/SKILL.md",
       "stars": 6,
-      "updatedDays": 204,
+      "updatedDays": 205,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -14310,7 +14398,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 325
+      "rank": 327
     },
     {
       "id": "api",
@@ -14323,7 +14411,7 @@ window.SKILLHUB_DATA = {
       "repo": "Sanix-Darker/skill-md.dev",
       "repoUrl": "https://github.com/Sanix-Darker/skill-md.dev",
       "stars": 6,
-      "updatedDays": 125,
+      "updatedDays": 126,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -14354,7 +14442,7 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 326
+      "rank": 328
     },
     {
       "id": "sis-md-security-intelligence-skillmd",
@@ -14367,7 +14455,7 @@ window.SKILLHUB_DATA = {
       "repo": "prize22/SIS-MD-Security-Intelligence-SkillMD-",
       "repoUrl": "https://github.com/prize22/SIS-MD-Security-Intelligence-SkillMD-",
       "stars": 5,
-      "updatedDays": 146,
+      "updatedDays": 147,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -14396,7 +14484,7 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 327
+      "rank": 329
     },
     {
       "id": "md-design",
@@ -14409,8 +14497,8 @@ window.SKILLHUB_DATA = {
       "repo": "Romandredan/md-design-skills",
       "repoUrl": "https://github.com/Romandredan/md-design-skills",
       "stars": 5,
-      "updatedDays": 6,
-      "updated": "6 天前",
+      "updatedDays": 7,
+      "updated": "7 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -14430,7 +14518,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-11-30",
           "d": "索引自最近一次提交",
-          "t": "6 天前",
+          "t": "7 天前",
           "cur": true
         }
       ],
@@ -14440,7 +14528,7 @@ window.SKILLHUB_DATA = {
         "agents"
       ],
       "installs": 120,
-      "rank": 328
+      "rank": 330
     },
     {
       "id": "md",
@@ -14453,7 +14541,7 @@ window.SKILLHUB_DATA = {
       "repo": "Ling-MD/md-agent-skills",
       "repoUrl": "https://github.com/Ling-MD/md-agent-skills",
       "stars": 5,
-      "updatedDays": 184,
+      "updatedDays": 185,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -14484,7 +14572,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 329
+      "rank": 331
     },
     {
       "id": "mdbase",
@@ -14497,7 +14585,7 @@ window.SKILLHUB_DATA = {
       "repo": "callumalpass/mdbase-skill",
       "repoUrl": "https://github.com/callumalpass/mdbase-skill",
       "stars": 4,
-      "updatedDays": 70,
+      "updatedDays": 71,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -14528,7 +14616,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 330
+      "rank": 332
     },
     {
       "id": "claude-skill-design-md",
@@ -14541,7 +14629,7 @@ window.SKILLHUB_DATA = {
       "repo": "moesuito/claude-skill-design-md",
       "repoUrl": "https://github.com/moesuito/claude-skill-design-md",
       "stars": 4,
-      "updatedDays": 213,
+      "updatedDays": 214,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -14572,7 +14660,7 @@ window.SKILLHUB_DATA = {
         "career-ops"
       ],
       "installs": 120,
-      "rank": 331
+      "rank": 333
     },
     {
       "id": "mdriver",
@@ -14585,7 +14673,7 @@ window.SKILLHUB_DATA = {
       "repo": "LZF1111/MDriver_skill",
       "repoUrl": "https://github.com/LZF1111/MDriver_skill",
       "stars": 4,
-      "updatedDays": 144,
+      "updatedDays": 145,
       "updated": "4 个月前",
       "scan": {
         "state": "pass",
@@ -14616,7 +14704,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 332
+      "rank": 334
     },
     {
       "id": "md-craft",
@@ -14629,7 +14717,7 @@ window.SKILLHUB_DATA = {
       "repo": "valetivivek/md-craft-skill",
       "repoUrl": "https://github.com/valetivivek/md-craft-skill",
       "stars": 4,
-      "updatedDays": 219,
+      "updatedDays": 220,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -14660,7 +14748,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 333
+      "rank": 335
     },
     {
       "id": "error-handling",
@@ -14673,7 +14761,7 @@ window.SKILLHUB_DATA = {
       "repo": "navfa/skills-md-graph",
       "repoUrl": "https://github.com/navfa/skills-md-graph",
       "stars": 4,
-      "updatedDays": 250,
+      "updatedDays": 251,
       "updated": "8 个月前",
       "scan": {
         "state": "pass",
@@ -14704,7 +14792,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 334
+      "rank": 336
     },
     {
       "id": "skill-md-converter",
@@ -14717,8 +14805,8 @@ window.SKILLHUB_DATA = {
       "repo": "hyunsungko/Skill-MD-Converter",
       "repoUrl": "https://github.com/hyunsungko/Skill-MD-Converter",
       "stars": 4,
-      "updatedDays": 4,
-      "updated": "4 天前",
+      "updatedDays": 5,
+      "updated": "5 天前",
       "scan": {
         "state": "pass",
         "scanned": "刚刚",
@@ -14738,7 +14826,7 @@ window.SKILLHUB_DATA = {
         {
           "v": "2026-12-02",
           "d": "索引自最近一次提交",
-          "t": "4 天前",
+          "t": "5 天前",
           "cur": true
         }
       ],
@@ -14748,7 +14836,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 335
+      "rank": 337
     },
     {
       "id": "mdn-test-your",
@@ -14761,7 +14849,7 @@ window.SKILLHUB_DATA = {
       "repo": "jdegand/mdn-test-your-skills",
       "repoUrl": "https://github.com/jdegand/mdn-test-your-skills",
       "stars": 4,
-      "updatedDays": 2208,
+      "updatedDays": 2209,
       "updated": "1 年前",
       "scan": {
         "state": "pass",
@@ -14790,7 +14878,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 336
+      "rank": 338
     },
     {
       "id": "md-to-wiki-docs",
@@ -14803,7 +14891,7 @@ window.SKILLHUB_DATA = {
       "repo": "abertanha/md-to-wiki-docs-skills",
       "repoUrl": "https://github.com/abertanha/md-to-wiki-docs-skills",
       "stars": 4,
-      "updatedDays": 65,
+      "updatedDays": 67,
       "updated": "2 个月前",
       "scan": {
         "state": "pass",
@@ -14834,7 +14922,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 337
+      "rank": 339
     },
     {
       "id": "md-to-x-article",
@@ -14847,7 +14935,7 @@ window.SKILLHUB_DATA = {
       "repo": "shaom/md-to-x-article-skill",
       "repoUrl": "https://github.com/shaom/md-to-x-article-skill",
       "stars": 4,
-      "updatedDays": 180,
+      "updatedDays": 181,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -14876,7 +14964,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 338
+      "rank": 340
     },
     {
       "id": "grading-claude-agents-md-agentic",
@@ -14889,7 +14977,7 @@ window.SKILLHUB_DATA = {
       "repo": "SpillwaveSolutions/grading-claude-agents-md-agentic-skill",
       "repoUrl": "https://github.com/SpillwaveSolutions/grading-claude-agents-md-agentic-skill",
       "stars": 4,
-      "updatedDays": 335,
+      "updatedDays": 336,
       "updated": "11 个月前",
       "scan": {
         "state": "pass",
@@ -14920,7 +15008,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 339
+      "rank": 341
     },
     {
       "id": "skills.md",
@@ -14933,7 +15021,7 @@ window.SKILLHUB_DATA = {
       "repo": "bitwikiorg/skills.md",
       "repoUrl": "https://github.com/bitwikiorg/skills.md",
       "stars": 3,
-      "updatedDays": 319,
+      "updatedDays": 320,
       "updated": "10 个月前",
       "scan": {
         "state": "pass",
@@ -14962,7 +15050,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 340
+      "rank": 342
     },
     {
       "id": "my",
@@ -14975,7 +15063,7 @@ window.SKILLHUB_DATA = {
       "repo": "BadMenFinance/awesome-skill-md",
       "repoUrl": "https://github.com/BadMenFinance/awesome-skill-md",
       "stars": 3,
-      "updatedDays": 238,
+      "updatedDays": 239,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -15006,7 +15094,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 341
+      "rank": 343
     },
     {
       "id": "skills-md",
@@ -15019,7 +15107,7 @@ window.SKILLHUB_DATA = {
       "repo": "2001056/skills-md",
       "repoUrl": "https://github.com/2001056/skills-md",
       "stars": 3,
-      "updatedDays": 41,
+      "updatedDays": 42,
       "updated": "1 个月前",
       "scan": {
         "state": "pass",
@@ -15050,7 +15138,7 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 342
+      "rank": 344
     },
     {
       "id": "md-translate",
@@ -15063,7 +15151,7 @@ window.SKILLHUB_DATA = {
       "repo": "jinshihui/md-translate-skill",
       "repoUrl": "https://github.com/jinshihui/md-translate-skill",
       "stars": 3,
-      "updatedDays": 193,
+      "updatedDays": 194,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -15094,7 +15182,7 @@ window.SKILLHUB_DATA = {
         "librechat"
       ],
       "installs": 120,
-      "rank": 343
+      "rank": 345
     },
     {
       "id": "skill.md-generator",
@@ -15107,7 +15195,7 @@ window.SKILLHUB_DATA = {
       "repo": "oykunehir/SKILL.md-Generator",
       "repoUrl": "https://github.com/oykunehir/SKILL.md-Generator",
       "stars": 3,
-      "updatedDays": 222,
+      "updatedDays": 223,
       "updated": "7 个月前",
       "scan": {
         "state": "pass",
@@ -15138,7 +15226,7 @@ window.SKILLHUB_DATA = {
         "security-audit"
       ],
       "installs": 120,
-      "rank": 344
+      "rank": 346
     },
     {
       "id": "agent-skills-md",
@@ -15151,7 +15239,7 @@ window.SKILLHUB_DATA = {
       "repo": "gali-leilei/agent-skills-md",
       "repoUrl": "https://github.com/gali-leilei/agent-skills-md",
       "stars": 3,
-      "updatedDays": 314,
+      "updatedDays": 315,
       "updated": "10 个月前",
       "scan": {
         "state": "pass",
@@ -15180,7 +15268,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 345
+      "rank": 347
     },
     {
       "id": "claude-md-builder",
@@ -15193,7 +15281,7 @@ window.SKILLHUB_DATA = {
       "repo": "xiaopu-ai/claude-md-builder-skill",
       "repoUrl": "https://github.com/xiaopu-ai/claude-md-builder-skill",
       "stars": 3,
-      "updatedDays": 207,
+      "updatedDays": 208,
       "updated": "6 个月前",
       "scan": {
         "state": "pass",
@@ -15224,49 +15312,7 @@ window.SKILLHUB_DATA = {
         "superpowers"
       ],
       "installs": 120,
-      "rank": 346
-    },
-    {
-      "id": "agent-md-maintainer",
-      "name": "agent-md-maintainer",
-      "domain": "code",
-      "desc": "Kod yazma çalışmalarından sonra agent.md dosyasını",
-      "license": "MIT",
-      "version": "2026-03-13",
-      "author": "efealibozkurt",
-      "repo": "efealibozkurt/agent-md-maintainer-skill",
-      "repoUrl": "https://github.com/efealibozkurt/agent-md-maintainer-skill",
-      "stars": 3,
-      "updatedDays": 267,
-      "updated": "8 个月前",
-      "scan": {
-        "state": "pass",
-        "scanned": "刚刚",
-        "ruleSet": "r2026.10",
-        "high": 0,
-        "ext": 0,
-        "cred": 0,
-        "low": 0
-      },
-      "skillmd": "\nagent-md-maintainer/\n├── SKILL.md\n└── references/\n    └── agent-md-example.md\n",
-      "readme": [
-        "└── agent-md-example.md"
-      ],
-      "versions": [
-        {
-          "v": "2026-03-13",
-          "d": "索引自最近一次提交",
-          "t": "8 个月前",
-          "cur": true
-        }
-      ],
-      "related": [
-        "rea",
-        "skills",
-        "superpowers"
-      ],
-      "installs": 120,
-      "rank": 347
+      "rank": 348
     }
   ],
   "BLOCKED": [
@@ -15380,13 +15426,6 @@ window.SKILLHUB_DATA = {
       "name": "skillhawk",
       "reason": [
         "CURL_PIPE_SH"
-      ]
-    },
-    {
-      "repo": "doanbactam/agent-skills-directory",
-      "name": "agent-skills-directory",
-      "reason": [
-        "CRED_THEFT"
       ]
     },
     {
@@ -15509,12 +15548,12 @@ window.SKILLHUB_DATA = {
   ],
   "META": {
     "source": "github",
-    "collectedAt": "2026-12-06T11:49:24.323674+00:00",
-    "total": 347,
-    "blocked": 25,
+    "collectedAt": "2026-12-07T13:11:28.289208+00:00",
+    "total": 348,
+    "blocked": 24,
     "offline": false,
     "rateLimited": false,
-    "generatedAt": "2026-12-06T11:49:24.393003+00:00"
+    "generatedAt": "2026-12-07T13:11:28.364544+00:00"
   }
 };
 
